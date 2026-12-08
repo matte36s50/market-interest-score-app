@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-07",
   "files": [
     {
       "title": "Auction Results Ledger – September 28, 2026 (rev record_id)",
@@ -65,6 +65,14 @@
       "ledger_date": "2026-11-23",
       "rev_replacement": false,
       "rows_read": 80
+    },
+    {
+      "title": "Auction Results Ledger – December 07, 2026",
+      "file_id": "1-7AaYHDhWb1heOGniBJ3D_qY0YpnkUFR98ID5d-m1Uk",
+      "modified_time": "2026-12-07T14:00:20.455Z",
+      "ledger_date": "2026-12-07",
+      "rev_replacement": false,
+      "rows_read": 8
     }
   ],
   "ignored_files": [
@@ -93,8 +101,8 @@
     "Outlier status (charity lots, one-off coachbuilt commissions, works competition cars, specification-premium cars) exists only as free text in `notes`. It is not machine-readable; review_queue.csv lists candidate rows for a human to triage. A structured column is needed."
   ],
   "counts": {
-    "rows_read": 319,
-    "rows_after_dedupe": 277,
+    "rows_read": 327,
+    "rows_after_dedupe": 285,
     "rows_superseded": 42,
     "rows_by_house": {
       "Artcurial": 10,
@@ -106,10 +114,10 @@
       "Gooding Christie's": 35,
       "Mecum": 2,
       "RM Sotheby's": 84,
-      "duPont REGISTRY Live": 45
+      "duPont REGISTRY Live": 53
     },
-    "rows_missing_high_estimate_usd": 113,
-    "rows_missing_published_estimate": 113,
+    "rows_missing_high_estimate_usd": 121,
+    "rows_missing_published_estimate": 121,
     "rows_missing_price": 34,
     "rows_missing_price_by_outcome": {
       "not_sold": 31,
@@ -117,22 +125,22 @@
       "withdrawn": 1
     },
     "rows_by_status": {
-      "CONFIRMED": 175,
+      "CONFIRMED": 183,
       "REPORTED": 98,
       "UNVERIFIED": 4
     },
     "rows_by_premium_included": {
       "no": 20,
       "unknown": 55,
-      "yes": 202
+      "yes": 210
     },
     "rows_by_result_state": {
       "not_sold": 31,
-      "sold_with_price": 243,
+      "sold_with_price": 251,
       "sold_without_price": 2,
       "withdrawn": 1
     },
     "rows_with_estimate_currency_unlike_price_currency": 19
   },
-  "review_queue_count": 56
+  "review_queue_count": 59
 }

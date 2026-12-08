@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-07",
   "apex_rule": "high_estimate_usd >= 500000; where blank, price_usd of a lot sold with a price",
   "status_filter": {
     "included": [
@@ -9,8 +9,8 @@
     "excluded": [
       "UNVERIFIED"
     ],
-    "rows_in_dataset": 277,
-    "rows_included": 273,
+    "rows_in_dataset": 285,
+    "rows_included": 281,
     "rows_excluded": 4,
     "rows_excluded_by_status": {
       "UNVERIFIED": 4
@@ -25,57 +25,57 @@
   "premium_mix": {
     "no": 20,
     "unknown": 54,
-    "yes": 199
+    "yes": 207
   },
   "mai_formula": "MAI = sum of P / number of events with apex lots: the mean of P over every event with apex lots, 0 where the make had none, so MAIs add up to 1. P = share of the event's apex lots. Events count equally. Q (mean price / high estimate over apex lots sold with a price and an estimate) and R (sold / (sold + not sold)) are reported beside the score, not multiplied in. Withdrawn lots excluded; apex_unknown lots excluded and counted.",
   "segments": {
     "all": {
       "totals": {
-        "lots": 273,
-        "apex": 172,
-        "non_apex": 99,
+        "lots": 281,
+        "apex": 174,
+        "non_apex": 105,
         "apex_unknown": 2,
         "apex_by_result": {
-          "sold_with_price": 141,
+          "sold_with_price": 143,
           "sold_without_price": 1,
           "not_sold": 29,
           "withdrawn": 1
         },
-        "apex_from_sold_price": 49,
-        "events_with_apex": 23
+        "apex_from_sold_price": 51,
+        "events_with_apex": 24
       },
       "manufacturers": [
         {
           "manufacturer": "Ferrari",
-          "mai": 0.345479,
-          "avg_P": 0.467413,
+          "mai": 0.372751,
+          "avg_P": 0.497001,
           "avg_Q": 0.913935,
-          "avg_R": 0.962185,
-          "apex_events": 17,
+          "avg_R": 0.964286,
+          "apex_events": 18,
           "q_events": 9,
           "q_basis": {
             "native": 35,
             "usd": 4
           },
           "makes": {
-            "Ferrari": 96
+            "Ferrari": 100
           },
-          "events": 20,
-          "lots": 96,
-          "apex": 64,
-          "non_apex": 32,
+          "events": 21,
+          "lots": 100,
+          "apex": 66,
+          "non_apex": 34,
           "apex_unknown": 0,
           "apex_by_result": {
-            "sold_with_price": 57,
+            "sold_with_price": 59,
             "sold_without_price": 0,
             "not_sold": 7,
             "withdrawn": 0
           },
-          "apex_from_sold_price": 18
+          "apex_from_sold_price": 20
         },
         {
           "manufacturer": "Mercedes-Benz",
-          "mai": 0.188634,
+          "mai": 0.180774,
           "avg_P": 0.333736,
           "avg_Q": 0.826569,
           "avg_R": 0.807692,
@@ -88,13 +88,13 @@
             "Maybach": 2,
             "Mercedes": 1,
             "Mercedes-AMG": 2,
-            "Mercedes-Benz": 54,
+            "Mercedes-Benz": 55,
             "Mercedes-Maybach": 1
           },
-          "events": 21,
-          "lots": 60,
+          "events": 22,
+          "lots": 61,
           "apex": 27,
-          "non_apex": 33,
+          "non_apex": 34,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 21,
@@ -106,7 +106,7 @@
         },
         {
           "manufacturer": "Lamborghini",
-          "mai": 0.114042,
+          "mai": 0.109291,
           "avg_P": 0.262297,
           "avg_Q": 0.803954,
           "avg_R": 0.883333,
@@ -117,12 +117,12 @@
             "usd": 1
           },
           "makes": {
-            "Lamborghini": 23
+            "Lamborghini": 24
           },
-          "events": 11,
-          "lots": 23,
+          "events": 12,
+          "lots": 24,
           "apex": 15,
-          "non_apex": 8,
+          "non_apex": 9,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 12,
@@ -134,7 +134,7 @@
         },
         {
           "manufacturer": "Porsche",
-          "mai": 0.067285,
+          "mai": 0.064482,
           "avg_P": 0.171951,
           "avg_Q": 0.979133,
           "avg_R": 0.796296,
@@ -145,12 +145,12 @@
             "usd": 2
           },
           "makes": {
-            "Porsche": 27
+            "Porsche": 28
           },
-          "events": 14,
-          "lots": 27,
+          "events": 15,
+          "lots": 28,
           "apex": 14,
-          "non_apex": 11,
+          "non_apex": 12,
           "apex_unknown": 2,
           "apex_by_result": {
             "sold_with_price": 11,
@@ -162,7 +162,7 @@
         },
         {
           "manufacturer": "Triumph",
-          "mai": 0.043478,
+          "mai": 0.041667,
           "avg_P": 1.0,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -187,7 +187,7 @@
         },
         {
           "manufacturer": "BMW",
-          "mai": 0.031317,
+          "mai": 0.030012,
           "avg_P": 0.18007,
           "avg_Q": 0.808575,
           "avg_R": 0.583333,
@@ -197,12 +197,12 @@
             "native": 3
           },
           "makes": {
-            "BMW": 21
+            "BMW": 22
           },
-          "events": 11,
-          "lots": 21,
+          "events": 12,
+          "lots": 22,
           "apex": 7,
-          "non_apex": 14,
+          "non_apex": 15,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 4,
@@ -214,7 +214,7 @@
         },
         {
           "manufacturer": "Rolls-Royce",
-          "mai": 0.022185,
+          "mai": 0.021261,
           "avg_P": 0.170085,
           "avg_Q": 0.692396,
           "avg_R": 1.0,
@@ -242,7 +242,7 @@
         },
         {
           "manufacturer": "Ford",
-          "mai": 0.021739,
+          "mai": 0.020833,
           "avg_P": 0.5,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -267,7 +267,7 @@
         },
         {
           "manufacturer": "Gumpert",
-          "mai": 0.021739,
+          "mai": 0.020833,
           "avg_P": 0.5,
           "avg_Q": 0.684615,
           "avg_R": 1.0,
@@ -294,7 +294,7 @@
         },
         {
           "manufacturer": "Panhard et Levassor",
-          "mai": 0.021739,
+          "mai": 0.020833,
           "avg_P": 0.5,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -319,7 +319,7 @@
         },
         {
           "manufacturer": "Rochet-Schneider",
-          "mai": 0.021739,
+          "mai": 0.020833,
           "avg_P": 0.5,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -344,7 +344,7 @@
         },
         {
           "manufacturer": "Bugatti",
-          "mai": 0.017448,
+          "mai": 0.016721,
           "avg_P": 0.100325,
           "avg_Q": 0.97234,
           "avg_R": 0.375,
@@ -371,7 +371,7 @@
         },
         {
           "manufacturer": "McLaren",
-          "mai": 0.017352,
+          "mai": 0.016629,
           "avg_P": 0.099774,
           "avg_Q": 0.891875,
           "avg_R": 1.0,
@@ -398,7 +398,7 @@
         },
         {
           "manufacturer": "Aston Martin",
-          "mai": 0.009267,
+          "mai": 0.00888,
           "avg_P": 0.071044,
           "avg_Q": 0.939618,
           "avg_R": 1.0,
@@ -426,7 +426,7 @@
         },
         {
           "manufacturer": "Stutz",
-          "mai": 0.008696,
+          "mai": 0.008333,
           "avg_P": 0.2,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -451,7 +451,7 @@
         },
         {
           "manufacturer": "AC",
-          "mai": 0.007246,
+          "mai": 0.006944,
           "avg_P": 0.166667,
           "avg_Q": null,
           "avg_R": 0.0,
@@ -476,7 +476,7 @@
         },
         {
           "manufacturer": "RUF",
-          "mai": 0.006503,
+          "mai": 0.006232,
           "avg_P": 0.074786,
           "avg_Q": 0.709688,
           "avg_R": 1.0,
@@ -503,7 +503,7 @@
         },
         {
           "manufacturer": "Jaguar",
-          "mai": 0.00576,
+          "mai": 0.00552,
           "avg_P": 0.066239,
           "avg_Q": 1.033,
           "avg_R": 0.75,
@@ -530,7 +530,7 @@
         },
         {
           "manufacturer": "Bentley",
-          "mai": 0.004571,
+          "mai": 0.00438,
           "avg_P": 0.052564,
           "avg_Q": 0.847131,
           "avg_R": 0.5,
@@ -558,7 +558,7 @@
         },
         {
           "manufacturer": "Lancia",
-          "mai": 0.004088,
+          "mai": 0.003917,
           "avg_P": 0.047009,
           "avg_Q": 0.861111,
           "avg_R": 1.0,
@@ -585,7 +585,7 @@
         },
         {
           "manufacturer": "Audi",
-          "mai": 0.003953,
+          "mai": 0.003788,
           "avg_P": 0.090909,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -610,7 +610,7 @@
         },
         {
           "manufacturer": "Monte Carlo Automobile",
-          "mai": 0.002415,
+          "mai": 0.002315,
           "avg_P": 0.055556,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -635,7 +635,7 @@
         },
         {
           "manufacturer": "Koenigsegg",
-          "mai": 0.002288,
+          "mai": 0.002193,
           "avg_P": 0.052632,
           "avg_Q": 0.881667,
           "avg_R": 1.0,
@@ -662,7 +662,7 @@
         },
         {
           "manufacturer": "Alfa Romeo",
-          "mai": 0.001672,
+          "mai": 0.001603,
           "avg_P": 0.038462,
           "avg_Q": 0.416667,
           "avg_R": 1.0,
@@ -689,7 +689,7 @@
         },
         {
           "manufacturer": "Bizzarrini",
-          "mai": 0.001672,
+          "mai": 0.001603,
           "avg_P": 0.038462,
           "avg_Q": 0.85875,
           "avg_R": 1.0,
@@ -716,7 +716,7 @@
         },
         {
           "manufacturer": "De Tomaso",
-          "mai": 0.001672,
+          "mai": 0.001603,
           "avg_P": 0.038462,
           "avg_Q": null,
           "avg_R": 0.0,
@@ -741,7 +741,7 @@
         },
         {
           "manufacturer": "Siata",
-          "mai": 0.001672,
+          "mai": 0.001603,
           "avg_P": 0.038462,
           "avg_Q": null,
           "avg_R": 0.0,
@@ -766,7 +766,7 @@
         },
         {
           "manufacturer": "Clement",
-          "mai": 0.001449,
+          "mai": 0.001389,
           "avg_P": 0.033333,
           "avg_Q": 1.061111,
           "avg_R": 1.0,
@@ -793,7 +793,7 @@
         },
         {
           "manufacturer": "Honda",
-          "mai": 0.001449,
+          "mai": 0.001389,
           "avg_P": 0.033333,
           "avg_Q": 1.089063,
           "avg_R": 1.0,
@@ -820,7 +820,7 @@
         },
         {
           "manufacturer": "Invicta",
-          "mai": 0.001449,
+          "mai": 0.001389,
           "avg_P": 0.033333,
           "avg_Q": null,
           "avg_R": 0.0,
@@ -870,6 +870,22 @@
         }
       ],
       "events": [
+        {
+          "event": "dR LIVE Weekly Closings",
+          "event_date": "2026-12-06",
+          "auction_house": "duPont REGISTRY Live",
+          "lots": 8,
+          "apex": 2,
+          "non_apex": 6,
+          "apex_unknown": 0,
+          "apex_by_result": {
+            "sold_with_price": 2,
+            "sold_without_price": 0,
+            "not_sold": 0,
+            "withdrawn": 0
+          },
+          "apex_from_sold_price": 2
+        },
         {
           "event": "Weekly Online Closings",
           "event_date": "2026-11-22",
@@ -1370,51 +1386,51 @@
     },
     "premium_yes": {
       "totals": {
-        "lots": 199,
-        "apex": 126,
-        "non_apex": 73,
+        "lots": 207,
+        "apex": 128,
+        "non_apex": 79,
         "apex_unknown": 0,
         "apex_by_result": {
-          "sold_with_price": 119,
+          "sold_with_price": 121,
           "sold_without_price": 0,
           "not_sold": 7,
           "withdrawn": 0
         },
-        "apex_from_sold_price": 37,
-        "events_with_apex": 18
+        "apex_from_sold_price": 39,
+        "events_with_apex": 19
       },
       "manufacturers": [
         {
           "manufacturer": "Ferrari",
-          "mai": 0.341038,
-          "avg_P": 0.438478,
+          "mai": 0.375721,
+          "avg_P": 0.475913,
           "avg_Q": 0.928716,
-          "avg_R": 0.982143,
-          "apex_events": 14,
+          "avg_R": 0.983333,
+          "apex_events": 15,
           "q_events": 8,
           "q_basis": {
             "native": 30,
             "usd": 4
           },
           "makes": {
-            "Ferrari": 79
+            "Ferrari": 83
           },
-          "events": 17,
-          "lots": 79,
-          "apex": 49,
-          "non_apex": 30,
+          "events": 18,
+          "lots": 83,
+          "apex": 51,
+          "non_apex": 32,
           "apex_unknown": 0,
           "apex_by_result": {
-            "sold_with_price": 45,
+            "sold_with_price": 47,
             "sold_without_price": 0,
             "not_sold": 4,
             "withdrawn": 0
           },
-          "apex_from_sold_price": 11
+          "apex_from_sold_price": 13
         },
         {
           "manufacturer": "Mercedes-Benz",
-          "mai": 0.15668,
+          "mai": 0.148434,
           "avg_P": 0.31336,
           "avg_Q": 0.813221,
           "avg_R": 1.0,
@@ -1426,12 +1442,12 @@
           "makes": {
             "Mercedes": 1,
             "Mercedes-AMG": 1,
-            "Mercedes-Benz": 30
+            "Mercedes-Benz": 31
           },
-          "events": 14,
-          "lots": 32,
+          "events": 15,
+          "lots": 33,
           "apex": 18,
-          "non_apex": 14,
+          "non_apex": 15,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 18,
@@ -1443,7 +1459,7 @@
         },
         {
           "manufacturer": "Lamborghini",
-          "mai": 0.138426,
+          "mai": 0.13114,
           "avg_P": 0.276852,
           "avg_Q": 0.803954,
           "avg_R": 0.944444,
@@ -1454,12 +1470,12 @@
             "usd": 1
           },
           "makes": {
-            "Lamborghini": 20
+            "Lamborghini": 21
           },
-          "events": 10,
-          "lots": 20,
+          "events": 11,
+          "lots": 21,
           "apex": 12,
-          "non_apex": 8,
+          "non_apex": 9,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 11,
@@ -1471,7 +1487,7 @@
         },
         {
           "manufacturer": "Porsche",
-          "mai": 0.072057,
+          "mai": 0.068264,
           "avg_P": 0.185289,
           "avg_Q": 1.00551,
           "avg_R": 0.952381,
@@ -1482,12 +1498,12 @@
             "usd": 2
           },
           "makes": {
-            "Porsche": 19
+            "Porsche": 20
           },
-          "events": 12,
-          "lots": 19,
+          "events": 13,
+          "lots": 20,
           "apex": 11,
-          "non_apex": 8,
+          "non_apex": 9,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 10,
@@ -1499,7 +1515,7 @@
         },
         {
           "manufacturer": "Triumph",
-          "mai": 0.055556,
+          "mai": 0.052632,
           "avg_P": 1.0,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1524,7 +1540,7 @@
         },
         {
           "manufacturer": "McLaren",
-          "mai": 0.031019,
+          "mai": 0.029386,
           "avg_P": 0.139583,
           "avg_Q": 0.891875,
           "avg_R": 1.0,
@@ -1551,7 +1567,7 @@
         },
         {
           "manufacturer": "BMW",
-          "mai": 0.030159,
+          "mai": 0.028571,
           "avg_P": 0.180952,
           "avg_Q": 0.808575,
           "avg_R": 1.0,
@@ -1561,12 +1577,12 @@
             "native": 3
           },
           "makes": {
-            "BMW": 16
+            "BMW": 17
           },
-          "events": 8,
-          "lots": 16,
+          "events": 9,
+          "lots": 17,
           "apex": 4,
-          "non_apex": 12,
+          "non_apex": 13,
           "apex_unknown": 0,
           "apex_by_result": {
             "sold_with_price": 4,
@@ -1578,7 +1594,7 @@
         },
         {
           "manufacturer": "Rolls-Royce",
-          "mai": 0.028704,
+          "mai": 0.027193,
           "avg_P": 0.172222,
           "avg_Q": 0.760089,
           "avg_R": 1.0,
@@ -1606,7 +1622,7 @@
         },
         {
           "manufacturer": "Ford",
-          "mai": 0.027778,
+          "mai": 0.026316,
           "avg_P": 0.5,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1631,7 +1647,7 @@
         },
         {
           "manufacturer": "Gumpert",
-          "mai": 0.027778,
+          "mai": 0.026316,
           "avg_P": 0.5,
           "avg_Q": 0.684615,
           "avg_R": 1.0,
@@ -1658,7 +1674,7 @@
         },
         {
           "manufacturer": "Stutz",
-          "mai": 0.018519,
+          "mai": 0.017544,
           "avg_P": 0.333333,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1683,7 +1699,7 @@
         },
         {
           "manufacturer": "Aston Martin",
-          "mai": 0.012731,
+          "mai": 0.012061,
           "avg_P": 0.076389,
           "avg_Q": 0.939618,
           "avg_R": 1.0,
@@ -1711,7 +1727,7 @@
         },
         {
           "manufacturer": "RUF",
-          "mai": 0.012566,
+          "mai": 0.011905,
           "avg_P": 0.113095,
           "avg_Q": 0.709688,
           "avg_R": 1.0,
@@ -1738,7 +1754,7 @@
         },
         {
           "manufacturer": "Bugatti",
-          "mai": 0.009028,
+          "mai": 0.008553,
           "avg_P": 0.08125,
           "avg_Q": 0.97234,
           "avg_R": 1.0,
@@ -1765,7 +1781,7 @@
         },
         {
           "manufacturer": "Lancia",
-          "mai": 0.008102,
+          "mai": 0.007675,
           "avg_P": 0.072917,
           "avg_Q": 0.861111,
           "avg_R": 1.0,
@@ -1792,7 +1808,7 @@
         },
         {
           "manufacturer": "Audi",
-          "mai": 0.005556,
+          "mai": 0.005263,
           "avg_P": 0.1,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1817,7 +1833,7 @@
         },
         {
           "manufacturer": "Bizzarrini",
-          "mai": 0.00463,
+          "mai": 0.004386,
           "avg_P": 0.083333,
           "avg_Q": 0.85875,
           "avg_R": 1.0,
@@ -1844,7 +1860,7 @@
         },
         {
           "manufacturer": "Bentley",
-          "mai": 0.003704,
+          "mai": 0.003509,
           "avg_P": 0.066667,
           "avg_Q": 0.847131,
           "avg_R": 1.0,
@@ -1872,7 +1888,7 @@
         },
         {
           "manufacturer": "Jaguar",
-          "mai": 0.003472,
+          "mai": 0.003289,
           "avg_P": 0.0625,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1897,7 +1913,7 @@
         },
         {
           "manufacturer": "Koenigsegg",
-          "mai": 0.003472,
+          "mai": 0.003289,
           "avg_P": 0.0625,
           "avg_Q": 0.881667,
           "avg_R": 1.0,
@@ -1924,7 +1940,7 @@
         },
         {
           "manufacturer": "Monte Carlo Automobile",
-          "mai": 0.003472,
+          "mai": 0.003289,
           "avg_P": 0.0625,
           "avg_Q": null,
           "avg_R": 1.0,
@@ -1949,7 +1965,7 @@
         },
         {
           "manufacturer": "Clement",
-          "mai": 0.001852,
+          "mai": 0.001754,
           "avg_P": 0.033333,
           "avg_Q": 1.061111,
           "avg_R": 1.0,
@@ -1976,7 +1992,7 @@
         },
         {
           "manufacturer": "Honda",
-          "mai": 0.001852,
+          "mai": 0.001754,
           "avg_P": 0.033333,
           "avg_Q": 1.089063,
           "avg_R": 1.0,
@@ -2003,7 +2019,7 @@
         },
         {
           "manufacturer": "Invicta",
-          "mai": 0.001852,
+          "mai": 0.001754,
           "avg_P": 0.033333,
           "avg_Q": null,
           "avg_R": 0.0,
@@ -2053,6 +2069,22 @@
         }
       ],
       "events": [
+        {
+          "event": "dR LIVE Weekly Closings",
+          "event_date": "2026-12-06",
+          "auction_house": "duPont REGISTRY Live",
+          "lots": 8,
+          "apex": 2,
+          "non_apex": 6,
+          "apex_unknown": 0,
+          "apex_by_result": {
+            "sold_with_price": 2,
+            "sold_without_price": 0,
+            "not_sold": 0,
+            "withdrawn": 0
+          },
+          "apex_from_sold_price": 2
+        },
         {
           "event": "Weekly Online Closings",
           "event_date": "2026-11-22",
