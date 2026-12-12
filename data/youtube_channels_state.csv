@@ -1,29 +1,29 @@
 handle,name,channel_id,title,subscribers,videos_in_window,videos_matched,status,note,measured_at
-@CarandDriver,Car and Driver,UCOqhTsqySBCBTy571GArcXg,Car and Driver,865000,87,37,ok,,2026-12-10T23:47:41Z
-@Donut,Donut,UCL6JmiMXKoXS6bpP1D3bk8g,Donut,9360000,203,8,ok,,2026-12-10T23:47:28Z
-@DougDeMuro,Doug DeMuro,UCsqjHFMB_JYTaEnf_vmTNqg,Doug DeMuro,5100000,490,184,ok,,2026-12-10T23:47:00Z
-@EverydayDriver,Everyday Driver,UCv-FM9e2vGXIEExo7L-ogOQ,EverydayDriver,488000,138,23,ok,,2026-12-10T23:47:15Z
-@Hagerty,Hagerty,UCLgEVx4mzk3T3mzgbKG54Eg,Hagerty,3900000,250,66,ok,,2026-12-10T23:46:23Z
-@HarrysGarage,Harry's garage,UCIB5XXHNAWWzTOw6guIMYCg,Harry's garage,898000,144,67,ok,,2026-12-10T23:46:28Z
-@HooviesGarage,Hoovie's Garage,UCdEczn3MVkx_4PnMZ10MVFA,Hoovies Garage,1660000,132,49,ok,,2026-12-10T23:47:18Z
-@MotorWeek,MotorWeek,UC66lTpcL4h5wqxCWioKQOrg,MotorWeek,553000,706,233,ok,,2026-12-10T23:46:46Z
-@MrJWW,Mr JWW,UCK_zuVq6ZpSRMjsZ5JRPx5g,Mr JWW,1030000,104,12,ok,,2026-12-10T23:47:22Z
-@Petrolicious,Petrolicious,UCgyJPixJl95X1ut3E9K99KA,Petrolicious,933000,105,25,ok,,2026-12-10T23:46:26Z
-@Ratarossa,Ratarossa,UCA0ZY1x5r2lyKQfoUYvHvqQ,Ratarossa,289000,67,12,ok,,2026-12-10T23:47:24Z
-@RegularCars,Regular Car Reviews,UCo1pShh6dtg-T_ZZkgi_JDQ,Regular Car Reviews,970000,254,86,ok,,2026-12-10T23:46:40Z
-@Tavarish,Tavarish,UCvAhDxNNUDhi78tMXVGBUaQ,Tavarish,3140000,20,7,ok,,2026-12-10T23:47:20Z
-@TheGrandTour,The Grand Tour,UCZ1Sc5xjWpUnp_o_lUTkvgQ,The Grand Tour,2710000,113,6,ok,,2026-12-10T23:47:34Z
-@TheSmokingTire,The Smoking Tire,UCgeGealT0QYcrnoYRMltDZg,TheSmokingTire,1100000,78,17,ok,,2026-12-10T23:47:08Z
-@TheStraightPipes,TheStraightPipes,UC86SBFIAgnYL3ll2ZDgmsuA,TheStraightPipes,1810000,240,115,ok,,2026-12-10T23:47:13Z
-@ThrottleHouse,Throttle House,UCyXiDU5qjfOPxgOPeFWGwKw,Throttle House,3480000,79,46,ok,,2026-12-10T23:47:13Z
-@TopGear,Top Gear,UCjOl2AUblVmg2rA_cRgZkFg,Top Gear,9570000,282,74,ok,,2026-12-10T23:47:32Z
-@VINwiki,VINwiki,UCefl-5pmhZmljwZTE2KrcdA,VINwiki,2180000,639,23,ok,,2026-12-10T23:46:30Z
-@VehicleVirgins,Vehicle Virgins,UCtS0JcoBgAIEjmifiip8IJg,Vehicle Virgins,2520000,193,62,ok,,2026-12-10T23:47:25Z
-@autocar,Autocar,UCIMzhx509wEXMuGkTK-kD9Q,Autocar,814000,121,34,ok,,2026-12-10T23:47:48Z
-@carthrottle,Car Throttle,UCNBbCOuAN1NZAuj0vPe_MkA,Car Throttle,3010000,44,11,ok,,2026-12-10T23:47:30Z
-@hemmingsmotornews,Hemmings,UC1R1BcMAdWUtaqIXYymFVVA,Hemmings,71500,107,45,ok,,2026-12-10T23:46:57Z
-@jaylenosgarage,Jay Leno's Garage,UCQMELFlXQL38KPm8kM-4Adg,Jay Leno's Garage,4000000,158,48,ok,,2026-12-10T23:46:20Z
-@motortrendwatch,MotorTrend,UCsAegdhiYLEoaFGuJFVrqFQ,MotorTrend Channel,7000000,333,87,ok,,2026-12-10T23:47:37Z
-@roadandtrack,Road & Track,UCiNh73nU9grIPMhzxl38dwQ,RoadandTrack,122000,10,6,ok,,2026-12-10T23:47:45Z
-@savagegeese,savagegeese,UCgUvk6jVaf-1uKOqG8XNcaQ,savagegeese,879000,269,133,ok,,2026-12-10T23:47:09Z
-@shmee150,Shmee150,UCIRgR4iANHI2taJdz8hjwLw,Shmee150,2890000,136,29,ok,,2026-12-10T23:47:20Z
+@CarandDriver,Car and Driver,UCOqhTsqySBCBTy571GArcXg,Car and Driver,865000,87,37,ok,,2026-12-12T00:30:51Z
+@Donut,Donut,UCL6JmiMXKoXS6bpP1D3bk8g,Donut,9360000,203,8,ok,,2026-12-12T00:30:34Z
+@DougDeMuro,Doug DeMuro,UCsqjHFMB_JYTaEnf_vmTNqg,Doug DeMuro,5100000,491,184,ok,,2026-12-12T00:30:08Z
+@EverydayDriver,Everyday Driver,UCv-FM9e2vGXIEExo7L-ogOQ,EverydayDriver,488000,138,23,ok,,2026-12-12T00:30:22Z
+@Hagerty,Hagerty,UCLgEVx4mzk3T3mzgbKG54Eg,Hagerty,3900000,250,67,ok,,2026-12-12T00:29:33Z
+@HarrysGarage,Harry's garage,UCIB5XXHNAWWzTOw6guIMYCg,Harry's garage,898000,144,67,ok,,2026-12-12T00:29:38Z
+@HooviesGarage,Hoovie's Garage,UCdEczn3MVkx_4PnMZ10MVFA,Hoovies Garage,1660000,132,49,ok,,2026-12-12T00:30:25Z
+@MotorWeek,MotorWeek,UC66lTpcL4h5wqxCWioKQOrg,MotorWeek,553000,706,233,ok,,2026-12-12T00:29:53Z
+@MrJWW,Mr JWW,UCK_zuVq6ZpSRMjsZ5JRPx5g,Mr JWW,1030000,104,12,ok,,2026-12-12T00:30:29Z
+@Petrolicious,Petrolicious,UCgyJPixJl95X1ut3E9K99KA,Petrolicious,933000,106,25,ok,,2026-12-12T00:29:36Z
+@Ratarossa,Ratarossa,UCA0ZY1x5r2lyKQfoUYvHvqQ,Ratarossa,289000,67,12,ok,,2026-12-12T00:30:31Z
+@RegularCars,Regular Car Reviews,UCo1pShh6dtg-T_ZZkgi_JDQ,Regular Car Reviews,970000,254,86,ok,,2026-12-12T00:29:48Z
+@Tavarish,Tavarish,UCvAhDxNNUDhi78tMXVGBUaQ,Tavarish,3140000,20,7,ok,,2026-12-12T00:30:26Z
+@TheGrandTour,The Grand Tour,UCZ1Sc5xjWpUnp_o_lUTkvgQ,The Grand Tour,2710000,113,6,ok,,2026-12-12T00:30:41Z
+@TheSmokingTire,The Smoking Tire,UCgeGealT0QYcrnoYRMltDZg,TheSmokingTire,1100000,79,17,ok,,2026-12-12T00:30:16Z
+@TheStraightPipes,TheStraightPipes,UC86SBFIAgnYL3ll2ZDgmsuA,TheStraightPipes,1810000,240,115,ok,,2026-12-12T00:30:20Z
+@ThrottleHouse,Throttle House,UCyXiDU5qjfOPxgOPeFWGwKw,Throttle House,3480000,79,46,ok,,2026-12-12T00:30:19Z
+@TopGear,Top Gear,UCjOl2AUblVmg2rA_cRgZkFg,Top Gear,9570000,283,74,ok,,2026-12-12T00:30:38Z
+@VINwiki,VINwiki,UCefl-5pmhZmljwZTE2KrcdA,VINwiki,2180000,640,23,ok,,2026-12-12T00:29:39Z
+@VehicleVirgins,Vehicle Virgins,UCtS0JcoBgAIEjmifiip8IJg,Vehicle Virgins,2520000,193,62,ok,,2026-12-12T00:30:31Z
+@autocar,Autocar,UCIMzhx509wEXMuGkTK-kD9Q,Autocar,814000,121,34,ok,,2026-12-12T00:30:58Z
+@carthrottle,Car Throttle,UCNBbCOuAN1NZAuj0vPe_MkA,Car Throttle,3010000,44,11,ok,,2026-12-12T00:30:37Z
+@hemmingsmotornews,Hemmings,UC1R1BcMAdWUtaqIXYymFVVA,Hemmings,71500,108,45,ok,,2026-12-12T00:30:05Z
+@jaylenosgarage,Jay Leno's Garage,UCQMELFlXQL38KPm8kM-4Adg,Jay Leno's Garage,4000000,158,48,ok,,2026-12-12T00:29:29Z
+@motortrendwatch,MotorTrend,UCsAegdhiYLEoaFGuJFVrqFQ,MotorTrend Channel,7000000,333,87,ok,,2026-12-12T00:30:45Z
+@roadandtrack,Road & Track,UCiNh73nU9grIPMhzxl38dwQ,RoadandTrack,122000,10,6,ok,,2026-12-12T00:30:56Z
+@savagegeese,savagegeese,UCgUvk6jVaf-1uKOqG8XNcaQ,savagegeese,879000,269,133,ok,,2026-12-12T00:30:17Z
+@shmee150,Shmee150,UCIRgR4iANHI2taJdz8hjwLw,Shmee150,2890000,136,29,ok,,2026-12-12T00:30:26Z
