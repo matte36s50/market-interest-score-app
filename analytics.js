@@ -54,7 +54,7 @@ let marketViewsByQuarter = {};    // month -> typical views per sale (lot-weight
 async function loadCSV() {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 15000);
-    const response = await fetch(CSV_URL, {
+    const response = await MII.fetchCsv(CSV_URL, {
         mode: 'cors',
         signal: controller.signal,
         headers: { 'Accept': 'text/csv' }
