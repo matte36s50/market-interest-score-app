@@ -177,7 +177,7 @@ would stay current and be double-counted); `outcome` outside {sold, not_sold, wi
 other numeric column that is negative or non-numeric (`"263,750"` counts as non-numeric);
 `high_estimate_usd` = 0; missing columns; a legacy sheet without its rev replacement.
 
-**Warnings:** a not-sold row carrying a price, a price with no `price_usd`, unknown extra
+**Warnings:** a blank `premium_included` on a row with no price (read as `unknown`), a not-sold row carrying a price, a price with no `price_usd`, unknown extra
 columns, ledger-like titles with the wrong dash, and `supersedes` naming a record_id that isn't
 in any ingested ledger.
 

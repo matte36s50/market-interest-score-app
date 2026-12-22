@@ -256,6 +256,17 @@ class HardErrors(unittest.TestCase):
     def test_zero_high_estimate_usd(self):
         self.assertFails("high_estimate_usd is 0", high_estimate_usd="0")
 
+    def test_blank_premium_with_a_price_is_an_error(self):
+        self.assertFails("premium_included", premium_included="")
+
+    def test_blank_premium_without_a_price_reads_as_unknown(self):
+        """The 21 December 2026 ledger left it blank on five no-sales, which
+        rejected the whole folder and froze the scores."""
+        report, current, _, _ = self.mutate(
+            outcome="not_sold", price="", price_usd="", fx_rate="", premium_included="")
+        self.assertEqual(report.errors, [])
+        self.assertTrue(any("premium_included is blank" in w for w in report.warnings))
+
 
 class HagiIndexColumn(unittest.TestCase):
     """hagi_index: optional, from the 19 Oct 2026 ledger on."""

@@ -269,6 +269,10 @@ def normalize_row(cells, report):
     if outcome not in OUTCOMES:
         report.error(f"{where} ({cells['record_id']}): outcome {outcome!r} not in {sorted(OUTCOMES)}.")
         ok = False
+    if not cells["premium_included"] and not cells["price"]:
+        # No price, so there is no premium to include: a no-sale left blank.
+        cells["premium_included"] = "unknown"
+        report.warn(f"{where} ({cells['record_id']}): premium_included is blank on a row with no price; read as unknown.")
     if cells["premium_included"] not in PREMIUM_VALUES:
         report.error(f"{where} ({cells['record_id']}): premium_included {cells['premium_included']!r} "
                      f"not in {sorted(PREMIUM_VALUES)}.")
