@@ -30,7 +30,7 @@
 
     function saleName(event, session) {
         var name = event.replace(/ 20\d\d$/, '').replace(/^The /, '').replace(/ Auction$/, '').replace(/ Concours$/, '').replace(/^RM /, '');
-        session = String(session || '').replace(/^Day 1 · cars$/, '');
+        session = String(session || '').replace(/^Day \d+ · /, '').replace(/^cars$/, '');
         return session ? name + ' ' + session : name;
     }
 
@@ -62,17 +62,21 @@
         };
     }
 
-    function build(heatRows, indexRows) {
+    // roomRows (room_heat.csv) only supplies the reason a session is flagged.
+    function build(heatRows, indexRows, roomRows) {
+        var reasons = {};
+        (roomRows || []).forEach(function (r) { reasons[r.event + '|' + r.session] = String(r.flags || '').replace(/^\w+:\s*/, ''); });
         var find = indexLookup(indexRows), sales = [], byKey = {};
         heatRows.forEach(function (r) {
             var multiple = num(r.multiple_of_low);
-            // Flagged sessions (a collection sold without reserve) say nothing
-            // about demand against an estimate.
-            if (r.session_flagged === 'true' || multiple == null) return;
+            if (multiple == null) return;
             var heat = num(r.heat_across_sales) || 0, key = r.event + '|' + r.session;
             var sale = byKey[key];
             if (!sale) {
-                sale = byKey[key] = { name: saleName(r.event, r.session), date: dateLabel(r.session_date, r.event_date), sort: r.session_date || r.event_date, lots: [] };
+                sale = byKey[key] = { name: saleName(r.event, r.session), date: dateLabel(r.session_date, r.event_date), sort: r.session_date || r.event_date, lots: [],
+                    // A celebrity collection sold without reserve: shown as a sale
+                    // of its own, but kept out of every comparison.
+                    apart: r.session_flagged === 'true', why: reasons[key] || '' };
                 sales.push(sale);
             }
             sale.lots.push({
@@ -88,6 +92,11 @@
         return sales;
     }
 
+    // The lots every comparison is made on.
+    function compared(sales) {
+        return [].concat.apply([], sales.filter(function (s) { return !s.apart; }).map(function (s) { return s.lots; }));
+    }
+
     function headline(r) {
         var share = r.hit / r.of;
         if (share > 0.29 && share < 0.38) return 'Only one lot in three reaches its low estimate';
@@ -95,7 +104,7 @@
         return Math.round(share * 100) + '% of lots reach their low estimate';
     }
 
-    root.MII_HEAT = { build: build, rate: rate, headline: headline, level: level, saleName: saleName, dateLabel: dateLabel };
+    root.MII_HEAT = { build: build, compared: compared, rate: rate, headline: headline, level: level, saleName: saleName, dateLabel: dateLabel };
     if (typeof document === 'undefined') return;
 
     // ---- drawing ----
@@ -115,7 +124,7 @@
     function drawSales() {
         $('sales').innerHTML = sales.map(function (s, i) {
             return '<button type="button" class="row" data-sale="' + i + '" aria-pressed="' + (s === sale) + '"><span><b>' + esc(s.name) + '</b> <small>' + s.date +
-                '</small></span>' + strip(s.lots) + '<b class="r">' + Math.round(s.rate.hit / s.rate.of * 100) + '%</b></button>';
+                (s.apart ? ', set apart' : '') + '</small></span>' + strip(s.lots) + '<b class="r">' + Math.round(s.rate.hit / s.rate.of * 100) + '%</b></button>';
         }).join('');
     }
 
@@ -124,9 +133,11 @@
         picked = s.lots.reduce(function (best, l) { return l.heat > best.heat || (l.heat === best.heat && l.multiple > best.multiple) ? l : best; });
         Array.prototype.forEach.call($('sales').children, function (row, i) { row.setAttribute('aria-pressed', sales[i] === s); });
         $('saleName').textContent = s.name + ', ' + s.date;
-        $('saleSub').textContent = s.rate.hit + ' of ' + s.rate.of + ' lots reached the low estimate. Select a lot for its bidding.';
+        $('saleSub').textContent = s.rate.hit + ' of ' + s.rate.of + ' lots reached the low estimate. ' + (s.apart ? (s.why ? s.why + '. ' : '') + 'Not counted in the comparisons on this page. ' : '') + 'Select a lot for its bidding.';
+        // The scale tops out at three times the estimate, or higher if a lot went higher.
+        var top = Math.log(Math.max.apply(null, [3].concat(s.lots.map(function (l) { return l.multiple; }))));
         $('bars').innerHTML = s.lots.map(function (l, i) {
-            var px = l.multiple >= 1 ? Math.min(204, Math.log(l.multiple) / Math.log(3) * 210) : Math.min(114, -Math.log(Math.max(l.multiple, 0.1)) / Math.log(4) * 120);
+            var px = l.multiple >= 1 ? Math.min(204, Math.log(l.multiple) / top * 210) : Math.min(114, -Math.log(Math.max(l.multiple, 0.1)) / Math.log(4) * 120);
             var label = esc('Lot ' + l.number + ', ' + l.title + ', ' + l.multiple + ' times the low estimate' + (l.index ? ', ' + INDEX[l.index].name : ''));
             return '<button type="button" data-lot="' + i + '" class="' + (l.index ? '' : 'oth') + '" aria-label="' + label + '" title="' + label + '"><span class="' + (l.multiple >= 1 ? 'up' : 'dn') +
                 '" style="height:' + Math.max(3, Math.round(px)) + 'px;background:' + COLORS[l.level] + '"></span>' + (l.index ? '<span class="ix" style="background:' + INDEX[l.index].color + '"></span>' : '') + '</button>';
@@ -167,15 +178,16 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        Promise.all([load('data/lot_heat.csv'), load('data/index_lots.csv')]).then(function (data) {
-            sales = build(data[0], data[1]);
+        Promise.all([load('data/lot_heat.csv'), load('data/index_lots.csv'), load('data/room_heat.csv').catch(function () { return []; })]).then(function (data) {
+            sales = build(data[0], data[1], data[2]);
             if (!sales.length) throw new Error('no sales in lot_heat.csv');
-            var all = [].concat.apply([], sales.map(function (s) { return s.lots; }));
+            var all = compared(sales), apart = sales.filter(function (s) { return s.apart; });
             var last = data[0].map(function (r) { return r.session_date || r.event_date; }).sort().pop();
             $('headline').textContent = headline(rate(all));
             $('fresh').textContent = 'Live sales to ' + Number(last.slice(8, 10)) + ' ' + MONTHS[Number(last.slice(5, 7)) - 1] + ' ' + last.slice(0, 4);
             $('legend').innerHTML = LEVELS.map(function (t, i) { return '<span><i style="background:' + COLORS[i] + '"></i>' + t + '</span>'; }).join('');
-            $('foot').textContent = 'Bids are read from the auction houses’ livestreams: ' + all.length.toLocaleString('en-US') + ' lots in ' + sales.length + ' sessions. Last bids exclude the buyer’s premium. Sessions sold without reserve are left out.';
+            $('foot').textContent = 'Bids are read from the auction houses’ livestreams: ' + all.length.toLocaleString('en-US') + ' lots in ' + (sales.length - apart.length) + ' sessions. Last bids exclude the buyer’s premium.' +
+                (apart.length ? ' ' + apart.map(function (s) { return s.name; }).join(' and ') + ' is shown but not counted in the headline or the index comparison.' : '');
             $('status').textContent = ''; $('content').hidden = false;
             drawSales(); drawIndexes(all);
             // Open on the latest sale.
