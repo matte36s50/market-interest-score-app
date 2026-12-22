@@ -645,6 +645,17 @@
         return '';
     }
 
+    function fetchCsv(url, options) {
+        var small = url.replace(/\/([^\/]+)$/, '/site/$1');
+        return fetch(small, options).then(function (response) {
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            return response;
+        }).catch(function (error) {
+            if (error.name === 'AbortError') throw error;
+            return fetch(url, options);
+        });
+    }
+
     // Bring a Trailer files memorabilia and hard parts under the car's own
     // make and model — wheels, seats, engines, manuals, signs — so a naive row
     // count treats a $300 steering wheel as an auction of the car. It also
@@ -793,6 +804,10 @@
         // three months). Shared by pages that join monthly bat.csv data onto
         // MII rows of either grain.
         periodMonths: periodMonths,
+        // Fetch one of the pipeline's large CSVs: the compressed copy under
+        // site/ when there is one (same rows and columns, about a quarter of the
+        // download), the plain file otherwise.
+        fetchCsv: fetchCsv,
         // Resolves once the social-signals fetch settles (or times out).
         ready: ready,
         // The measured signal files and the raw columns they feed.
