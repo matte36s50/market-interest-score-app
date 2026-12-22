@@ -925,7 +925,7 @@ function renderHero() {
     document.getElementById('marketLevel').textContent = ms?.level != null ? fmt1(ms.level) : '–';
     const ref = DS.levelRef;
     document.getElementById('marketNote').textContent = ref
-        ? `0 to 100: where the typical listing ranks on its views, watchers, comments and bids among every listing from ${longPeriod(ref.from)} to ${longPeriod(ref.to)}. 50 is as much attention as the typical listing of that year.`
+        ? `0 to 100: where the typical listing ranks on its views, watchers, comments and bids among every listing from ${longPeriod(ref.from)} to ${longPeriod(ref.to)}. 50 is as much interest as the typical listing of that year.`
         : '';
 
     // Headline change, in points. Month view: vs the month before (skipping
@@ -970,7 +970,7 @@ function renderLede(ms, diff) {
     const t = ms.typical;
     const drew = t?.views != null
         ? `<strong>${fmtInt(t.views)}</strong> views, <strong>${fmtInt(t.watchers)}</strong> watchers and <strong>${fmtInt(t.comments)}</strong> comments`
-        : 'an unknown amount of attention';
+        : 'an unknown amount of interest';
     const move = (d, on) => (Math.abs(d) < 0.5 ? `flat ${on}` : `${d > 0 ? 'up' : 'down'} ${Math.abs(d).toFixed(1)} points ${on}`);
     if (key === 'YTD') {
         parts.push(`So far this year the typical listing has drawn ${drew}, across <strong>${fmtInt(ms.auctions)}</strong> auctions`);
@@ -1162,7 +1162,7 @@ function buildInsights() {
     const hottest = models[0];
     if (hottest) {
         cards.push({
-            kicker: 'Most-watched model', icon: 'flame', ci: hottest.ci?.index.short,
+            kicker: 'Highest-interest model', icon: 'flame', ci: hottest.ci?.index.short,
             subject: `${esc(md(hottest.model))} <span class="make">${esc(mk(hottest.make))}</span>`,
             body: `The highest MII of any model with ${MIN_MODEL_AUCTIONS}+ auctions: ${fmtInt(hottest.auctions)} sold through ${hottest.sellThrough}% at an average ${formatPrice(hottest.avgPrice)}.`,
             stat: fmt1(hottest.mii), foot: 'MII', action: { type: 'lots', make: hottest.make, models: [hottest.model], title: fullName(hottest.make, hottest.model) }
@@ -1175,7 +1175,7 @@ function buildInsights() {
         cards.push({
             kicker: 'Interest outruns price', icon: 'tag', ci: value.ci?.index.short,
             subject: `${esc(md(value.model))} <span class="make">${esc(mk(value.make))}</span>`,
-            body: `Draws ${value.residual.toFixed(1)} points more attention than a car at ${formatPrice(value.avgPrice)} usually gets. The strongest interest for the money in this period.`,
+            body: `Draws ${value.residual.toFixed(1)} points more interest than a car at ${formatPrice(value.avgPrice)} usually gets. The strongest interest for the money in this period.`,
             stat: `+${value.residual.toFixed(1)}`, foot: 'pts above price line', action: { type: 'lots', make: value.make, models: [value.model], title: fullName(value.make, value.model) }
         });
     }
@@ -1243,7 +1243,7 @@ function renderCI() {
     const idx = activeIndex();
     const makeName = mk(idx.make);
     document.getElementById('ciTitle').textContent = idx.name;
-    document.getElementById('ciSub').textContent = `How much attention the ${idx.size} cars in the ${idx.short} draw on Bring a Trailer, against every ${makeName} and the whole market.`;
+    document.getElementById('ciSub').textContent = `How much interest the ${idx.size} cars in the ${idx.short} draw on Bring a Trailer, against every ${makeName} and the whole market.`;
     document.querySelectorAll('#ciSeg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.index === idx.id)));
     document.getElementById('ciChart').setAttribute('aria-label', `${idx.short}, all ${makeName} and market MII by month`);
 
