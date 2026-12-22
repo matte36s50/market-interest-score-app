@@ -1,5 +1,5 @@
 {
-  "ok": false,
+  "ok": true,
   "as_of": "2026-12-21",
   "files": [
     {
@@ -95,13 +95,7 @@
       "reason": "replaced by 'Auction Results Ledger – October 05, 2026 (rev record_id)'"
     }
   ],
-  "errors": [
-    "'Auction Results Ledger – December 21, 2026' row 5 (20261209-RMS-L108@20261221): premium_included '' not in ['no', 'unknown', 'yes'].",
-    "'Auction Results Ledger – December 21, 2026' row 7 (20261209-RMS-L110@20261221): premium_included '' not in ['no', 'unknown', 'yes'].",
-    "'Auction Results Ledger – December 21, 2026' row 9 (20261209-RMS-L112@20261221): premium_included '' not in ['no', 'unknown', 'yes'].",
-    "'Auction Results Ledger – December 21, 2026' row 10 (20261209-RMS-L113@20261221): premium_included '' not in ['no', 'unknown', 'yes'].",
-    "'Auction Results Ledger – December 21, 2026' row 14 (20261209-RMS-L117@20261221): premium_included '' not in ['no', 'unknown', 'yes']."
-  ],
+  "errors": [],
   "warnings": [
     "'Auction Results Ledger – November 23, 2026' row 2 (20261107-BAA-L154@20261123): hagi_index ['13.3 pct below low. Release gives no year', '1981 retained from first record.'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
     "'Auction Results Ledger – November 23, 2026' row 3 (20261107-BAA-L178@20261123): hagi_index ['figure unchanged. Hammer CHF 800000'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
@@ -109,9 +103,57 @@
     "'Auction Results Ledger – November 23, 2026' row 6 (20261107-BAA-L174@20261123): hagi_index ['figure unchanged. Hammer CHF 1000000'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
     "'Auction Results Ledger – November 23, 2026' row 7 (20261107-BAA-L135@20261123): hagi_index ['figure unchanged. Hammer CHF 675000'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
     "'Auction Results Ledger – November 23, 2026' row 8 (20261107-BAA-L208@20261123): hagi_index ['5.5 pct below low. Top lot of the sale.'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
-    "'Auction Results Ledger – November 23, 2026' row 10 (20261107-BAA-L159@20261123): hagi_index ['so price stays blank. The CHF 2700000 post-sale ask is not a realised price.'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded."
+    "'Auction Results Ledger – November 23, 2026' row 10 (20261107-BAA-L159@20261123): hagi_index ['so price stays blank. The CHF 2700000 post-sale ask is not a realised price.'] is not one of ['BMW CI', 'HAGI F', 'HAGI P', 'HAGI Top', 'MBCI', 'MBCI Emerging']; kept as recorded.",
+    "'Auction Results Ledger – December 21, 2026' row 5 (20261209-RMS-L108@20261221): premium_included is blank on a row with no price; read as unknown.",
+    "'Auction Results Ledger – December 21, 2026' row 7 (20261209-RMS-L110@20261221): premium_included is blank on a row with no price; read as unknown.",
+    "'Auction Results Ledger – December 21, 2026' row 9 (20261209-RMS-L112@20261221): premium_included is blank on a row with no price; read as unknown.",
+    "'Auction Results Ledger – December 21, 2026' row 10 (20261209-RMS-L113@20261221): premium_included is blank on a row with no price; read as unknown.",
+    "'Auction Results Ledger – December 21, 2026' row 14 (20261209-RMS-L117@20261221): premium_included is blank on a row with no price; read as unknown."
   ],
   "schema_gaps": [
     "Outlier status (charity lots, one-off coachbuilt commissions, works competition cars, specification-premium cars) exists only as free text in `notes`. It is not machine-readable; review_queue.csv lists candidate rows for a human to triage. A structured column is needed."
-  ]
+  ],
+  "counts": {
+    "rows_read": 356,
+    "rows_after_dedupe": 314,
+    "rows_superseded": 42,
+    "rows_by_house": {
+      "Artcurial": 10,
+      "Barrett-Jackson": 1,
+      "Bonhams": 18,
+      "Bonhams|Cars Online": 9,
+      "Broad Arrow": 70,
+      "Dorotheum": 4,
+      "Gooding Christie's": 35,
+      "Mecum": 2,
+      "RM Sotheby's": 102,
+      "duPont REGISTRY Live": 63
+    },
+    "rows_missing_high_estimate_usd": 132,
+    "rows_missing_published_estimate": 132,
+    "rows_missing_price": 39,
+    "rows_missing_price_by_outcome": {
+      "not_sold": 36,
+      "sold": 2,
+      "withdrawn": 1
+    },
+    "rows_by_status": {
+      "CONFIRMED": 204,
+      "REPORTED": 106,
+      "UNVERIFIED": 4
+    },
+    "rows_by_premium_included": {
+      "no": 20,
+      "unknown": 61,
+      "yes": 233
+    },
+    "rows_by_result_state": {
+      "not_sold": 36,
+      "sold_with_price": 275,
+      "sold_without_price": 2,
+      "withdrawn": 1
+    },
+    "rows_with_estimate_currency_unlike_price_currency": 37
+  },
+  "review_queue_count": 64
 }
