@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bidding heat - Market Interest Index</title>
+    <meta name="description" content="Every lot from the livestreamed sales, in the order it sold: where bidding passed the low estimate and where it stopped short.">
+    <link rel="icon" href="mii-logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
+    <link rel="stylesheet" href="heat.css?v=1">
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" defer></script>
+    <script src="heat.js?v=1" defer></script>
+</head>
+<body>
+<div class="wrap">
+    <header class="top">
+        <a class="brand" href="index.html"><img src="mii-logo.svg" alt="" width="34" height="34"><span>Market Interest Index</span></a>
+        <nav aria-label="Main">
+            <a href="index.html">Overview</a>
+            <a href="mai.html">Apex Index</a>
+            <a href="heat.html" aria-current="page">Bidding heat</a>
+            <a href="index-lots.html">Index sales</a>
+            <a href="analytics.html">Model comparison</a>
+            <a href="analyze.html">Data analysis</a>
+        </nav>
+        <span class="fresh" id="fresh"></span>
+    </header>
+    <main>
+        <section class="intro">
+            <h1 id="headline">Bidding heat</h1>
+            <p>Each block is one lot, in the order it crossed the stage. Orange means the room kept bidding past the low estimate. Grey means it stopped short.</p>
+        </section>
+        <p id="status" role="status">Loading the sales</p>
+        <div id="content" hidden>
+            <div class="keys">
+                <div class="legend" id="legend"></div>
+                <div class="legend ink"><span><i class="bmw"></i>BMW CI</span><span><i class="mb"></i>MBCI</span><button type="button" id="only" aria-pressed="false">Show index cars only</button></div>
+            </div>
+            <div class="row head" aria-hidden="true"><span>Sale</span><span>First lot to last</span><span class="r">Reached low estimate</span></div>
+            <div id="sales"></div>
+            <section class="sale" aria-labelledby="saleName">
+                <h2 id="saleName"></h2>
+                <p class="sub" id="saleSub"></p>
+                <div class="stage">
+                    <div class="lot" id="lot" aria-live="polite"></div>
+                    <div class="sky"><div class="bars" id="bars" role="group" aria-label="Lots in this sale"></div><div class="line"></div></div>
+                    <p class="note">The dark line is the low estimate. The taller a bar above it, the further bidding went past.</p>
+                </div>
+            </section>
+            <div class="two">
+                <section><h2 id="ixHead"></h2><p class="sub">Lots where bidding reached the low estimate.</p><div id="rates"></div><p class="sub" id="ixNote"></p></section>
+                <section><h2>The index cars rooms fought over</h2><table><thead><tr><th scope="col">Car</th><th scope="col">Last bid</th><th scope="col">Against low estimate</th></tr></thead><tbody id="best"></tbody></table></section>
+            </div>
+            <footer id="foot"></footer>
+        </div>
+    </main>
+</div>
+</body>
+</html>

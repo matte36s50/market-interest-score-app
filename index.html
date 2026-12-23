@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#0d0e10">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Market Interest Index: collector car market interest">
-    <meta property="og:description" content="Which collector cars buyers are watching, bidding on and talking about, from Bring a Trailer auction data, with the HAGI BMW and Mercedes-Benz indexes highlighted.">
+    <meta property="og:description" content="Which collector cars draw the most interest, from Bring a Trailer auction data, with the HAGI BMW and Mercedes-Benz indexes highlighted.">
     <meta property="og:url" content="https://matte36s50.github.io/market-interest-score-app/">
     <meta property="og:image" content="https://matte36s50.github.io/market-interest-score-app/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -34,6 +34,7 @@
             <nav class="main-nav" aria-label="Main">
                 <a href="index.html" aria-current="page">Overview</a>
                 <a href="mai.html">Apex Index</a>
+                <a href="heat.html">Bidding heat</a>
                 <a href="index-lots.html">Index sales</a>
                 <a href="analytics.html">Model comparison</a>
                 <a href="analyze.html">Data analysis</a>
@@ -121,7 +122,7 @@
                     <div>
                         <span class="kicker">HAGI index spotlight</span>
                         <h2 id="ciTitle">HAGI BMW Classic Index</h2>
-                        <p id="ciSub">How much attention the 16 cars in the BMW CI draw on Bring a Trailer, against every BMW and the whole market.</p>
+                        <p id="ciSub">How much interest the 16 cars in the BMW CI draw on Bring a Trailer, against every BMW and the whole market.</p>
                     </div>
                     <div class="seg" id="ciSeg" role="group" aria-label="HAGI index">
                         <button data-index="bmw-ci" aria-pressed="true">BMW CI</button>
@@ -153,7 +154,7 @@
                 <div>
                     <span class="kicker">Value map</span>
                     <h2 id="mapTitle">Where interest outruns price</h2>
-                    <p>Each dot is a model. Pricier cars naturally draw more attention, so the line shows the interest a model's price predicts. Dots above it pull more attention than their price explains.</p>
+                    <p>Each dot is a model. Pricier cars naturally draw more interest, so the line shows the interest a model's price predicts. Dots above it draw more interest than their price explains.</p>
                 </div>
                 <div class="seg" id="mapSeg" role="group" aria-label="Highlight">
                     <button data-map="ci" aria-pressed="true">Highlight BMW CI</button>
@@ -228,7 +229,7 @@
             <div class="section-head">
                 <div>
                     <span class="kicker">Models</span>
-                    <h2 id="modelsTitle">The most-watched models</h2>
+                    <h2 id="modelsTitle">The models drawing the most interest</h2>
                     <p id="modelsSub"></p>
                 </div>
             </div>
@@ -360,7 +361,7 @@
 
     <script src="mii-normalize.js?v=13"></script>
     <script src="hagi-indexes.js?v=1"></script>
-    <script src="app.js?v=13"></script>
+    <script src="app.js?v=14"></script>
     <script src="explainer.js?v=3"></script>
 </body>
 </html>

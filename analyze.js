@@ -1245,7 +1245,7 @@ function renderSpecialOutlier(type) {
         rows = [...data].sort((a, b) =>
             (parseFloat(b.views) / parseFloat(b.bids)) - (parseFloat(a.views) / parseFloat(a.bids))
         ).slice(0, 20);
-        title = 'High Views / Low Bids (Most "Watched but Not Bought")';
+        title = 'High Views / Low Bids (Most "Viewed but Not Bought")';
         cols = ['Views', 'Bids', 'View/Bid Ratio'];
         renderSpecialTable(rows, title, r => {
             const views = parseFloat(r.views);
