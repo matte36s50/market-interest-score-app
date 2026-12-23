@@ -193,7 +193,7 @@
                     <li>Replicas, recreations, tributes, continuation cars and later bodies "in the style of" the original are left out.</li>
                     <li>A sold price under 40% of the car's other results is set aside as most likely not the car the title says (a project, a shell, a mislabelled listing). It stays listed, faded, but counts in no figure.</li>
                     <li><span class="tag tag-mtd">this month</span> Bring a Trailer results from the month in progress. MAI counts a Bring a Trailer month only once it is complete, so these are in no score yet.</li>
-                    <li><span class="tag tag-hl">highlight</span> among its sale's top 10% of lots, the ones the Apex Index scores.</li>
+                    <li><span class="tag tag-hl">highlight</span> among its sale's best lots, the ones the Apex Index scores.</li>
                     <li><span class="tag tag-race">race car</span> the title says it is a competition car (Group A, a works rally car, a converted racer). It counts as the car it is, in every figure.</li>
                     <li>Where one of HAGI's cars covers models that sell at different levels, each model has its own row (HAGI's "635CSi &amp; M635CSi" is a 635CSi row and an M635CSi row), so a median is one model's.</li>
                     <li>Cars &amp; Bids is not included. A live lot links to the auction house's own page where the store has one.</li>
@@ -289,7 +289,7 @@
             var out = [];
             if (l.source === 'bat_month_to_date') out.push('<span class="tag tag-mtd" title="Closed this month on Bring a Trailer; not in MAI until the month is complete">this month</span>');
             if (isTrue(l.race)) out.push('<span class="tag tag-race" title="The title says it is a competition car. It counts as the car it is.">race car</span>');
-            if (isTrue(l.highlight)) out.push('<span class="tag tag-hl" title="Among its sale\'s top 10% of lots, the ones the Apex Index scores">highlight</span>');
+            if (isTrue(l.highlight)) out.push('<span class="tag tag-hl" title="Among its sale\'s best lots, the ones the Apex Index scores">highlight</span>');
             if (isTrue(l.suspect)) out.push('<span class="tag tag-up" title="Under 40% of the car\'s other results: most likely not the car the title says. Counts in no figure.">set aside</span>');
             return out.join(' ');
         }

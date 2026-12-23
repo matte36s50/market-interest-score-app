@@ -240,8 +240,8 @@
             <div class="chart-container mb-6">
                 <div class="flex items-center justify-between mb-4">
                     <div>
-                        <h2 class="font-semibold text-ink">Weighted Component Contribution — Top Manufacturers</h2>
-                        <p class="text-xs text-faint mt-0.5">Weighted contribution of each component to the final MII score (top 15 by avg MII)</p>
+                        <h2 class="font-semibold text-ink">What Drives Each Make’s Interest</h2>
+                        <p class="text-xs text-faint mt-0.5">Where each make ranks on every signal, all signals counted equally, so the totals are not MII scores (top 15 by MII)</p>
                     </div>
                     <div class="flex items-center gap-2">
                         <label class="text-xs text-faint">Quarter:</label>
@@ -745,24 +745,21 @@
                 </div>
             </div>
 
-            <!-- Methodology: nominal vs effective weights, version, noise floor -->
+            <!-- Methodology: signal coverage, version, noise floor -->
             <div class="bg-white border border-line rounded-xl p-5 mb-6">
                 <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
                     <h3 class="font-semibold text-ink">How This Score Is Built</h3>
                     <span class="text-xs text-faint font-mono">methodology <span id="miiVersion" class="text-amber-700">—</span></span>
                 </div>
                 <p class="text-sm text-mute mb-4">
-                    Published weights are <em>nominal</em>. An input a row has no value for is dropped and the
-                    remaining weights are renormalised &mdash; never imputed &mdash; so the weight an input
-                    actually carries depends on how widely it is measured. Quote the effective column.
+                    Each signal ranks a car against the others sold that month. A signal a car has no value for
+                    is left out, never guessed. Coverage is the share of rows each signal was measured for.
                 </p>
                 <div class="overflow-x-auto">
                     <table class="w-full text-sm" id="weightTable">
                         <thead>
                             <tr class="text-xs text-faint uppercase tracking-wider border-b border-line">
                                 <th class="text-left py-2 pr-4 font-medium">Input</th>
-                                <th class="text-right py-2 px-3 font-medium">Nominal</th>
-                                <th class="text-right py-2 px-3 font-medium">Effective</th>
                                 <th class="text-right py-2 px-3 font-medium">Coverage</th>
                                 <th class="text-left py-2 pl-3 font-medium">Status</th>
                             </tr>
@@ -818,11 +815,11 @@
     <footer class="border-t border-line mt-12 py-6">
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-[13px] text-mute">
             <span>Market Interest Index</span>
-            <span>Bring a Trailer data, refreshed twice daily at 06:00 and 18:00 UTC</span>
+            <span>Bring a Trailer data, refreshed daily</span>
         </div>
     </footer>
 
     <script src="mii-normalize.js?v=13"></script>
-    <script src="analyze.js?v=9"></script>
+    <script src="analyze.js?v=10"></script>
 </body>
 </html>

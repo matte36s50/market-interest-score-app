@@ -1271,7 +1271,7 @@ function renderCI() {
             : 'average MII of traded constituents'}</div></div><span class="s-value big${ci.thin ? ' is-thin' : ''}" ${ci.thin ? 'title="Fewer than 4 of the index\'s cars sold: indicative only"' : ''}>${fmt1(ci.basket)}</span></div>
         <div class="ci-stat"><span class="s-label">vs the market</span><span class="s-value ${gapCls(gapMarket)}">${gapMarket == null ? '—' : signed(gapMarket)}</span></div>
         <div class="ci-stat"><span class="s-label">vs all ${esc(makeName)}</span><span class="s-value ${gapCls(gapMake)}">${gapMake == null ? '—' : signed(gapMake)}</span></div>
-        <div class="ci-stat"><div><div class="s-label">${esc(idx.short)} attention</div><div class="s-note" style="text-align:left">search, YouTube, social · ${ci.attended} of ${ci.total}, traded or not</div></div><span class="s-value">${ci.attention == null ? '—' : fmt1(ci.attention)}</span></div>
+        <div class="ci-stat"><div><div class="s-label">${esc(idx.short)} search and social</div><div class="s-note" style="text-align:left">Google, YouTube and social media · ${ci.attended} of ${ci.total}, traded or not</div></div><span class="s-value">${ci.attention == null ? '—' : fmt1(ci.attention)}</span></div>
         <div class="ci-stat"><div><div class="s-label">Constituents with sales</div>${idx.constituents.some(c => c.count > 1) ? '<div class="s-note" style="text-align:left">a group shared by several cars counts for each</div>' : ''}</div><span class="s-value">${ci.present}<span class="muted" style="font-size:15px;font-weight:500"> / ${ci.total}</span></span></div>
         <div class="ci-stat"><span class="s-label">Auctions</span><span class="s-value">${fmtInt(ci.auctions)}</span></div>
         <div class="ci-stat"><span class="s-label">Median constituent price</span><span class="s-value">${formatPrice(median(priced.map(i => i.s.avgPrice)))}</span></div>`;
@@ -1281,7 +1281,7 @@ function renderCI() {
     const baseTo = key === 'YTD' ? DS.ytdTo : key;
     const items = ci.items.slice().sort((a, b) => (b.s?.mii ?? -1) - (a.s?.mii ?? -1) || (b.a ?? -1) - (a.a ?? -1));
     grid.innerHTML = items.map(({ c, s, a }) => {
-        const att = a != null ? `<span title="Search, YouTube and social, ranked among all models that month">Attention ${fmt1(a)}</span>` : '';
+        const att = a != null ? `<span title="Search, YouTube and social, ranked among all models that month">Search and social ${fmt1(a)}</span>` : '';
         const tags = [
             c.added ? `<span class="tag new">Added ${esc(c.added)}</span>` : '',
             c.approx ? `<span class="tag" title="${esc(c.approx)}">≈ group match</span>` : ''
@@ -1343,7 +1343,7 @@ function renderCIChart() {
     const selIdx = STATE.period === 'YTD' ? -1 : months.indexOf(STATE.period);
     const series = [
         { label: idx.short, data: basket, color: p.ci, width: 2.75, thin },
-        ...(attention.some(v => v != null) ? [{ label: 'Attention', data: attention, color: p.ci, width: 2, dash: [5, 4] }] : []),
+        ...(attention.some(v => v != null) ? [{ label: 'Search and social', data: attention, color: p.ci, width: 2, dash: [5, 4] }] : []),
         { label: `All ${mk(idx.make)}`, data: makeLine, color: p.bmw, width: 2 },
         { label: 'Market', data: market, color: p.market, width: 2 }
     ];
@@ -1378,7 +1378,7 @@ function renderCIChart() {
                         label: ctx => ` ${ctx.dataset.label}  ${fmt1(ctx.parsed.y)}`,
                         footer: items => {
                             const ci = ciPeriod(months[items[0].dataIndex]);
-                            return `${ci.present} of ${ci.total} constituents had sales` + (ci.attention != null ? ` · attention covers ${ci.attended}` : '') +
+                            return `${ci.present} of ${ci.total} constituents had sales` + (ci.attention != null ? ` · search and social covers ${ci.attended}` : '') +
                                 (ci.thin ? `\nThin: only ${ci.cars} of the index's cars sold` : '');
                         }
                     }

@@ -130,16 +130,10 @@
         <!-- How it works -->
         <section class="panel p-6 flex flex-col gap-3">
             <h2 class="m-0 text-lg font-semibold">How the score works</h2>
-            <p class="m-0 font-mono text-sm bg-canvas border border-hair rounded-md px-4 py-3 overflow-x-auto whitespace-nowrap">
-                MAI = sum of P ÷ number of events with apex lots
-            </p>
             <ul class="m-0 pl-5 list-disc text-sm text-mute leading-relaxed space-y-1.5 max-w-4xl">
-                <li><b class="text-ink">P</b>: the manufacturer's share of the event's apex lots. Apex-unknown lots are left out of both counts and shown beside the score.</li>
-                <li><b class="text-ink">MAI</b>: the average of P over every event with apex lots, counting 0 where the make had none. So each score is the make's share of all apex lots, the scores add up to 1, and a make that topped one small sale can't outrank one that is among the apex lots everywhere. This is the score the main Apex Index uses.</li>
-                <li><b class="text-ink">Q</b> and <b class="text-ink">R</b> are shown beside the score, not multiplied in, so every sale is scored the same way whether or not it publishes estimates.</li>
-                <li><b class="text-ink">Q</b>: price ÷ high estimate, averaged over apex lots sold with a published price and an estimate. Uses the house's own currency when the price and estimate are in the same currency, otherwise the recorded USD figures. Lots ranked by sold price have no estimate, so they are left out.</li>
-                <li><b class="text-ink">R</b>: sold ÷ (sold + not sold). A sale with the price withheld counts as sold. Withdrawn lots are left out. R reads high at sales without estimates (Mecum, Barrett-Jackson, duPont REGISTRY Live): only sold lots can be ranked by price there, and duPont REGISTRY Live guarantees a sale.</li>
-                <li>Events count equally. Makes are grouped by manufacturer (for example, Mercedes-AMG and Maybach under Mercedes-Benz).</li>
+                <li><b class="text-ink">MAI</b> measures how much of the summit each make holds: its presence among the best lots of every sale. Scores across all makes add up to 1.</li>
+                <li><b class="text-ink">Q</b> compares sold prices with the high estimate, and <b class="text-ink">R</b> is the share of best lots that sold. Both are shown beside the score, not in it. R reads high at sales without estimates.</li>
+                <li>Makes are grouped by manufacturer (for example, Mercedes-AMG and Maybach under Mercedes-Benz).</li>
                 <li>Scores rest on few lots. Check the apex and apex-unknown columns before reading much into a difference.</li>
             </ul>
         </section>
