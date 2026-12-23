@@ -3,7 +3,7 @@
 
 Everything else (pipelines, docs, README, media on hold) stays off the site.
 A data file is included when a page or script names it, so a new page needs no
-change here. The scoring formula is dropped from the ledger file on the way.
+change here. The scoring formula and cut-off are dropped from the ledger file on the way.
 """
 import json, re, shutil, sys
 from pathlib import Path
@@ -36,7 +36,8 @@ def main(out):
         dest.parent.mkdir(parents=True, exist_ok=True)
         if name == "data/ledger/mai_ledger.json":
             ledger = json.loads((ROOT / name).read_text(encoding="utf-8"))
-            ledger.pop("mai_formula", None)
+            for key in ("mai_formula", "apex_rule"):
+                ledger.pop(key, None)
             dest.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
         else:
             shutil.copy2(ROOT / name, dest)
