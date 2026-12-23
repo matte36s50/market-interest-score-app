@@ -54,7 +54,7 @@
 
     <section class="hero page-hero" aria-labelledby="pageTitle">
         <div class="wrap" style="max-width:1280px;padding-left:32px;padding-right:32px">
-            <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="asOf">Weekly Auction Results Ledgers · apex = high estimate, or sold price where there is none, of $500K or more</span></span>
+            <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="asOf">Weekly Auction Results Ledgers</span></span>
             <h1 id="pageTitle">Apex Ledger</h1>
             <p class="lede">The Manufacturer Apex Index rebuilt from the weekly results ledgers. Each lot counts once, at its latest restatement. A lot with no published high estimate is ranked by its sold price, as in the main Apex Index. A lot with neither (unsold, or sold with the price withheld) can't be classed as apex or non-apex, so it is counted separately and never treated as non-apex.</p>
             <div class="hero-meta"><a href="mai.html">Back to the Apex Index</a><span>Built from the weekly Auction Results Ledgers, separately from the store-fed index.</span></div>
@@ -111,7 +111,7 @@
                             <th class="text-right" title="Events where it had an apex lot, of all events with apex lots">Apex at</th>
                             <th class="text-right" title="Average price / high estimate over apex lots sold with a price and an estimate. Shown beside the score, not in it">Q</th>
                             <th class="text-right" title="Average apex sell-through. Shown beside the score, not in it">R</th>
-                            <th class="text-right" title="High estimate of $500K or more, or, with no estimate, sold for $500K or more">Apex</th>
+                            <th class="text-right" title="High-value lots, the ones the score counts">Apex</th>
                             <th class="text-right" title="No USD high estimate and no sold price, so apex status is unknown">Apex unknown</th>
                             <th class="text-right">Non-apex</th>
                             <th class="text-right" title="Apex lots sold with a published price">Apex sold</th>
@@ -131,7 +131,7 @@
         <section class="panel p-6 flex flex-col gap-3">
             <h2 class="m-0 text-lg font-semibold">How the score works</h2>
             <ul class="m-0 pl-5 list-disc text-sm text-mute leading-relaxed space-y-1.5 max-w-4xl">
-                <li><b class="text-ink">MAI</b> measures how much of the summit each make holds: its presence among the best lots of every sale. Scores across all makes add up to 1.</li>
+                <li><b class="text-ink">MAI</b> measures how much of the summit each make holds: its presence among the high-value lots at every sale. Scores across all makes add up to 1.</li>
                 <li><b class="text-ink">Q</b> compares sold prices with the high estimate, and <b class="text-ink">R</b> is the share of best lots that sold. Both are shown beside the score, not in it. R reads high at sales without estimates.</li>
                 <li>Makes are grouped by manufacturer (for example, Mercedes-AMG and Maybach under Mercedes-Benz).</li>
                 <li>Scores rest on few lots. Check the apex and apex-unknown columns before reading much into a difference.</li>
@@ -194,7 +194,7 @@
 
         function renderTiles(d) {
             var sf = d.status_filter;
-            text('asOf', 'Weekly Auction Results Ledgers · as of ' + d.as_of + ' · apex = USD high estimate, or sold price where there is none, of $500K or more');
+            text('asOf', 'Weekly Auction Results Ledgers · as of ' + d.as_of);
             text('tileStatus', sf.included.join(' + '));
             var ex = Object.keys(sf.rows_excluded_by_status).map(function (k) { return sf.rows_excluded_by_status[k] + ' ' + k; });
             text('tileStatusSub', sf.rows_included + ' of ' + sf.rows_in_dataset + ' lots used. Excluded: ' + (ex.length ? ex.join(', ') : 'none') + '.');
