@@ -86,11 +86,10 @@ function injectAuctionCounts(rows, batCounts) {
     });
 }
 
-// MII component weights — the actual formula, kept in sync with mii-normalize.js.
 // The MII inputs and weights, from mii-normalize.js (the one definition),
 // heaviest first, each with a series colour.
-const COMPONENTS = MII.COMPONENTS.slice().sort((a, b) => b.weight - a.weight).map((c, i) => ({
-    key: c.norm, label: c.label, weight: c.weight, get color() { return T().series[i]; }
+const COMPONENTS = MII.COMPONENTS.map((c, i) => ({
+    key: c.norm, label: c.label, get color() { return T().series[i]; }
 }));
 
 const METRIC_LABELS = {
@@ -883,7 +882,7 @@ function renderComponentStacked() {
         data: top15.map(m => {
             const rows = data.filter(r => r.manufacturer === m);
             const avg_norm = rows.length ? avg(rows.map(r => parseFloat(r[c.key])).filter(v => !isNaN(v))) : 0;
-            return +(avg_norm * c.weight * 100).toFixed(2);
+            return +(avg_norm * 100 / COMPONENTS.length).toFixed(2);
         }),
         backgroundColor: hexToRGBA(c.color, 0.85),
         borderColor: c.color,
@@ -908,7 +907,7 @@ function renderComponentStacked() {
                     callbacks: {
                         footer: items => {
                             const total = items.reduce((s, i) => s + i.raw, 0);
-                            return `Total contribution: ${total.toFixed(1)}`;
+                            return `Average rank: ${total.toFixed(1)}`;
                         }
                     }
                 },
@@ -923,7 +922,7 @@ function renderComponentStacked() {
                     stacked: true,
                     grid: { color: T().grid },
                     ticks: { color: T().muted },
-                    title: { display: true, text: 'Weighted Score Contribution', color: T().neutral, font: { size: 10 } },
+                    title: { display: true, text: 'Average rank across signals', color: T().neutral, font: { size: 10 } },
                 },
             },
         }
@@ -1527,7 +1526,7 @@ function interpretCorrelation(r, xLabel, yLabel) {
 // Analyses bat.csv raw rows to find months/days with missing data.
 // ============================================================
 
-// Methodology panel: nominal vs effective weights, the version stamp, and the
+// Methodology panel: signal coverage, the version stamp, and the
 // measured noise floor. Reads MII.effectiveWeights, which recompute() refreshes,
 // so it always describes the data actually on screen rather than the README.
 function renderMethodology() {
@@ -1541,16 +1540,12 @@ function renderMethodology() {
             ok:     ['measured', 'text-up'],
             sparse: ['too few rows to rank', 'text-amber-700'],
             static: ['not varying', 'text-amber-700'],
-            empty:  ['no data — weight redistributed', 'text-down'],
+            empty:  ['no data', 'text-down'],
         };
         body.innerHTML = (MII.effectiveWeights || []).map(w => {
             const [label, cls] = STATUS[w.status] || [w.status, 'text-mute'];
-            // Flag an input whose real contribution is far from its published one.
-            const drift = w.nominal > 0 && Math.abs(w.effective - w.nominal) / w.nominal > 0.25;
             return `<tr class="border-b border-hair">
                 <td class="py-2 pr-4 text-ink">${w.label}</td>
-                <td class="py-2 px-3 text-right font-mono text-mute">${(w.nominal * 100).toFixed(0)}%</td>
-                <td class="py-2 px-3 text-right font-mono ${drift ? 'text-amber-700 font-semibold' : 'text-ink'}">${(w.effective * 100).toFixed(1)}%</td>
                 <td class="py-2 px-3 text-right font-mono text-mute">${(w.coverage * 100).toFixed(1)}%</td>
                 <td class="py-2 pl-3 ${cls}">${label}</td>
             </tr>`;
