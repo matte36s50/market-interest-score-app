@@ -8,3 +8,7 @@ data/ledger/.cache/
 data/ledger/*.csv
 .env
 *service-account*.json
+
+# Written each time the site is built (data/pipelines/score_mii.js)
+data/mii_scores.csv
+data/search_social.csv

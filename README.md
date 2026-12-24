@@ -602,3 +602,7 @@ months, regenerated from the diagnostics.
 ## Contributing
 
 To contribute or report issues, please contact the repository maintainer.
+
+## Where the MII is calculated
+
+`data/pipelines/score_mii.js` scores the market each time the site is built and writes `data/mii_scores.csv` and `data/search_social.csv`. The method is in `data/pipelines/mii_score.js`; neither script is published. To open the pages locally, run `node data/pipelines/score_mii.js`, then `python3 scripts/build-site.py _site`, and serve `_site`.
