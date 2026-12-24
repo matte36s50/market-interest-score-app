@@ -9,9 +9,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
-    <link rel="stylesheet" href="heat.css?v=2">
+    <link rel="stylesheet" href="heat.css?v=3">
     <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" defer></script>
-    <script src="heat.js?v=2" defer></script>
+    <script src="heat.js?v=3" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -36,7 +36,7 @@
         <div id="content" hidden>
             <div class="keys">
                 <div class="legend" id="legend"></div>
-                <div class="legend ink"><span><i class="bmw"></i>BMW CI</span><span><i class="mb"></i>MBCI</span><button type="button" id="only" aria-pressed="false">Show index cars only</button></div>
+                <div class="chips"><span>Mark under a lot: HAGI index car</span><div id="chips" role="group" aria-label="Show only the cars in one HAGI index"></div></div>
             </div>
             <div class="row head" aria-hidden="true"><span>Sale</span><span>First lot to last</span><span class="r">Reached low estimate</span></div>
             <div id="sales"></div>
@@ -51,7 +51,7 @@
             </section>
             <div class="two">
                 <section><h2 id="ixHead"></h2><p class="sub">Lots where bidding reached the low estimate.</p><div id="rates"></div><p class="sub" id="ixNote"></p></section>
-                <section><h2>The index cars rooms fought over</h2><table><thead><tr><th scope="col">Car</th><th scope="col">Last bid</th><th scope="col">Against low estimate</th></tr></thead><tbody id="best"></tbody></table></section>
+                <section><h2>The index cars rooms fought over</h2><table><thead><tr><th scope="col">Car</th><th scope="col">Index</th><th scope="col">Last bid</th><th scope="col">Against low estimate</th></tr></thead><tbody id="best"></tbody></table></section>
             </div>
             <footer id="foot"></footer>
         </div>
