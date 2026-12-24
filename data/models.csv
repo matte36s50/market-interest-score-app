@@ -2,7 +2,7 @@ manufacturer,source_model,model,rule,flag,auctions
 Abarth,Abarth 750 & 850,Abarth 750 & 850,same,,4
 Ac,AC Ace & Aceca,AC Ace & Aceca,same,,2
 Acura,CL,CL,same,,9
-Acura,Integra,Integra,same,,36
+Acura,Integra,Integra,same,,37
 Acura,Integra Type R,Integra Type R,same,,26
 Acura,Legend,Legend,same,,18
 Acura,MDX,MDX,same,,1
@@ -184,7 +184,7 @@ Audi,RS5,RS5,same,,18
 Audi,RS7,RS7,same,,10
 Audi,RSQ8,RSQ8,same,,2
 Audi,S3,S3,same,,1
-Audi,S5,S5,same,,37
+Audi,S5,S5,same,,38
 Audi,S7,S7,same,,3
 Audi,S8,S8,same,,33
 Audi,SQ8,SQ8,same,,2
@@ -496,7 +496,7 @@ Cadillac,Cadillac STS & STS-V,Cadillac STS & STS-V,same,,9
 Cadillac,Cadillac V-12,Cadillac V-12,same,,3
 Cadillac,Cadillac V16,Cadillac V16,same,,2
 Cadillac,Cadillac V8,Cadillac V8,same,,1
-Cadillac,Cadillac XLR,Cadillac XLR,same,,90
+Cadillac,Cadillac XLR,Cadillac XLR,same,,91
 Cadillac,CADILLAC XTS,CADILLAC XTS,same,,4
 Cadillac,CADILLAC XTS LIMOUSINE,CADILLAC XTS LIMOUSINE,same,,1
 Cagiva,CAGIVA ALAZZURRA 650,CAGIVA ALAZZURRA 650,same,,1
@@ -507,7 +507,7 @@ Checker,Checker Marathon,Checker Marathon,same,,4
 Checker,CHECKER SUPERBA,CHECKER SUPERBA,same,,1
 Chevrolet,"150, 210, & Bel Air","150, 210, & Bel Air",same,,9
 Chevrolet,454 SS,454 SS,same,,13
-Chevrolet,Advance Design Pickup,Advance Design Pickup,same,,92
+Chevrolet,Advance Design Pickup,Advance Design Pickup,same,,93
 Chevrolet,AK Series Pickup,AK Series Pickup,same,,12
 Chevrolet,Astro,Astro,same,,14
 Chevrolet,Avalanche,Avalanche,same,,24
@@ -628,7 +628,7 @@ Chevrolet,CORVETTE STINGRAY,CORVETTE STINGRAY,same,,8
 Chevrolet,CORVETTE STINGRAY CONVERTIBLE,CORVETTE STINGRAY CONVERTIBLE,same,,42
 Chevrolet,CORVETTE STINGRAY CONVERTIBLE 62,CORVETTE STINGRAY CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE STINGRAY COUPE,CORVETTE STINGRAY COUPE,same,,55
-Chevrolet,CORVETTE Z06,CORVETTE Z06,same,,149
+Chevrolet,CORVETTE Z06,CORVETTE Z06,same,,150
 Chevrolet,CORVETTE Z06 104,CORVETTE Z06,listing counter,,1
 Chevrolet,CORVETTE Z06 188,CORVETTE Z06,listing counter,,1
 Chevrolet,CORVETTE Z06 212,CORVETTE Z06,listing counter,,1
@@ -993,7 +993,7 @@ Ferrari,365 GT 2+2,365 GT 2+2,same,,9
 Ferrari,365 GT4 2+2/400/400i/412,365 GT4 2+2/400/400i/412,same,,13
 Ferrari,365 GTC/4,365 GTC/4,same,,3
 Ferrari,456,456,same,,26
-Ferrari,458,458,same,,62
+Ferrari,458,458,same,,63
 Ferrari,488,488,same,,46
 Ferrari,488 GTB,488 GTB,same,,1
 Ferrari,488 Pista,488 Pista,same,,1
@@ -1003,7 +1003,7 @@ Ferrari,575M,575M,same,,14
 Ferrari,599 GTB & GTO,599 GTB & GTO,same,,8
 Ferrari,"599 GTB, GTO, & SA Aperta","599 GTB, GTO, & SA Aperta",same,,21
 Ferrari,612 Scaglietti,612 Scaglietti,same,,19
-Ferrari,812,812,same,,37
+Ferrari,812,812,same,,38
 Ferrari,Berlinetta Boxer,Berlinetta Boxer,same,,6
 Ferrari,California,California,same,,49
 Ferrari,Daytona,Daytona,same,,6
@@ -1146,7 +1146,7 @@ Ford,MUSTANG 922,MUSTANG,listing counter,catch-all,1
 Ford,Mustang 1964.5-1966,Mustang 1964.5-1966,same,,58
 Ford,Mustang 1967-1968,Mustang 1967-1968,same,,25
 Ford,Mustang 1969-1973,Mustang 1969-1973,same,,30
-Ford,MUSTANG BOSS 302,MUSTANG BOSS 302,same,,23
+Ford,MUSTANG BOSS 302,MUSTANG BOSS 302,same,,24
 Ford,MUSTANG BOSS 302 122,MUSTANG BOSS 302,listing counter,,1
 Ford,MUSTANG BOSS 302 LAGUNA SECA,MUSTANG BOSS 302 LAGUNA SECA,same,,10
 Ford,MUSTANG BOSS 351,MUSTANG BOSS 351,same,,3
@@ -1591,7 +1591,7 @@ Jaguar,XJ40 XJ,XJ40 XJ,same,,8
 Jaguar,XJS,XJS,same,,129
 Jaguar,XK,XK,same,,52
 Jaguar,XK120,XK120,same,,31
-Jaguar,XK140,XK140,same,,27
+Jaguar,XK140,XK140,same,,28
 Jaguar,XK150,XK150,same,,11
 Jaguar,XK8,XK8,same,,90
 Jaguar,XKE Series I,XKE Series I,same,,76
@@ -2935,7 +2935,7 @@ Spartan,SPARTAN FMC PUMPER,SPARTAN FMC PUMPER,same,,1
 Spartan,SPARTAN TRAVEL TRAILER,SPARTAN TRAVEL TRAILER,same,,1
 Speed Utv,SPEED UTV BAJA BANDIT RG,SPEED UTV BAJA BANDIT RG,same,,1
 Speed Utv,SPEED UTV EL DIABLO,SPEED UTV EL DIABLO,same,,1
-Spyker,Spyker C8,Spyker C8,same,,4
+Spyker,Spyker C8,Spyker C8,same,,5
 Stewart & Stevenson,STEWART AND STEVENSON M 1078 A1,STEWART AND STEVENSON M 1078 A1,same,,1
 Stewart & Stevenson,STEWART STEVENSON LMTV M,STEWART STEVENSON LMTV M,same,,1
 Stewart & Stevenson,STEWART STEVENSON M1085,STEWART STEVENSON M1085,same,,1
@@ -2976,7 +2976,7 @@ Sunbeam,Sunbeam Alpine,Sunbeam Alpine,same,,10
 Sunbeam,SUNBEAM IMP,SUNBEAM IMP,same,,1
 Sunbeam,SUNBEAM IMP 3,SUNBEAM IMP,listing counter,,1
 Sunbeam,SUNBEAM S8,SUNBEAM S8,same,,1
-Sunbeam,Sunbeam Tiger,Sunbeam Tiger,same,,24
+Sunbeam,Sunbeam Tiger,Sunbeam Tiger,same,,25
 Suzuki,Suzuki Alto,Suzuki Alto,same,,1
 Suzuki,SUZUKI ALTO WORKS IE,SUZUKI ALTO WORKS IE,same,,1
 Suzuki,SUZUKI ALTO WORKS TWIN CAM TURBO,SUZUKI ALTO WORKS TWIN CAM TURBO,same,,1
