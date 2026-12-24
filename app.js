@@ -1,5 +1,6 @@
 // S3 CSV URLs
-const CSV_URL = "https://my-mii-reports.s3.us-east-2.amazonaws.com/mii_results_latest.csv";
+// Every model month, already scored (data/pipelines/score_mii.js).
+const CSV_URL = "data/mii_scores.csv";
 const BAT_CSV_URL = "https://my-mii-reports.s3.us-east-2.amazonaws.com/bat.csv";
 
 // Lot-level index from bat.csv: "make|normalizedModel" -> array of individual auction records.
@@ -192,7 +193,7 @@ async function loadCSVData() {
     try {
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), 15000);
-        const response = await MII.fetchCsv(CSV_URL, { mode: 'cors', signal: controller.signal, headers: { 'Accept': 'text/csv' } });
+        const response = await fetch(CSV_URL, { mode: 'cors', signal: controller.signal, headers: { 'Accept': 'text/csv' } });
         clearTimeout(timeoutId);
 
         if (!response.ok) {
@@ -2109,14 +2110,8 @@ async function initializeApp() {
         Chart.defaults.animation.duration = 450;
 
         const [rawData, batCounts] = await Promise.all([loadCSVData(), loadBatAuctionCounts(), MII.ready]);
-        // One row per model per month before the lot counts go on: a duplicate
-        // name would otherwise be credited with the same lots twice.
-        MII.canonicalize(rawData);
         injectAuctionCounts(rawData, batCounts);
-        // Percentile ranks are taken once, over every car of each month in
-        // every class, so a car's score does not change when the view is
-        // narrowed to one class.
-        MII.recompute(rawData);
+        MII.assess(rawData);
         RAW_ROWS = rawData;
 
         const wanted = readURL();
@@ -2143,7 +2138,7 @@ async function initializeApp() {
             <div class="error-card">
                 <h2>Could not load the MII data</h2>
                 <p>${esc(error.message)}</p>
-                <p style="font-size:12.5px;color:#9a9ca3">Check the browser console, the S3 bucket's public read and CORS settings, and your connection. Source: ${esc(CSV_URL)}</p>
+                <p style="font-size:12.5px;color:#9a9ca3">Check your connection and try again. File: ${esc(CSV_URL)}</p>
                 <button onclick="location.reload()" class="btn">Try again</button>
             </div>`;
     }

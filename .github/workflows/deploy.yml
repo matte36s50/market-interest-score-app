@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The scraper finishes in the early afternoon, UTC. Scores are worked out here,
+  # so the site is rebuilt after it, and once more in case it ran late.
+  schedule:
+    - cron: '37 15 * * *'
+    - cron: '37 20 * * *'
 
 permissions:
   contents: read
@@ -22,6 +27,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Scores are worked out here, not in the visitor's browser. If this fails the
+      # live site stays as it was.
+      - name: Score the market
+        run: |
+          node scripts/test-mii-signals.js | tail -1
+          node data/pipelines/score_mii.js
       # Only what the pages load. The scripts, docs and README stay off the site.
       - name: Collect the site's files
         run: python3 scripts/build-site.py _site

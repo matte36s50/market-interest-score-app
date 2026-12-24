@@ -7,7 +7,8 @@ const T = () => window.SITE_THEME;
 // trends, outlier detection, and correlation explorer.
 // ============================================================
 
-const CSV_URL = "https://my-mii-reports.s3.us-east-2.amazonaws.com/mii_results_latest.csv";
+// Every model month, already scored (data/pipelines/score_mii.js).
+const CSV_URL = "data/mii_scores.csv";
 const BAT_CSV_URL = "https://my-mii-reports.s3.us-east-2.amazonaws.com/bat.csv";
 
 async function loadBatAuctionCounts() {
@@ -86,8 +87,7 @@ function injectAuctionCounts(rows, batCounts) {
     });
 }
 
-// The MII inputs and weights, from mii-normalize.js (the one definition),
-// heaviest first, each with a series colour.
+// The MII inputs, each with a series colour.
 const COMPONENTS = MII.COMPONENTS.map((c, i) => ({
     key: c.norm, label: c.label, get color() { return T().series[i]; }
 }));
@@ -280,7 +280,7 @@ async function loadData() {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-        const res = await MII.fetchCsv(CSV_URL, {
+        const res = await fetch(CSV_URL, {
             mode: 'cors',
             signal: controller.signal,
             headers: { 'Accept': 'text/csv' }
@@ -311,14 +311,8 @@ async function init() {
         ]);
         rawData = loadedData;
         batRawRows = batResult.rows;
-        // One row per model per month before the lot counts go on: a
-        // duplicate name would otherwise be credited with the same lots twice.
-        if (window.MII) MII.canonicalize(rawData);
         injectAuctionCounts(rawData, batResult.counts);
-
-        // Replace upstream min-max normalization with percentile ranks and
-        // recompute mii_score before filtering/aggregation (mii-normalize.js).
-        if (window.MII) MII.recompute(rawData);
+        if (window.MII) MII.assess(rawData);
 
         const rawCount = rawData.length;
 
@@ -735,7 +729,7 @@ function renderComponents() {
 function renderRadarChart(selected, market, mfrLabel) {
     destroyChart('radar');
     const ctx = document.getElementById('radarChart').getContext('2d');
-    // Flag inputs the recompute found empty/static/sparse, so an axis that is
+    // Flag inputs found empty/static/sparse, so an axis that is
     // charting zero purely because the signal is unmeasured says so.
     const labels = COMPONENTS.map(c => c.label +
         (window.MII ? MII.qualitySuffix(c.key.replace(/_normalized$/, '')) : ''));
@@ -806,7 +800,7 @@ function renderRadarChart(selected, market, mfrLabel) {
 function renderComponentBar(selected, market, mfrLabel) {
     destroyChart('componentBar');
     const ctx = document.getElementById('componentBarChart').getContext('2d');
-    // Flag inputs the recompute found empty/static/sparse, so an axis that is
+    // Flag inputs found empty/static/sparse, so an axis that is
     // charting zero purely because the signal is unmeasured says so.
     const labels = COMPONENTS.map(c => c.label +
         (window.MII ? MII.qualitySuffix(c.key.replace(/_normalized$/, '')) : ''));
@@ -1527,7 +1521,7 @@ function interpretCorrelation(r, xLabel, yLabel) {
 // ============================================================
 
 // Methodology panel: signal coverage, the version stamp, and the
-// measured noise floor. Reads MII.effectiveWeights, which recompute() refreshes,
+// measured noise floor. Reads MII.dataQuality, which assess() refreshes,
 // so it always describes the data actually on screen rather than the README.
 function renderMethodology() {
     if (!window.MII) return;
@@ -1542,7 +1536,7 @@ function renderMethodology() {
             static: ['not varying', 'text-amber-700'],
             empty:  ['no data', 'text-down'],
         };
-        body.innerHTML = (MII.effectiveWeights || []).map(w => {
+        body.innerHTML = MII.COMPONENTS.map(c => MII.dataQuality[c.raw]).map(w => {
             const [label, cls] = STATUS[w.status] || [w.status, 'text-mute'];
             return `<tr class="border-b border-hair">
                 <td class="py-2 pr-4 text-ink">${w.label}</td>

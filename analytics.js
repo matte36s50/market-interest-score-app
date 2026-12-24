@@ -9,13 +9,12 @@ const T = () => window.SITE_THEME;
 // Styling follows the shared light theme (mii-light-theme.js/.css); series
 // accents are chosen to read well on white.
 
-const CSV_URL = "https://my-mii-reports.s3.us-east-2.amazonaws.com/mii_results_latest.csv";
+// Every model month, already scored (data/pipelines/score_mii.js).
+const CSV_URL = "data/mii_scores.csv";
 
-// The dimensions of a model's MII profile: the MII inputs and their weights,
-// from mii-normalize.js (the one definition), so the similarity distance
-// always weighs the inputs as the score does.
+// The dimensions of a model's MII profile: the MII inputs.
 const SHORT_LABELS = { 'Sale Price': 'Price', 'Bid Activity': 'Bids', 'View Count': 'Views', 'Enduring Interest': 'Enduring' };
-const PROFILE_DIMS = MII.COMPONENTS.map(c => ({ key: c.norm, label: SHORT_LABELS[c.label] || c.label, weight: c.weight }));
+const PROFILE_DIMS = MII.COMPONENTS.map(c => ({ key: c.norm, label: SHORT_LABELS[c.label] || c.label }));
 
 // Axis label with a data-quality flag from MII.dataQuality, so a dead or
 // static input reads as such instead of silently charting as zero.
@@ -54,7 +53,7 @@ let marketViewsByQuarter = {};    // month -> typical views per sale (lot-weight
 async function loadCSV() {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 15000);
-    const response = await MII.fetchCsv(CSV_URL, {
+    const response = await fetch(CSV_URL, {
         mode: 'cors',
         signal: controller.signal,
         headers: { 'Accept': 'text/csv' }
@@ -80,9 +79,7 @@ async function loadCSV() {
 }
 
 function buildModels(rawData) {
-    // Replace the upstream min-max normalization with percentile ranks and
-    // recompute mii_score before profiles/benchmarks are built (mii-normalize.js).
-    if (window.MII) MII.recompute(rawData);
+    if (window.MII) MII.assess(rawData);
 
     // String() guards: model names like "959" or "2002" must never be treated
     // as numbers anywhere downstream (sorting, .toLowerCase searches, keys).
@@ -174,14 +171,13 @@ function buildModels(rawData) {
 
 // ---- Similarity ----
 
-// Weighted Euclidean distance between two profiles. Normalized inputs live in
-// [0,1] and similarity weights sum to 1, so the distance is also in [0,1].
+// Distance between two profiles, every input counting equally. The inputs are
+// ranks in [0,1], so the distance is too.
 function profileDistance(a, b) {
     let sum = 0;
     PROFILE_DIMS.forEach((dim, i) => {
-        if (dim.weight === 0) return;
         const d = a[i] - b[i];
-        sum += dim.weight * d * d;
+        sum += d * d / PROFILE_DIMS.length;
     });
     return Math.sqrt(sum);
 }

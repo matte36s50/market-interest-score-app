@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Tests for the measured-signal join in mii-normalize.js.
+// Tests for the measured-signal join in data/pipelines/mii_score.js.
 //
 // The join is the seam where this repo's collected CSVs meet the upstream MII
 // results, and it has to get three things right: fill a missing input, replace
@@ -8,7 +8,7 @@
 //
 // Run: node scripts/test-mii-signals.js
 
-const { MII } = require('../mii-normalize.js');
+const { MII } = require('../data/pipelines/mii_score.js');
 
 let failures = 0;
 

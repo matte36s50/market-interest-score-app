@@ -9,6 +9,7 @@ import json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+BUILT = ["data/mii_scores.csv", "data/search_social.csv"]
 HOLD = {"explainer.js"}  # the explainer film is off the site for now
 
 
@@ -21,6 +22,10 @@ def data_files(files):
     for p in files:
         if p.suffix in (".html", ".js"):
             named |= set(re.findall(r"data/[\w./-]+\.(?:csv|json)", p.read_text(encoding="utf-8")))
+    # Made when the site is built, so a missing one means scoring was skipped.
+    missing = [n for n in BUILT if not (ROOT / n).is_file()]
+    if missing:
+        sys.exit(f"missing {', '.join(missing)}: run node data/pipelines/score_mii.js first")
     return sorted(n for n in named if (ROOT / n).is_file())
 
 
