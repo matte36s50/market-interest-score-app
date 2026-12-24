@@ -10,7 +10,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILT = ["data/mii_scores.csv", "data/search_social.csv"]
-HOLD = {"explainer.js"}  # the explainer film is off the site for now
+# Off the site: the explainer film, and the ledger page, whose scores use a
+# different method from the main Apex page and disagree with it.
+HOLD = {"explainer.js", "mai-ledger.html"}
 
 
 def pages():

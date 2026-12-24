@@ -28,10 +28,12 @@
         return heat < 75 ? 2 : heat < 85 ? 3 : 4;
     }
 
-    function saleName(event, session) {
+    // "RM Monterey Thursday": the auction house, the sale, then the session.
+    var HOUSE = { "RM Sotheby's": 'RM', "Gooding Christie's": 'Gooding Christie’s' };
+    function saleName(event, session, house) {
         var name = event.replace(/ 20\d\d$/, '').replace(/^The /, '').replace(/ Auction$/, '').replace(/ Concours$/, '').replace(/^RM /, '');
         session = String(session || '').replace(/^Day \d+ · /, '').replace(/^cars$/, '');
-        return session ? name + ' ' + session : name;
+        return [HOUSE[house] || house, name, session].filter(Boolean).join(' ');
     }
 
     // A session's own date when it has one, otherwise the month of the sale: a
@@ -73,7 +75,7 @@
             var heat = num(r.heat_across_sales) || 0, key = r.event + '|' + r.session;
             var sale = byKey[key];
             if (!sale) {
-                sale = byKey[key] = { name: saleName(r.event, r.session), date: dateLabel(r.session_date, r.event_date), sort: r.session_date || r.event_date, lots: [],
+                sale = byKey[key] = { name: saleName(r.event, r.session, r.auction_house), date: dateLabel(r.session_date, r.event_date), sort: r.session_date || r.event_date, lots: [],
                     // A celebrity collection sold without reserve: shown as a sale
                     // of its own, but kept out of every comparison.
                     apart: r.session_flagged === 'true', why: reasons[key] || '' };
