@@ -2,71 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>Overview - Market Interest Index</title>
-    <meta name="description" content="How much interest the BMW and Mercedes-Benz cars in the HAGI indexes draw, and which makes lead the wider market.">
-    <link rel="icon" href="mii-logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
-    <link rel="stylesheet" href="heat.css?v=3">
-    <link rel="stylesheet" href="hagi.css?v=2">
+    <title>Market Interest Index</title>
+    <!-- The overview's address while it was a preview. -->
+    <meta http-equiv="refresh" content="0; url=index.html">
 </head>
-<body class="p-home">
-<div class="wrap">
-    <header class="top">
-        <a class="brand" href="overview.html"><img src="mii-logo.svg" alt="" width="34" height="34"><span>Market Interest Index</span></a>
-        <nav aria-label="Main">
-            <a href="overview.html" aria-current="page">Overview</a>
-            <a href="hagi.html">HAGI indexes</a>
-            <a href="index.html">MII: interest</a>
-            <a href="mai.html">MAI: the summit</a>
-            <a href="heat.html">Bidding heat</a>
-            <a href="index-lots.html">Index sales</a>
-            <a href="analytics.html">Compare models</a>
-        </nav>
-        <span class="fresh" id="fresh"></span>
-    </header>
-    <main>
-        <p class="wait" id="status" role="status">Loading the market</p>
-        <div id="content" hidden>
-            <section class="intro"><h1 id="headline"></h1><p id="sub"></p></section>
-            <div class="panels" id="panels"></div>
-            <div class="go">
-                <a class="btn" href="hagi.html">Open the HAGI indexes</a>
-                <form class="find" id="find"><label>Find a make or model<input type="search" id="q" list="names" autocomplete="off" placeholder="E46 M3, 300SL, Testarossa"></label><button class="btn">Find</button><datalist id="names"></datalist></form>
-            </div>
-            <p class="fine" id="findNote" role="status"></p>
-            <section class="gap" aria-labelledby="duoHead">
-                <h2 class="big" id="duoHead"></h2>
-                <div class="duo" id="duo"></div>
-                <div class="scroll"><table class="versus stack"><thead><tr><th scope="col" style="width:20%"><span hidden>Question</span></th><th scope="col" style="width:40%;color:var(--mii)">MII</th><th scope="col" style="color:var(--mai)">MAI</th></tr></thead><tbody>
-                    <tr><th scope="row">What it scores</th><td data-l="MII:">Every model and make</td><td data-l="MAI:">Makes only</td></tr>
-                    <tr><th scope="row">Where it looks</th><td data-l="MII:">Every car sold on Bring a Trailer</td><td data-l="MAI:">Only the best lots at each major sale</td></tr>
-                    <tr><th scope="row">How to read it</th><td data-l="MII:">0 to 100. Higher means more interest</td><td data-l="MAI:">A share. All makes add up to 100%</td></tr>
-                    <tr><th scope="row">What moves it</th><td data-l="MII:">Bids, views, comments, price, searches and social</td><td data-l="MAI:">Winning a place at the sales that are hardest to top</td></tr>
-                </tbody></table></div>
-            </section>
-            <section class="gap">
-                <h2>Which cars draw more interest than their price explains</h2>
-                <div class="key" id="plotKey"></div>
-                <div class="plot" id="plot"></div>
-            </section>
-            <section class="gap">
-                <h2>Where each make stands on MII</h2>
-                <table class="stack" id="makes"><thead><tr><th scope="col" style="width:24%">Make</th><th scope="col" style="width:36%">MII</th><th scope="col" id="sinceHead"></th><th scope="col">Auctions</th><th scope="col">Average price</th></tr></thead><tbody></tbody></table>
-                <a class="link" href="index.html" id="allMakes"></a>
-            </section>
-            <footer id="foot"></footer>
-        </div>
-    </main>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
-<script src="mii-normalize.js?v=14"></script>
-<script src="hagi-indexes.js?v=1"></script>
-<script src="market.js?v=1"></script>
-<script src="hagi-shared.js?v=1"></script>
-<script src="overview.js?v=1"></script>
-</body>
+<body><a href="index.html">Market Interest Index</a></body>
 </html>

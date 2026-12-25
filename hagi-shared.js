@@ -36,7 +36,7 @@ async function loadMarket() {
     STATE.period = 'YTD';
     if (meta.sales_to) el('fresh').textContent = `Online sales to ${day(meta.sales_to)}`;
     el('foot').innerHTML = `<p>${fmtInt(marketStats('YTD').auctions)} Bring a Trailer auctions in ${thisYear()} so far.` +
-        (meta.no_bids_from ? ` Most sales from ${day(meta.no_bids_from)} to ${day(meta.no_bids_to)} have no bid count, so those scores rest on the other signals.` : '') + '</p>';
+        (meta.no_bids_from ? ` Most sales from ${day(meta.no_bids_from)} to ${day(meta.no_bids_to)} have no bid count, so those scores rest on the other signals.` : '') + '</p><p><a href="analyze.html">Data analysis</a></p>';
     return meta;
 }
 

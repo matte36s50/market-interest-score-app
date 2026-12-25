@@ -103,7 +103,7 @@ start(async () => {
     el('find').addEventListener('submit', e => {
         e.preventDefault();
         const make = findCar(el('q').value, period('YTD').manufacturers);
-        if (make) location.href = 'index.html#period=YTD&make=' + encodeURIComponent(make);
+        if (make) location.href = 'mii.html#period=YTD&make=' + encodeURIComponent(make);
         else el('findNote').textContent = 'No make or model by that name has sold this year. Try a shorter name.';
     });
 });

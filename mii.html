@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MII: interest - Market Interest Index</title>
+    <meta name="description" content="Live market interest in collector cars, scored from Bring a Trailer auctions, search and social signals. With a spotlight on the HAGI BMW and Mercedes-Benz classic indexes.">
+    <meta name="theme-color" content="#0d0e10">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Market Interest Index: collector car market interest">
+    <meta property="og:description" content="Which collector cars draw the most interest, from Bring a Trailer auction data, with the HAGI BMW and Mercedes-Benz indexes highlighted.">
+    <meta property="og:url" content="https://matte36s50.github.io/market-interest-score-app/mii.html">
+    <meta property="og:image" content="https://matte36s50.github.io/market-interest-score-app/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="mii-logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css?v=7">
+    <script>
+        // Apply a saved theme before first paint so the page never flashes.
+        try { var t = localStorage.getItem('mii-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="index.html" class="brand" aria-label="Market Interest Index home">
+                <img class="brand-logo" src="mii-logo.svg" alt="" width="32" height="32">
+                <span>Market Interest Index</span>
+            </a>
+            <nav class="main-nav" aria-label="Main">
+                <a href="index.html">Overview</a>
+                <a href="hagi.html">HAGI indexes</a>
+                <a href="mii.html" aria-current="page">MII: interest</a>
+                <a href="mai.html">MAI: the summit</a>
+                <a href="heat.html">Bidding heat</a>
+                <a href="index-lots.html">Index sales</a>
+                <a href="analytics.html">Compare models</a>
+            </nav>
+            <div class="header-actions">
+                <a href="admin.html" class="admin-link">Admin</a>
+                <button id="themeToggle" class="hbtn icon-only" aria-label="Switch colour theme" title="Switch colour theme">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+                <button id="printBtn" class="hbtn" title="Save this view as a PDF">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+                    <span class="label">PDF</span>
+                </button>
+                <button id="shareBtn" class="hbtn is-primary" title="Copy a link to exactly this view">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v14"/></svg>
+                    <span class="label">Share</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="loading" class="loading" role="status" aria-live="polite">
+        <div>
+            <img class="loader-logo" src="mii-logo-animated.svg" alt="" width="104" height="104">
+            <div class="l-title">Loading the market</div>
+            <div class="l-sub">Fetching the latest Bring a Trailer results</div>
+        </div>
+    </div>
+
+    <!-- Hero: the headline number, the narrative, the market line -->
+    <section class="hero" aria-labelledby="heroTitle">
+        <div class="wrap">
+            <div class="hero-top">
+                <div>
+                    <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="eyebrowText">Bring a Trailer · refreshed daily</span></span>
+                    <h1 id="heroTitle">Market Interest Index <span class="period" id="periodTitle"></span></h1>
+                </div>
+                <div class="controls" role="group" aria-label="View options">
+                    <label class="sr-only" for="periodSelect">Period</label>
+                    <select id="periodSelect" class="select"></select>
+                    <div class="seg" id="classSeg" role="group" aria-label="Vehicle type">
+                        <button data-class="all" aria-pressed="true">All</button>
+                        <button data-class="car" aria-pressed="false">Cars</button>
+                        <button data-class="motorcycle" aria-pressed="false">Motorcycles</button>
+                    </div>
+                </div>
+            </div>
+            <p class="lede" id="lede"></p>
+
+            <div class="hero-grid">
+                <div class="hero-figure">
+                    <span class="label" id="marketLabel">Market MII, the typical listing</span>
+                    <span class="value" id="marketLevel">–</span>
+                    <span class="delta" id="marketDelta"></span>
+                    <p class="scale-note" id="marketNote"></p>
+                </div>
+                <div>
+                    <div class="hero-chart"><canvas id="marketChart" aria-label="Market MII by month" role="img"></canvas></div>
+                    <div class="hero-chart-caption"><span>Market MII by month</span><span id="marketChartNote"></span></div>
+                </div>
+            </div>
+
+            <div class="kpis" id="kpis"></div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Insights -->
+        <section class="section wrap" aria-labelledby="insightsTitle">
+            <div class="section-head">
+                <div>
+                    <span class="kicker">The read</span>
+                    <h2 id="insightsTitle">What stands out</h2>
+                    <p id="insightsSub">Generated from the data for this period. Moves smaller than normal sampling noise are never called out.</p>
+                </div>
+            </div>
+            <div class="insights" id="insights"></div>
+        </section>
+
+        <!-- HAGI index spotlight -->
+        <section class="ci-band" aria-labelledby="ciTitle">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <span class="kicker">HAGI index spotlight</span>
+                        <h2 id="ciTitle">HAGI BMW Classic Index</h2>
+                        <p id="ciSub">How much interest the 16 cars in the BMW CI draw on Bring a Trailer, against every BMW and the whole market.</p>
+                    </div>
+                    <div class="seg" id="ciSeg" role="group" aria-label="HAGI index">
+                        <button data-index="bmw-ci" aria-pressed="true">BMW CI</button>
+                        <button data-index="mbci" aria-pressed="false">MBCI</button>
+                        <button data-index="mbci-emerging" aria-pressed="false">MBCI Emerging</button>
+                    </div>
+                </div>
+                <div class="ci-top">
+                    <div class="card ci-stats" id="ciStats"></div>
+                    <div class="card card-pad">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:12px">
+                            <div>
+                                <div class="card-title">Interest over time</div>
+                                <div class="card-sub">Average MII by month. The market sits near 50 by design, so the gap is what moves. Hollow: fewer than 4 of the index's cars sold</div>
+                            </div>
+                            <div class="legend" id="ciLegend"></div>
+                        </div>
+                        <div class="ci-chart"><canvas id="ciChart" role="img" aria-label="BMW CI, all BMW and market MII by month"></canvas></div>
+                    </div>
+                </div>
+                <div class="ci-grid" id="ciGrid"></div>
+                <p class="ci-footnote" id="ciFootnote"></p>
+            </div>
+        </section>
+
+        <!-- Interest vs price -->
+        <section class="section wrap" aria-labelledby="mapTitle">
+            <div class="section-head">
+                <div>
+                    <span class="kicker">Value map</span>
+                    <h2 id="mapTitle">Where interest outruns price</h2>
+                    <p>Each dot is a model. Pricier cars naturally draw more interest, so the line shows the interest a model's price predicts. Dots above it draw more interest than their price explains.</p>
+                </div>
+                <div class="seg" id="mapSeg" role="group" aria-label="Highlight">
+                    <button data-map="ci" aria-pressed="true">Highlight BMW CI</button>
+                    <button data-map="all" aria-pressed="false">All models</button>
+                </div>
+            </div>
+            <div class="card map-wrap">
+                <div class="map-chart"><canvas id="mapChart" role="img" aria-label="Scatter of model MII against average sale price"></canvas></div>
+                <aside class="map-side">
+                    <div>
+                        <h3>Most interest for the money</h3>
+                        <p class="card-sub" style="font-size:12.5px">Points of MII above what price predicts</p>
+                    </div>
+                    <ol class="rank-list" id="valueList"></ol>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Manufacturers -->
+        <section class="section wrap" aria-labelledby="makesTitle">
+            <div class="section-head">
+                <div>
+                    <span class="kicker">Leaderboard</span>
+                    <h2 id="makesTitle">Manufacturers</h2>
+                    <p id="makesSub"></p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="toolbar">
+                    <label class="sr-only" for="makeSearch">Search makes</label>
+                    <input type="search" id="makeSearch" class="input" placeholder="Search makes">
+                    <label class="sr-only" for="minAuctions">Minimum auctions</label>
+                    <select id="minAuctions" class="select">
+                        <option value="5">5+ auctions</option>
+                        <option value="10" selected>10+ auctions</option>
+                        <option value="20">20+ auctions</option>
+                        <option value="50">50+ auctions</option>
+                    </select>
+                    <span class="spacer"></span>
+                    <div class="seg" id="makeViewSeg" role="group" aria-label="View">
+                        <button data-view="table" aria-pressed="true">Table</button>
+                        <button data-view="heat" aria-pressed="false">Heatmap</button>
+                    </div>
+                </div>
+                <div id="makeTableView" class="table-scroll">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th style="width:44px">#</th>
+                                <th><button class="sort-btn" data-sort="make">Make</button></th>
+                                <th><button class="sort-btn" data-sort="miiScore">MII</button></th>
+                                <th class="r"><button class="sort-btn" data-sort="trendPoints">Change</button></th>
+                                <th>12-month trend</th>
+                                <th class="r"><button class="sort-btn" data-sort="auctions">Auctions</button></th>
+                                <th class="r"><button class="sort-btn" data-sort="avgPrice">Avg price</button></th>
+                                <th class="r"><button class="sort-btn" data-sort="sellThrough">Sold</button></th>
+                                <th>Confidence</th>
+                            </tr>
+                        </thead>
+                        <tbody id="makeRows"></tbody>
+                    </table>
+                </div>
+                <div id="makeHeatView" class="heatmap" hidden>
+                    <div class="heat-grid" id="heatGrid" role="grid" aria-label="MII by make and month"></div>
+                    <div class="heat-legend" id="heatLegend"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Models -->
+        <section class="section wrap" aria-labelledby="modelsTitle">
+            <div class="section-head">
+                <div>
+                    <span class="kicker">Models</span>
+                    <h2 id="modelsTitle">The models drawing the most interest</h2>
+                    <p id="modelsSub"></p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="toolbar">
+                    <label class="sr-only" for="modelSearch">Search models</label>
+                    <input type="search" id="modelSearch" class="input" placeholder="Search any model">
+                    <button class="chip-btn" id="ciOnly" aria-pressed="false">HAGI index cars only</button>
+                    <span class="spacer"></span>
+                    <span class="muted" style="font-size:13px">Select a model for its individual sales</span>
+                </div>
+                <div class="table-scroll">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th style="width:44px">#</th>
+                                <th>Model</th>
+                                <th>MII</th>
+                                <th class="r">Change</th>
+                                <th class="r">Auctions</th>
+                                <th class="r">Avg price</th>
+                                <th class="r">Sold</th>
+                                <th>Confidence</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modelRows"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Movers + era -->
+        <section class="section wrap two-up" aria-label="Movers and eras">
+            <div class="card">
+                <div class="card-pad" style="padding-bottom:0">
+                    <div class="card-title">Biggest movers</div>
+                    <div class="card-sub" id="moversSub">Models whose MII moved by more than sampling noise allows</div>
+                </div>
+                <div class="movers" id="movers"></div>
+            </div>
+            <div class="card">
+                <div class="card-pad" style="padding-bottom:6px">
+                    <div class="card-title">Interest by era</div>
+                    <div class="card-sub">Average MII of models, by the decade they were built</div>
+                </div>
+                <ul class="era-list" id="eraList"></ul>
+            </div>
+        </section>
+
+        <section class="section wrap">
+            <div class="card card-pad apex-cta">
+                <div>
+                    <div class="card-title">Manufacturer Apex Index</div>
+                    <div class="card-sub">How strongly each make shows up among the best lots at the major auctions.</div>
+                </div>
+                <a href="mai.html" class="btn">Open the Apex Index
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <h3>How MII is built</h3>
+                    <p>MII ranks each car against the others sold that month on how much interest it draws: bidding, views and comments at auction, searches, videos and social activity beyond it, along with its price and age. The result is one score from 0 to 100. A signal that isn't available for a car is left out, never guessed. The headline Market MII puts the typical listing on the same scale, where 50 is the typical listing from June 2025 to May 2026.</p>
+                </div>
+                <div>
+                    <h3>Confidence and noise</h3>
+                    <p>Confidence comes from auctions in the month: High 15+, Medium-High 8+, Medium 4+, Low below 4. Changes smaller than the normal swing for a sample that size are shown in grey with a dotted underline, and are never reported as insights.</p>
+                </div>
+                <div>
+                    <h3>Data</h3>
+                    <p>Bring a Trailer auction results, refreshed daily. Cars &amp; Bids is not included. HAGI index constituents follow HAGI's published lists: the BMW CI (with the E46 M3 added in 2026), the MBCI and the MBCI Emerging Classics.</p>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span id="methodVersion"></span>
+                <a href="analyze.html" style="text-decoration:underline">Data analysis</a>
+                <span>Data loaded <span id="loadedAt"></span></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Make detail drawer -->
+    <div class="scrim" id="scrim"></div>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+        <div class="drawer-head">
+            <div>
+                <span class="muted" style="font-size:13px" id="drawerKicker">Manufacturer</span>
+                <h2 id="drawerTitle"></h2>
+            </div>
+            <button class="close-btn" id="drawerClose" aria-label="Close">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <div class="drawer-body" id="drawerBody"></div>
+    </aside>
+
+    <!-- Lot-level modal: the individual sales behind a model's average -->
+    <div class="modal" id="lotModal" role="dialog" aria-modal="true" aria-labelledby="lotTitle">
+        <div class="modal-card">
+            <div class="modal-head">
+                <div>
+                    <span class="muted" style="font-size:13px" id="lotKicker">Individual sales</span>
+                    <h3 id="lotTitle"></h3>
+                </div>
+                <button class="close-btn" id="lotClose" aria-label="Close">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="lot-stats stat-row" id="lotStats"></div>
+                <div class="lot-chart"><canvas id="lotChart" role="img" aria-label="Sale prices over time"></canvas></div>
+                <div class="lot-table-wrap">
+                    <table class="data">
+                        <thead><tr><th>Sale date</th><th>Model</th><th class="r">Year</th><th class="r">Price</th><th>Status</th><th class="r">Bids</th><th class="r">Comments</th><th>Listing</th></tr></thead>
+                        <tbody id="lotRows"></tbody>
+                    </table>
+                </div>
+                <p class="fine">Each row is one Bring a Trailer lot. Select a point or "View" to open the listing. Non-USD sales are listed but left off the price chart.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="tip" id="tip" role="tooltip"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="mii-normalize.js?v=14"></script>
+    <script src="hagi-indexes.js?v=1"></script>
+    <script src="market.js?v=1"></script>
+    <script src="app.js?v=17"></script>
+</body>
+</html>
