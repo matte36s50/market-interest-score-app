@@ -9,7 +9,7 @@ import json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BUILT = ["data/mii_scores.csv", "data/search_social.csv"]
+BUILT = ["data/mii_scores.csv", "data/search_social.csv", "data/market_meta.json"]
 # Off the site: the explainer film, and the ledger page, whose scores use a
 # different method from the main Apex page and disagree with it.
 HOLD = {"explainer.js", "mai-ledger.html"}

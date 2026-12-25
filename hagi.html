@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>HAGI indexes - Market Interest Index</title>
+    <meta name="description" content="Every car in the HAGI BMW Classic Index and the HAGI Mercedes-Benz indexes, by the interest it draws.">
+    <link rel="icon" href="mii-logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap">
+    <link rel="stylesheet" href="heat.css?v=3">
+    <link rel="stylesheet" href="hagi.css?v=1">
+</head>
+<body class="p-index">
+<div class="wrap">
+    <header class="top">
+        <a class="brand" href="overview.html"><img src="mii-logo.svg" alt="" width="34" height="34"><span>Market Interest Index</span></a>
+        <nav aria-label="Main">
+            <a href="overview.html">Overview</a>
+            <a href="hagi.html" aria-current="page">HAGI indexes</a>
+            <a href="index.html">MII: interest</a>
+            <a href="mai.html">MAI: the summit</a>
+            <a href="heat.html">Bidding heat</a>
+            <a href="index-lots.html">Index sales</a>
+            <a href="analytics.html">Compare models</a>
+        </nav>
+        <span class="fresh" id="fresh"></span>
+    </header>
+    <main>
+        <p class="wait" id="status" role="status">Loading the market</p>
+        <div id="content" hidden>
+            <section class="intro"><h1>HAGI indexes: how much interest does each car draw?</h1>
+                <div class="pick" id="pick" role="group" aria-label="Index"></div></section>
+            <div id="ix">
+                <div class="rule"></div>
+                <section class="lead">
+                    <div><p class="full" id="full"></p><div class="huge" id="score"></div><p class="say" id="say"></p></div>
+                    <div><div class="cmp" id="cmp"></div><div class="facts" id="facts"></div></div>
+                </section>
+                <section class="gap">
+                    <h2>Every car in the index</h2>
+                    <table class="every stack"><thead><tr><th scope="col" style="width:25%">Car</th><th scope="col" style="width:31%" id="mHead"></th><th scope="col" style="width:14%" id="sinceHead"></th><th scope="col">Sales online</th><th scope="col">Average price</th><th scope="col">Rank among all models</th></tr></thead><tbody id="rows"></tbody></table>
+                    <p class="fine" id="notes"></p>
+                </section>
+                <section class="gap" id="upBox">
+                    <h2>Coming to auction</h2>
+                    <table class="stack"><thead><tr><th scope="col" style="width:14%">Date</th><th scope="col" style="width:38%">Car</th><th scope="col">Sale</th><th scope="col" style="width:16%">High estimate</th></tr></thead><tbody id="up"></tbody></table>
+                </section>
+            </div>
+            <footer id="foot"></footer>
+        </div>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="mii-normalize.js?v=14"></script>
+<script src="hagi-indexes.js?v=1"></script>
+<script src="market.js?v=1"></script>
+<script src="hagi-shared.js?v=1"></script>
+<script src="hagi.js?v=1"></script>
+</body>
+</html>
