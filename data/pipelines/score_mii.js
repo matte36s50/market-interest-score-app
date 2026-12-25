@@ -3,6 +3,8 @@
 //
 //   data/mii_scores.csv      one row per model per month: the raw inputs, each
 //                            input's 0 to 1 rank, and the MII
+//   data/market_meta.json    the newest sale date, and any stretch of sales that
+//                            mostly has no bid counts
 //   data/search_social.csv   the search and social reading, every month, for the
 //                            makes that have a HAGI index
 //
@@ -10,7 +12,10 @@
 // in mii_score.js, which is never published. If the source file can't be read,
 // or looks wrong, this fails, the build stops, and the live site stays as it was.
 //
-// Run: node data/pipelines/score_mii.js [local mii_results csv]
+// Each row's auction_count is the listings of that model that month in bat.csv,
+// sold or not, so a page does not have to load that file to know it.
+//
+// Run: node data/pipelines/score_mii.js [local mii_results csv] [local bat csv]
 
 'use strict';
 const fs = require('fs');
@@ -20,7 +25,6 @@ const { HAGI_INDEXES } = require('../../hagi-indexes.js');
 
 const DATA = path.resolve(__dirname, '..');
 const BUCKET = 'https://my-mii-reports.s3.us-east-2.amazonaws.com/';
-const SOURCES = [BUCKET + 'site/mii_results_latest.csv', BUCKET + 'mii_results_latest.csv'];
 const MIN_ROWS = 10000;
 
 // CSV with quoted fields, which may hold commas, quotes and line breaks.
@@ -46,11 +50,11 @@ const cell = v => {
 };
 const toCsv = (cols, rows) => [cols.join(',')].concat(rows.map(r => cols.map(c => cell(r[c])).join(','))).join('\n') + '\n';
 
-async function source(file) {
+async function source(name, file) {
     if (file) return fs.readFileSync(file, 'utf8');
     let last;
     for (let attempt = 0; attempt < 3; attempt++) {
-        for (const url of SOURCES) {
+        for (const url of [BUCKET + 'site/' + name, BUCKET + name]) {
             try {
                 const r = await fetch(url, { signal: AbortSignal.timeout(60000) });
                 if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -89,8 +93,43 @@ function score(text) {
     return { rows, published, reading };
 }
 
+// A bat.csv sale date (12/23/26 or 12/23/2026) as 2026-12-23. Null for the
+// 12/31/69 rows, which stand for a missing date.
+function saleDay(text) {
+    const m = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/.exec(String(text || '').trim());
+    if (!m) return null;
+    const year = m[3].length === 2 ? 2000 + +m[3] : +m[3];
+    if (year < 2020 || year > new Date().getFullYear() + 1) return null;
+    return `${year}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+}
+
+// Listings per model per month, the newest sale, and the dates between which
+// most sales have no bid count.
+function readLots(lots) {
+    const counts = {}, days = {};
+    lots.forEach(l => {
+        const make = String(l.make || '').trim(), model = String(l.model || '').trim(), day = saleDay(l.sale_date);
+        if (!day || !MII.isVehicleLot(l)) return;
+        const d = days[day] = days[day] || { n: 0, bids: 0 };
+        d.n++; if (/\d/.test(l.bids || '')) d.bids++;
+        if (!make || !model) return;
+        const key = MII.modelKey(make, MII.canonicalModel(make, model)) + '|' + day.slice(0, 7);
+        counts[key] = (counts[key] || 0) + 1;
+    });
+    const all = Object.keys(days).sort(), to = all[all.length - 1] || null;
+    const recent = all.slice(-120).filter(d => days[d].n >= 10 && days[d].bids / days[d].n < 0.5);
+    return { counts, meta: { sales_to: to, no_bids_from: recent[0] || null, no_bids_to: recent[recent.length - 1] || null } };
+}
+
 async function main() {
-    const { published, reading } = score(await source(process.argv[2]));
+    const [results, lots] = await Promise.all([source('mii_results_latest.csv', process.argv[2]), source('bat.csv', process.argv[3])]);
+    const { published, reading } = score(results), { counts, meta } = readLots(parseCsv(lots));
+    published.forEach(r => {
+        const n = counts[MII.modelKey(r.manufacturer, r.model) + '|' + r.quarter];
+        if (n) r.auction_count = n;
+    });
+    if (!meta.sales_to) throw new Error('refusing to publish: no sale dates in bat.csv');
+    fs.writeFileSync(path.join(DATA, 'market_meta.json'), JSON.stringify(meta));
     const months = [...new Set(published.map(r => r.quarter))].filter(m => /^\d{4}-\d{2}$/.test(m)).sort();
     const bad = published.filter(r => !(r.mii_score >= 0 && r.mii_score <= 100)).length;
     if (published.length < MIN_ROWS || months.length < 12 || bad || !reading.length) {
@@ -98,8 +137,8 @@ async function main() {
     }
     fs.writeFileSync(path.join(DATA, 'mii_scores.csv'), toCsv(COLUMNS, published));
     fs.writeFileSync(path.join(DATA, 'search_social.csv'), toCsv(['manufacturer', 'model', 'month', 'score'], reading));
-    console.log(`${published.length} rows scored, ${months[0]} to ${months[months.length - 1]}; ${reading.length} search and social readings`);
+    console.log(`${published.length} rows scored, ${months[0]} to ${months[months.length - 1]}; ${reading.length} search and social readings; sales to ${meta.sales_to}, no bid counts ${meta.no_bids_from || 'none'} to ${meta.no_bids_to || 'none'}`);
 }
 
 if (require.main === module) main().catch(e => { console.error('Scoring failed: ' + e.message); process.exit(1); });
-module.exports = { score, parseCsv, toCsv, COLUMNS };
+module.exports = { score, readLots, saleDay, parseCsv, toCsv, COLUMNS };

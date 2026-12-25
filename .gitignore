@@ -12,3 +12,4 @@ data/ledger/*.csv
 # Written each time the site is built (data/pipelines/score_mii.js)
 data/mii_scores.csv
 data/search_social.csv
+data/market_meta.json
