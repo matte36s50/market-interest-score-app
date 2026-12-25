@@ -1,4 +1,4 @@
-// Header actions for the pages other than the overview (which wires its own in
+// Header actions for the pages other than the MII page (which wires its own in
 // app.js): theme toggle, share link, print to PDF.
 (function () {
     'use strict';

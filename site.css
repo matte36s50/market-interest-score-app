@@ -133,22 +133,22 @@ input, select { font: inherit; color: inherit; }
     border-bottom: 1px solid rgba(255, 255, 255, 0.07);
     color: #f4f3ef;
 }
-.site-header .wrap { display: flex; align-items: center; gap: 28px; min-height: 60px; }
+.site-header .wrap { display: flex; align-items: center; gap: 14px; min-height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; white-space: nowrap; }
 .brand-logo { display: block; width: 32px; height: 32px; flex: none; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
 .brand:hover .brand-logo { transform: rotate(60deg); }
 @media (prefers-reduced-motion: reduce) { .brand:hover .brand-logo { transform: none; } }
-.main-nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; scrollbar-width: none; }
+.main-nav { display: flex; gap: 1px; flex: 1; overflow-x: auto; scrollbar-width: none; }
 .main-nav::-webkit-scrollbar { display: none; }
 .main-nav a {
-    padding: 7px 12px; border-radius: 999px; font-size: 14px; color: #a9abb1; white-space: nowrap;
+    padding: 7px 8px; border-radius: 999px; font-size: 13.5px; color: #a9abb1; white-space: nowrap;
     transition: color .15s, background .15s;
 }
 .main-nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
 .main-nav a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, 0.1); }
-.header-actions { display: flex; align-items: center; gap: 8px; }
+.header-actions { display: flex; align-items: center; gap: 6px; }
 .hbtn {
-    display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 999px;
+    display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-radius: 999px;
     font-size: 14px; font-weight: 500; color: #f4f3ef; border: 1px solid rgba(255, 255, 255, 0.14);
     transition: background .15s, border-color .15s;
 }

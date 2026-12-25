@@ -19,7 +19,7 @@
 // several (the 230SL, 250SL and 280SL are one W113 SL group). Counts add up
 // to the size of the published index.
 //
-// To change an index, edit this list; every index view on the overview page
+// To change an index, edit this list; every index view on the MII and HAGI pages
 // reads from it.
 (function (global) {
     'use strict';
