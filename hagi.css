@@ -44,7 +44,7 @@ h1{max-width:1220px}
 .big{font-size:clamp(28px,3.6vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:1100px}
 .duo{display:grid;grid-template-columns:minmax(0,430fr) minmax(0,420fr) minmax(0,430fr);padding-top:32px}
 .duo header{border-top:6px solid var(--c);padding:14px 0 22px}
-.duo header h3{margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.15;font-weight:600;font-stretch:var(--wide);color:var(--c)}
+.duo header h3{margin:0;white-space:nowrap;font-size:clamp(17px,1.75vw,25px);line-height:1.15;font-weight:600;font-stretch:var(--wide);color:var(--c)}
 .duo header p{margin:6px 0 0}
 .duo ol{list-style:none;margin:0;padding:0}
 .duo li{display:grid;grid-template-columns:22px minmax(0,1.15fr) minmax(0,1fr) 58px;gap:10px;align-items:center;height:50px;font-size:18px;line-height:1.15}
@@ -98,7 +98,7 @@ h1{max-width:1220px}
   .gap{padding-top:60px}
   .cars{font-size:15px}.cars li{grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:14px}
   .panel h2{font-size:32px}.score b{font-size:72px}
-  .duo{grid-template-columns:1fr;gap:36px}.duo svg{display:none}.duo li{height:42px;font-size:17px}
+  .duo{grid-template-columns:1fr;gap:36px}.duo header h3{font-size:22px}.duo svg{display:none}.duo li{height:42px;font-size:17px}
   .plot .wide{display:none}.plot .small{display:block}
   /* tables become one block per row */
   .stack thead{display:none}
