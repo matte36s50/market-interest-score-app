@@ -14,7 +14,7 @@ Acura,RSX,RSX,same,,11
 Acura,TL,TL,same,,13
 Acura,TSX,TSX,same,,5
 Acura,VIGOR,VIGOR,same,,4
-Airstream,Airstream Conversion,Airstream Conversion,same,,14
+Airstream,Airstream Conversion,Airstream Conversion,same,,15
 Airstream,Airstream Motorhome,Airstream Motorhome,same,,7
 Airstream,Airstream Trailer,Airstream Trailer,same,,9
 Ajs,AJS,AJS,same,,1
@@ -250,8 +250,8 @@ BMW,1600 GT,1600 GT,same,,1
 BMW,1M,1M,same,,2
 BMW,2-Series,2-Series,same,,14
 BMW,2000C & 2000CS,2000C & 2000CS,same,,3
-BMW,2002,2002,same,,85
-BMW,2002 Turbo,2002 Turbo,same,,3
+BMW,2002,2002,same,,86
+BMW,2002 Turbo,2002 Turbo,same,,4
 BMW,2002ti,2002ti,same,,1
 BMW,2002tii,2002tii,same,,33
 BMW,327,327,same,,1
@@ -262,34 +262,37 @@ BMW,E12 5-Series,E12 5-Series,same,,4
 BMW,E21 3-Series,E21 3-Series,same,,34
 BMW,E23 7-Series,E23 7-Series,same,,5
 BMW,E24 6-Series,E24 6-Series,same,,42
-BMW,E24 M6 & M635CSi,E24 M6 & M635CSi,same,,26
+BMW,E24 M6 & M635CSi,E24 M6 & M635CSi,same,,27
 BMW,E28 5-Series,E28 5-Series,same,,35
 BMW,E28 M5,E28 M5,same,,14
 BMW,E3,E3,same,,7
-BMW,E30 3-Series Convertible,E30 3-Series Convertible,same,,78
-BMW,E30 3-Series Coupe,E30 3-Series Coupe,same,,101
-BMW,E30 3-Series Sedan,E30 3-Series Sedan,same,,18
-BMW,E30 3-Series Touring,E30 3-Series Touring,same,,10
-BMW,E30 M3,E30 M3,same,,46
-BMW,E31 8-Series,E31 8-Series,same,,62
-BMW,E32 7-Series,E32 7-Series,same,,11
+BMW,E30 3-Series Convertible,E30 3-Series Convertible,same,,80
+BMW,E30 3-Series Coupe,E30 3-Series Coupe,same,,104
+BMW,E30 3-Series Sedan,E30 3-Series Sedan,same,,19
+BMW,E30 3-Series Touring,E30 3-Series Touring,same,,11
+BMW,E30 M3,E30 M3,same,,48
+BMW,E31 8-Series,E31 8-Series,same,,69
+BMW,E32 7-Series,E32 7-Series,same,,12
 BMW,E34 5-Series,E34 5-Series,same,,35
 BMW,E34 M5,E34 M5,same,,21
-BMW,E36 3-Series,E36 3-Series,same,,41
+BMW,E36 3-Series,E36 3-Series,same,,40
 BMW,E36 M3,E36 M3,same,,128
-BMW,E36/5 ti Compact,E36/5 ti Compact,same,,10
-BMW,E38 7-Series,E38 7-Series,same,,58
+BMW,E36/5 3-Series Compact,E36/5 3-Series Compact,same,,1
+BMW,E36/5 ti Compact,E36/5 ti Compact,same,,9
+BMW,E38 7-Series,E38 7-Series,same,,60
 BMW,E39 5-Series,E39 5-Series,same,,107
-BMW,E39 M5,E39 M5,same,,80
-BMW,E46 3-Series Convertible,E46 3-Series Convertible,same,,105
-BMW,E46 3-Series Coupe,E46 3-Series Coupe,same,,25
-BMW,E46 3-Series Sedan,E46 3-Series Sedan,same,,28
+BMW,E39 M5,E39 M5,same,,90
+BMW,E46 3-Series Convertible,E46 3-Series Convertible,same,,104
+BMW,E46 3-Series Coupe,E46 3-Series Coupe,same,,28
+BMW,E46 3-Series Sedan,E46 3-Series Sedan,same,,29
 BMW,E46 3-Series Touring,E46 3-Series Touring,same,,18
 BMW,E46 330 ZHP,E46 330 ZHP,same,,37
-BMW,E46 M3,E46 M3,same,,214
-BMW,E46 M3 Coupe,E46 M3 Coupe,same,,1
+BMW,E46 M3,E46 M3,same,,205
+BMW,E46 M3 Convertible,E46 M3 Convertible,same,,2
+BMW,E46 M3 Coupe,E46 M3 Coupe,same,,5
+BMW,E46 M3 Coupe Competition Package,E46 M3 Coupe Competition Package,same,,3
 BMW,E60 5-Series Sedan,E60 5-Series Sedan,same,,25
-BMW,E60 M5,E60 M5,same,,45
+BMW,E60 M5,E60 M5,same,,50
 BMW,E61 5-Series Touring,E61 5-Series Touring,same,,31
 BMW,E63/E64 6-Series,E63/E64 6-Series,same,,54
 BMW,E63/E64 M6,E63/E64 M6,same,,45
@@ -298,10 +301,10 @@ BMW,E82 1M,E82 1M,same,,12
 BMW,E82/E88 1-Series,E82/E88 1-Series,same,,81
 BMW,E89 Z4 Roadster,E89 Z4 Roadster,same,,47
 BMW,E9 Coupe,E9 Coupe,same,,29
-BMW,E90 3-Series Sedan,E90 3-Series Sedan,same,,48
+BMW,E90 3-Series Sedan,E90 3-Series Sedan,same,,51
 BMW,E90/E92/E93 M3,E90/E92/E93 M3,same,,160
 BMW,E91 3-Series Touring,E91 3-Series Touring,same,,43
-BMW,E92/E93 3-Series Coupe & Convertible,E92/E93 3-Series Coupe & Convertible,same,,113
+BMW,E92/E93 3-Series Coupe & Convertible,E92/E93 3-Series Coupe & Convertible,same,,110
 BMW,F01/F02 7-Series,F01/F02 7-Series,same,,28
 BMW,F06/F12/F13 6-Series,F06/F12/F13 6-Series,same,,56
 BMW,F06/F12/F13 M6,F06/F12/F13 M6,same,,28
@@ -309,15 +312,15 @@ BMW,F07 5-Series Gran Turismo,F07 5-Series Gran Turismo,same,,2
 BMW,F10 5-Series,F10 5-Series,same,,37
 BMW,F10 M5,F10 M5,same,,30
 BMW,F30 3-Series Sedan,F30 3-Series Sedan,same,,20
-BMW,F31 3-Series Touring,F31 3-Series Touring,same,,38
+BMW,F31 3-Series Touring,F31 3-Series Touring,same,,37
 BMW,F32/F33/F36 4-Series,F32/F33/F36 4-Series,same,,21
 BMW,F34 3-Series Gran Turismo,F34 3-Series Gran Turismo,same,,5
 BMW,"F650GS, F750GS, F800GS, & F850GS","F650GS, F750GS, F800GS, & F850GS",same,,10
-BMW,F80 M3,F80 M3,same,,28
+BMW,F80 M3,F80 M3,same,,29
 BMW,F800GT,F800GT,same,,1
 BMW,F82/F83 M4,F82/F83 M4,same,,48
 BMW,F90 M5,F90 M5,same,,18
-BMW,G11/G12 7-Series,G11/G12 7-Series,same,,42
+BMW,G11/G12 7-Series,G11/G12 7-Series,same,,43
 BMW,G1X/F9X 8-Series,G1X/F9X 8-Series,same,,20
 BMW,G20 3-Series,G20 3-Series,same,,4
 BMW,G22/G23/G26 4-Series & i4,G22/G23/G26 4-Series & i4,same,,1
@@ -328,7 +331,7 @@ BMW,G80 M3,G80 M3,same,,19
 BMW,G82/G83 M4,G82/G83 M4,same,,13
 BMW,HP2 Enduro,HP2 Enduro,same,,1
 BMW,I3,i3,case or prefix,,3
-BMW,i3,i3,same,,7
+BMW,i3,i3,same,,8
 BMW,i8,i8,same,,16
 BMW,Isetta,Isetta,same,,31
 BMW,K1,K1,same,,9
@@ -360,10 +363,10 @@ BMW,"R51, R61, R66, & R71","R51, R61, R66, & R71",same,,3
 BMW,R65,R65,same,,5
 BMW,"R69, R69S, & R50S","R69, R69S, & R50S",same,,18
 BMW,R80,R80,same,,6
-BMW,R80 G/S,R80 G/S,same,,5
+BMW,R80 G/S,R80 G/S,same,,6
 BMW,R90S,R90S,same,,19
 BMW,S1000 Series,S1000 Series,same,,7
-BMW,X1,X1,same,,5
+BMW,X1,X1,same,,6
 BMW,X1 SDRIVE28I,X1 SDRIVE28I,same,,1
 BMW,X1 XDRIVE28I,X1 XDRIVE28I,same,,1
 BMW,X1 XDRIVE35I,X1 XDRIVE35I,same,,1
@@ -372,15 +375,15 @@ BMW,X3,X3,same,,56
 BMW,X4,X4,same,,2
 BMW,X4 M COMPETITION,X4 M COMPETITION,same,,1
 BMW,X4 M40I,X4 M40I,same,,1
-BMW,X5,X5,same,,189
+BMW,X5,X5,same,,191
 BMW,X6,X6,same,,15
-BMW,X7,X7,same,,6
+BMW,X7,X7,same,,7
 BMW,X7M50I,X7M50I,same,,1
 BMW,Z1,Z1,same,,2
 BMW,Z3,Z3,same,,97
 BMW,Z3 M Coupe,Z3 M Coupe,same,,26
 BMW,Z3 M Roadster,Z3 M Roadster,same,,81
-BMW,Z4 Coupe E86,Z4 Coupe E86,same,,9
+BMW,Z4 Coupe E86,Z4 Coupe E86,same,,10
 BMW,Z4 M Coupe,Z4 M Coupe,same,,21
 BMW,Z4 M Roadster,Z4 M Roadster,same,,21
 BMW,Z4 Roadster E85,Z4 Roadster E85,same,,67
@@ -1990,26 +1993,26 @@ Mercedes-Benz,190SL,190SL,same,,67
 Mercedes-Benz,260 STUTTGART CABRIOLET C 2,260 STUTTGART CABRIOLET C 2,same,,1
 Mercedes-Benz,300CE,300CE,same,,1
 Mercedes-Benz,300E,300E,same,,2
-Mercedes-Benz,300SL Gullwing & Roadster,300SL Gullwing & Roadster,same,,13
+Mercedes-Benz,300SL Gullwing & Roadster,300SL Gullwing & Roadster,same,,15
 Mercedes-Benz,300TE 3 4 AMG WAGON,300TE 3 4 AMG WAGON,same,,1
 Mercedes-Benz,320 CABRIOLET A,320 CABRIOLET A,same,,1
 Mercedes-Benz,408 VAN,408 VAN,same,,1
 Mercedes-Benz,450SEL 6.9,450SEL 6.9,same,,8
 Mercedes-Benz,500E & E500,500E & E500,same,,19
-Mercedes-Benz,W124 500E & E500,500E & E500,override,,7
+Mercedes-Benz,W124 500E & E500,500E & E500,override,,9
 Mercedes-Benz,560SEL,560SEL,same,,1
 Mercedes-Benz,600,600,same,,4
 Mercedes-Benz,811D FIRE TRUCK,811D FIRE TRUCK,same,,1
 Mercedes-Benz,A CLASS A160 AVANTGARDE EURO,A CLASS A160 AVANTGARDE EURO,same,,1
 Mercedes-Benz,A124 300CE Cabriolet,A124 300CE Cabriolet,same,,1
-Mercedes-Benz,A124 E320 Cabriolet,A124 E320 Cabriolet,same,,7
+Mercedes-Benz,A124 E320 Cabriolet,A124 E320 Cabriolet,same,,8
 Mercedes-Benz,A160 ELEGANCE,A160 ELEGANCE,same,,1
 Mercedes-Benz,AMG AMG GT TRACK SERIES,AMG AMG GT TRACK SERIES,same,,1
 Mercedes-Benz,AMG C43 SEDAN,AMG C43 SEDAN,same,,1
 Mercedes-Benz,C43 AMG SEDAN,AMG C43 SEDAN,word order,,1
 Mercedes-Benz,AMG C63 S,AMG C63 S,same,,3
 Mercedes-Benz,C63 S AMG,AMG C63 S,word order,,1
-Mercedes-Benz,AMG C63 S CABRIOLET,AMG C63 S CABRIOLET,same,,3
+Mercedes-Benz,AMG C63 S CABRIOLET,AMG C63 S CABRIOLET,same,,4
 Mercedes-Benz,C63 S AMG CABRIOLET,AMG C63 S CABRIOLET,word order,,2
 Mercedes-Benz,AMG C63 S COUPE,AMG C63 S COUPE,same,,3
 Mercedes-Benz,C63 S AMG COUPE,AMG C63 S COUPE,word order,,1
@@ -2018,7 +2021,8 @@ Mercedes-Benz,AMG E53 SEDAN,AMG E53 SEDAN,same,,1
 Mercedes-Benz,E53 AMG SEDAN,AMG E53 SEDAN,word order,,1
 Mercedes-Benz,AMG E63 S 4MATIC WAGON,AMG E63 S 4MATIC WAGON,same,,1
 Mercedes-Benz,AMG E63 S 4MATIC WAGON 9,AMG E63 S 4MATIC WAGON,listing counter,,1
-Mercedes-Benz,AMG E63 S SEDAN,AMG E63 S SEDAN,same,,6
+Mercedes-Benz,AMG E63 S SEDAN,AMG E63 S SEDAN,same,,7
+Mercedes-Benz,AMG E63 S SEDAN 2,AMG E63 S SEDAN,listing counter,,1
 Mercedes-Benz,AMG E63 S SEDAN 3,AMG E63 S SEDAN,listing counter,,1
 Mercedes-Benz,E63 S AMG SEDAN,AMG E63 S SEDAN,word order,,6
 Mercedes-Benz,E63 S AMG SEDAN 5,AMG E63 S SEDAN,word order,,1
@@ -2064,8 +2068,6 @@ Mercedes-Benz,GT63 S AMG FOUR DOOR,AMG GT63 S FOUR DOOR,word order,,1
 Mercedes-Benz,AMG S63 E PERFORMANCE,AMG S63 E PERFORMANCE,same,,2
 Mercedes-Benz,AMG S65 CABRIOLET,AMG S65 CABRIOLET,same,,1
 Mercedes-Benz,S65 AMG CABRIOLET,AMG S65 CABRIOLET,word order,,1
-Mercedes-Benz,AMG S65 COUPE,AMG S65 COUPE,same,,3
-Mercedes-Benz,S65 AMG COUPE,AMG S65 COUPE,word order,,3
 Mercedes-Benz,AMG SL 63,AMG SL 63,same,,1
 Mercedes-Benz,AMG SL43,AMG SL43,same,,2
 Mercedes-Benz,AMG SL55 AMG,AMG SL55 AMG,same,,1
@@ -2075,16 +2077,16 @@ Mercedes-Benz,AMG SLS AMG FINAL EDITION,AMG SLS AMG FINAL EDITION,same,,1
 Mercedes-Benz,Benz AMG,Benz AMG,same,,13
 Mercedes-Benz,Brabus,Brabus,same,,2
 Mercedes-Benz,C107 SLC,C107 SLC,same,,28
-Mercedes-Benz,C124 300CE Coupe,C124 300CE Coupe,same,,4
+Mercedes-Benz,C124 300CE Coupe,C124 300CE Coupe,same,,5
 Mercedes-Benz,C124 E320 Coupe,C124 E320 Coupe,same,,3
-Mercedes-Benz,C126,C126,same,,49
+Mercedes-Benz,C126,C126,same,,58
 Mercedes-Benz,C140,C140,same,,16
 Mercedes-Benz,C207 E-Class Coupe/Cabriolet,C207 E-Class Coupe/Cabriolet,same,,93
-Mercedes-Benz,C208/A208 CLK-Class (Non-AMG),C208/A208 CLK-Class (Non-AMG),same,,26
+Mercedes-Benz,C208/A208 CLK-Class (Non-AMG),C208/A208 CLK-Class (Non-AMG),same,,29
 Mercedes-Benz,C208/A208 CLK55 AMG,C208/A208 CLK55 AMG,same,,1
-Mercedes-Benz,C209/A209 CLK-Class (Non-AMG),C209/A209 CLK-Class (Non-AMG),same,,40
+Mercedes-Benz,C209/A209 CLK-Class (Non-AMG),C209/A209 CLK-Class (Non-AMG),same,,41
 Mercedes-Benz,C217 S-Class Coupe,C217 S-Class Coupe,same,,12
-Mercedes-Benz,C217 S-Class Coupe & A217 S-Class Cabriolet,C217 S-Class Coupe & A217 S-Class Cabriolet,same,,15
+Mercedes-Benz,C217 S-Class Coupe & A217 S-Class Cabriolet,C217 S-Class Coupe & A217 S-Class Cabriolet,same,,17
 Mercedes-Benz,C32 AMG,C32 AMG,same,,5
 Mercedes-Benz,C36 AMG,C36 AMG,same,,3
 Mercedes-Benz,C43 AMG,C43 AMG,same,,6
@@ -2143,17 +2145,19 @@ Mercedes-Benz,E63 AMG WAGON 44,E63 AMG WAGON,listing counter,,1
 Mercedes-Benz,AMG E63 S WAGON,E63 S AMG WAGON,word order,,15
 Mercedes-Benz,E63 S AMG WAGON,E63 S AMG WAGON,same,,20
 Mercedes-Benz,G36 AMG,G36 AMG,same,,2
-Mercedes-Benz,G55 AMG,G55 AMG,same,,31
+Mercedes-Benz,G55 AMG,G55 AMG,same,,30
 Mercedes-Benz,G63,G63,same,,8
 Mercedes-Benz,G63 12,G63 12,same,,1
 Mercedes-Benz,AMG G63,G63 AMG,word order,,22
 Mercedes-Benz,AMG G63 26,G63 AMG,word order,,1
-Mercedes-Benz,G63 AMG,G63 AMG,same,,25
+Mercedes-Benz,G63 AMG,G63 AMG,same,,26
 Mercedes-Benz,G63 AMG 2,G63 AMG,listing counter,,1
 Mercedes-Benz,G63 AMG 9,G63 AMG,listing counter,,1
 Mercedes-Benz,G65,G65,same,,3
 Mercedes-Benz,GL & GLS-Class,GL & GLS-Class,same,,217
-Mercedes-Benz,GL63 AMG,GL63 AMG,same,,13
+Mercedes-Benz,GL63 AMG,GL63 AMG,same,,11
+Mercedes-Benz,GL63 AMG 11,GL63 AMG,listing counter,,1
+Mercedes-Benz,GL63 AMG 15,GL63 AMG,listing counter,,1
 Mercedes-Benz,GLA-Class,GLA-Class,same,,1
 Mercedes-Benz,GLA250,GLA250,same,,1
 Mercedes-Benz,GLA45 AMG,GLA45 AMG,same,,3
@@ -2174,22 +2178,31 @@ Mercedes-Benz,ML63 AMG 9,ML63 AMG,listing counter,,1
 Mercedes-Benz,O 309D,O 309D,same,,1
 Mercedes-Benz,Ponton,Ponton,same,,30
 Mercedes-Benz,R107 280SL,R107 280SL,same,,1
-Mercedes-Benz,R107 380SL,R107 380SL,same,,11
-Mercedes-Benz,R107 450SL,R107 450SL,same,,15
+Mercedes-Benz,R107 350SL,R107 350SL,same,,1
+Mercedes-Benz,R107 380SL,R107 380SL,same,,13
+Mercedes-Benz,R107 450SL,R107 450SL,same,,19
 Mercedes-Benz,R107 500SL,R107 500SL,same,,2
-Mercedes-Benz,R107 560SL,R107 560SL,same,,54
-Mercedes-Benz,R107 SL,R107 SL,same,,394
-Mercedes-Benz,R129 SL,R129 SL,same,,319
+Mercedes-Benz,R107 560SL,R107 560SL,same,,57
+Mercedes-Benz,R107 SL,R107 SL,same,,388
+Mercedes-Benz,R129 500SL,R129 500SL,same,,1
+Mercedes-Benz,R129 SL,R129 SL,same,,300
 Mercedes-Benz,R129 SL320,R129 SL320,same,,1
-Mercedes-Benz,R129 SL500 Silver Arrow Edition,R129 SL500 Silver Arrow Edition,same,,1
-Mercedes-Benz,R129 SL600,R129 SL600,same,,1
-Mercedes-Benz,R230 SL,R230 SL,same,,300
+Mercedes-Benz,R129 SL320 40th Anniversary,R129 SL320 40th Anniversary,same,,1
+Mercedes-Benz,R129 SL500,R129 SL500,same,,12
+Mercedes-Benz,R129 SL500 40th Anniversary,R129 SL500 40th Anniversary,same,,2
+Mercedes-Benz,R129 SL500 Silver Arrow Edition,R129 SL500 Silver Arrow Edition,same,,3
+Mercedes-Benz,R129 SL600,R129 SL600,same,,2
+Mercedes-Benz,R230 SL,R230 SL,same,,293
+Mercedes-Benz,R230 SL500,R230 SL500,same,,3
+Mercedes-Benz,R230 SL550,R230 SL550,same,,2
 Mercedes-Benz,R230 SL550 50th Anniversary,R230 SL550 50th Anniversary,same,,1
-Mercedes-Benz,R230 SL600,R230 SL600,same,,1
+Mercedes-Benz,R230 SL550 Silver Arrow Edition,R230 SL550 Silver Arrow Edition,same,,1
+Mercedes-Benz,R230 SL600,R230 SL600,same,,2
+Mercedes-Benz,R230 SL65 AMG,R230 SL65 AMG,same,,1
 Mercedes-Benz,R231 SL,R231 SL,same,,42
 Mercedes-Benz,R232 SL,R232 SL,same,,1
 Mercedes-Benz,R63 AMG,R63 AMG,same,,3
-Mercedes-Benz,"S124 300TE, 320TE, & E320 Station Wagon","S124 300TE, 320TE, & E320 Station Wagon",same,,3
+Mercedes-Benz,"S124 300TE, 320TE, & E320 Station Wagon","S124 300TE, 320TE, & E320 Station Wagon",same,,5
 Mercedes-Benz,S55 AMG,S55 AMG,same,,9
 Mercedes-Benz,S55 AMG 50,S55 AMG,listing counter,,1
 Mercedes-Benz,S63 AMG,S63 AMG,same,,15
@@ -2198,15 +2211,17 @@ Mercedes-Benz,S63 AMG 25,S63 AMG,listing counter,,1
 Mercedes-Benz,AMG S63 CABRIOLET,S63 AMG CABRIOLET,word order,,2
 Mercedes-Benz,S63 AMG CABRIOLET,S63 AMG CABRIOLET,same,,4
 Mercedes-Benz,AMG S63 COUPE,S63 AMG COUPE,word order,,1
-Mercedes-Benz,S63 AMG COUPE,S63 AMG COUPE,same,,6
+Mercedes-Benz,S63 AMG COUPE,S63 AMG COUPE,same,,7
 Mercedes-Benz,S63 AMG COUPE 12,S63 AMG COUPE,listing counter,,1
 Mercedes-Benz,AMG S63 SEDAN,S63 AMG SEDAN,word order,,3
 Mercedes-Benz,S63 AMG SEDAN,S63 AMG SEDAN,same,,14
 Mercedes-Benz,S63 AMG SEDAN 22,S63 AMG SEDAN,listing counter,,1
-Mercedes-Benz,S65 AMG,S65 AMG,same,,18
+Mercedes-Benz,S65 AMG,S65 AMG,same,,17
 Mercedes-Benz,S65 AMG 10,S65 AMG,listing counter,,1
 Mercedes-Benz,S65 AMG 103,S65 AMG,listing counter,,1
 Mercedes-Benz,S65 AMG 30,S65 AMG,listing counter,,1
+Mercedes-Benz,AMG S65 COUPE,S65 AMG COUPE,word order,,3
+Mercedes-Benz,S65 AMG COUPE,S65 AMG COUPE,same,,4
 Mercedes-Benz,AMG S65 SEDAN,S65 AMG SEDAN,word order,,1
 Mercedes-Benz,S65 AMG SEDAN,S65 AMG SEDAN,same,,7
 Mercedes-Benz,AMG SL55,SL55 AMG,word order,,1
@@ -2227,7 +2242,7 @@ Mercedes-Benz,SL63 AMG 20,SL63 AMG,listing counter,,1
 Mercedes-Benz,SL63 AMG 73,SL63 AMG,listing counter,,1
 Mercedes-Benz,SL63 AMG 8,SL63 AMG,listing counter,,1
 Mercedes-Benz,AMG SL65,SL65 AMG,word order,,2
-Mercedes-Benz,SL65 AMG,SL65 AMG,same,,32
+Mercedes-Benz,SL65 AMG,SL65 AMG,same,,31
 Mercedes-Benz,SL65 AMG 111,SL65 AMG,listing counter,,1
 Mercedes-Benz,SL65 AMG 59,SL65 AMG,listing counter,,1
 Mercedes-Benz,SL65 AMG 65,SL65 AMG,listing counter,,1
@@ -2235,43 +2250,44 @@ Mercedes-Benz,SL65 AMG 78,SL65 AMG,listing counter,,1
 Mercedes-Benz,SL65 AMG 99,SL65 AMG,listing counter,,2
 Mercedes-Benz,SL65 AMG BLACK SERIES,SL65 AMG BLACK SERIES,same,,1
 Mercedes-Benz,SLK & SLC-Class,SLK & SLC-Class,same,,55
-Mercedes-Benz,SLK32 AMG,SLK32 AMG,same,,10
+Mercedes-Benz,SLK32 AMG,SLK32 AMG,same,,9
+Mercedes-Benz,SLK32 AMG 23,SLK32 AMG,listing counter,,1
 Mercedes-Benz,SLK55 AMG,SLK55 AMG,same,,17
 Mercedes-Benz,SLK55 AMG 40,SLK55 AMG,listing counter,,1
 Mercedes-Benz,SLR McLaren,SLR McLaren,same,,12
 Mercedes-Benz,SLS AMG,SLS AMG,same,,39
 Mercedes-Benz,SLS AMG 45,SLS AMG,listing counter,,1
 Mercedes-Benz,SLS AMG BLACK SERIES,SLS AMG BLACK SERIES,same,,2
-Mercedes-Benz,SLS AMG GT,SLS AMG GT,same,,3
+Mercedes-Benz,SLS AMG GT,SLS AMG GT,same,,4
 Mercedes-Benz,SLS AMG GT FINAL EDITION,SLS AMG GT FINAL EDITION,same,,1
 Mercedes-Benz,SLS AMG GT FINAL EDITION ROADSTER,SLS AMG GT FINAL EDITION ROADSTER,same,,2
 Mercedes-Benz,SLS AMG GT ROADSTER,SLS AMG GT ROADSTER,same,,2
 Mercedes-Benz,SLS AMG ROADSTER,SLS AMG ROADSTER,same,,17
-Mercedes-Benz,Sprinter,Sprinter,same,,198
+Mercedes-Benz,Sprinter,Sprinter,same,,196
 Mercedes-Benz,Unimog,Unimog,same,,27
 Mercedes-Benz,VIANO 3 2 FUN,VIANO 3 2 FUN,same,,1
 Mercedes-Benz,W108 & W109,W108 & W109,same,,47
 Mercedes-Benz,W110,W110,same,,6
-Mercedes-Benz,W111 Coupe & Cabriolet,W111 Coupe & Cabriolet,same,,45
+Mercedes-Benz,W111 Coupe & Cabriolet,W111 Coupe & Cabriolet,same,,46
 Mercedes-Benz,W111 Sedan,W111 Sedan,same,,3
 Mercedes-Benz,W112,W112,same,,4
-Mercedes-Benz,W113 SL,W113 SL,same,,131
+Mercedes-Benz,W113 SL,W113 SL,same,,132
 Mercedes-Benz,W114 & W115,W114 & W115,same,,34
 Mercedes-Benz,W116 S-Class,W116 S-Class,same,,25
 Mercedes-Benz,W123,W123,same,,130
 Mercedes-Benz,W124 200E & E200 Sedan,W124 200E & E200 Sedan,same,,1
 Mercedes-Benz,W124 260E & 300E 2.6 Sedan,W124 260E & 300E 2.6 Sedan,same,,1
-Mercedes-Benz,W124 300D & 300D Turbo Sedan,W124 300D & 300D Turbo Sedan,same,,1
+Mercedes-Benz,W124 300D & 300D Turbo Sedan,W124 300D & 300D Turbo Sedan,same,,2
 Mercedes-Benz,W124 300D 2.5 Turbo Sedan,W124 300D 2.5 Turbo Sedan,same,,1
 Mercedes-Benz,W124 300E & E320 Sedan,W124 300E & E320 Sedan,same,,9
 Mercedes-Benz,"W124 400E, E400, & E420 Sedan","W124 400E, E400, & E420 Sedan",same,,2
-Mercedes-Benz,W124 E-Class,W124 E-Class,same,,139
+Mercedes-Benz,W124 E-Class,W124 E-Class,same,,137
 Mercedes-Benz,W126 S-Class,W126 S-Class,same,,124
-Mercedes-Benz,W140 S-Class,W140 S-Class,same,,52
+Mercedes-Benz,W140 S-Class,W140 S-Class,same,,55
 Mercedes-Benz,W186 & W189 Adenauer,"W186, W188, & W189 Adenauer",override,,1
 Mercedes-Benz,"W186, W188, & W189 Adenauer","W186, W188, & W189 Adenauer",same,,3
 Mercedes-Benz,W187 220,W187 220,same,,2
-Mercedes-Benz,W201 190,W201 190,same,,26
+Mercedes-Benz,W201 190,W201 190,same,,28
 Mercedes-Benz,W202 C-Class,W202 C-Class,same,,22
 Mercedes-Benz,W202 C36 & C43 AMG,W202 C36 & C43 AMG,same,,1
 Mercedes-Benz,W203 C-Class,W203 C-Class,same,,46
@@ -2279,23 +2295,23 @@ Mercedes-Benz,W203 C55 & C32 AMG,W203 C55 & C32 AMG,same,,1
 Mercedes-Benz,W204 C-Class,W204 C-Class,same,,47
 Mercedes-Benz,W204 C63 AMG,W204 C63 AMG,same,,5
 Mercedes-Benz,W205 C-Class,W205 C-Class,same,,6
-Mercedes-Benz,W210 E-Class,W210 E-Class,same,,54
+Mercedes-Benz,W210 E-Class,W210 E-Class,same,,55
 Mercedes-Benz,W211 E-Class,W211 E-Class,same,,127
 Mercedes-Benz,W211 E-Class AMG,W211 E-Class AMG,same,,4
-Mercedes-Benz,W212 E-Class,W212 E-Class,same,,118
-Mercedes-Benz,W212 E-Class AMG,W212 E-Class AMG,same,,3
+Mercedes-Benz,W212 E-Class,W212 E-Class,same,,119
+Mercedes-Benz,W212 E-Class AMG,W212 E-Class AMG,same,,4
 Mercedes-Benz,W213 E-Class,W213 E-Class,same,,34
-Mercedes-Benz,W213 E-Class AMG,W213 E-Class AMG,same,,2
+Mercedes-Benz,W213 E-Class AMG,W213 E-Class AMG,same,,3
 Mercedes-Benz,W220 S-Class,W220 S-Class,same,,39
-Mercedes-Benz,W221 S-Class,W221 S-Class,same,,95
-Mercedes-Benz,W222 S-Class,W222 S-Class,same,,67
+Mercedes-Benz,W221 S-Class,W221 S-Class,same,,96
+Mercedes-Benz,W222 S-Class,W222 S-Class,same,,68
 Mercedes-Benz,W223 S-Class,W223 S-Class,same,,12
 Mercedes-Benz,W251 R-Class,W251 R-Class,same,,23
-Mercedes-Benz,W460 Geländewagen,W460 Geländewagen,same,,26
-Mercedes-Benz,W461 G-Class,W461 G-Class,same,,19
+Mercedes-Benz,W460 Geländewagen,W460 Geländewagen,same,,28
+Mercedes-Benz,W461 G-Class,W461 G-Class,same,,18
 Mercedes-Benz,W463 G-Class,W463 G-Class,same,,138
 Mercedes-Benz,W463 G-Class (2019+),W463 G-Class (2019+),same,,12
-Mercedes-Benz,W463 G-Class AMG,W463 G-Class AMG,same,,6
+Mercedes-Benz,W463 G-Class AMG,W463 G-Class AMG,same,,7
 Mercedes-Benz,W463 G-Class AMG (2019+),W463 G-Class AMG (2019+),same,,2
 Mercedes-Benz,X204 GLK-Class,X204 GLK-Class,same,,50
 Mercedes-Benz,X253 & C253 GLC-Class,X253 & C253 GLC-Class,same,,6
