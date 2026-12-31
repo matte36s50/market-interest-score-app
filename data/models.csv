@@ -6,9 +6,9 @@ Acura,Integra,Integra,same,,41
 Acura,Integra Type R,Integra Type R,same,,28
 Acura,Legend,Legend,same,,19
 Acura,MDX,MDX,same,,1
-Acura,NSX NA1,NSX NA1,same,,94
-Acura,NSX NA2,NSX NA2,same,,48
-Acura,NSX NC1,NSX NC1,same,,25
+Acura,NSX NA1,NSX NA1,same,,96
+Acura,NSX NA2,NSX NA2,same,,49
+Acura,NSX NC1,NSX NC1,same,,27
 Acura,RL,RL,same,,5
 Acura,RSX,RSX,same,,11
 Acura,TL,TL,same,,13
@@ -36,6 +36,7 @@ Alfa Romeo,75/Milano,75/Milano,same,,7
 Alfa Romeo,750/101 Series Giulietta & Giulia,750/101 Series Giulietta & Giulia,same,,43
 Alfa Romeo,8C,8C,same,,3
 Alfa Romeo,952 Series Giulia,952 Series Giulia,same,,18
+Alfa Romeo,952 Series Giulia (2017+),952 Series Giulia (2017+),same,,3
 Alfa Romeo,ALFA ROMEO,ALFA ROMEO,same,,1
 Alfa Romeo,Alfetta,Alfetta,same,,3
 Alfa Romeo,AR 51,AR 51,same,,1
@@ -118,7 +119,7 @@ Aston Martin,Rapide,Rapide,same,,23
 Aston Martin,V12 Vantage,V12 Vantage,same,,24
 Aston Martin,V12 Vantage (2022+),V12 Vantage (2022+),same,,1
 Aston Martin,V12 Vantage S,V12 Vantage S,same,,5
-Aston Martin,V8,V8,same,,9
+Aston Martin,V8,V8,same,,10
 Aston Martin,V8 Vantage,V8 Vantage,same,,54
 Aston Martin,V8 Vantage (2006+),V8 Vantage (2006+),same,,58
 Aston Martin,V8 Vantage (2019+),V8 Vantage (2019+),same,,7
@@ -148,15 +149,15 @@ Audi,B6 S4,B6 S4,same,,16
 Audi,B7 A4,B7 A4,same,,29
 Audi,B7 RS4,B7 RS4,same,,34
 Audi,B7 S4,B7 S4,same,,21
-Audi,B8 A4,B8 A4,same,,22
-Audi,B8 Allroad,B8 Allroad,same,,17
+Audi,B8 A4,B8 A4,same,,23
+Audi,B8 Allroad,B8 Allroad,same,,18
 Audi,B8 S4,B8 S4,same,,22
 Audi,B9 A4,B9 A4,same,,5
 Audi,B9 A4 Allroad,B9 A4 Allroad,same,,9
 Audi,"C2 100, 200, & 5000","C2 100, 200, & 5000",same,,1
 Audi,"C3 100, 200, & 5000","C3 100, 200, & 5000",same,,7
 Audi,C4 A6,C4 A6,same,,1
-Audi,C4 S4,C4 S4,same,,2
+Audi,C4 S4,C4 S4,same,,3
 Audi,C4 S6,C4 S6,same,,3
 Audi,C5 A6,C5 A6,same,,8
 Audi,C5 Allroad,C5 Allroad,same,,14
@@ -172,12 +173,12 @@ Audi,C8 RS6,C8 RS6,same,,30
 Audi,Coupe,Coupe,same,,3
 Audi,e-tron,e-tron,same,,2
 Audi,Q3,Q3,same,,3
-Audi,Q5,Q5,same,,65
+Audi,Q5,Q5,same,,66
 Audi,Q7,Q7,same,,123
-Audi,Q8,Q8,same,,1
+Audi,Q8,Q8,same,,2
 Audi,R8,R8,same,,9
 Audi,R8 (Type 4S),R8 (Type 4S),same,,27
-Audi,R8 V10 (Type 42),R8 V10 (Type 42),same,,45
+Audi,R8 V10 (Type 42),R8 V10 (Type 42),same,,46
 Audi,R8 V8 (Type 42),R8 V8 (Type 42),same,,27
 Audi,RS E TRON GT,RS E TRON GT,same,,1
 Audi,RS Q8,RS Q8,same,,1
@@ -223,7 +224,7 @@ Bentley,Bentayga,Bentayga,same,,18
 Bentley,Continental,Continental,same,,4
 Bentley,Continental Flying Spur,Continental Flying Spur,same,,44
 Bentley,Continental GT,Continental GT,same,,89
-Bentley,Continental GTC,Continental GTC,same,,92
+Bentley,Continental GTC,Continental GTC,same,,94
 Bentley,Continental GTC (2025-),Continental GTC (2025-),same,,1
 Bentley,Mark VI,Mark VI,same,,5
 Bentley,Mulsanne,Mulsanne,same,,11
@@ -243,7 +244,7 @@ Bimota,BIMOTA YB10,BIMOTA YB10,same,,1
 Bitter,BITTER SC,BITTER SC,same,,1
 BMW,/5,/5,same,,26
 BMW,/6,/6,same,,17
-BMW,/7,/7,same,,4
+BMW,/7,/7,same,,5
 BMW,02 Series Cabriolet,02 Series Cabriolet,same,,2
 BMW,02 Series Touring,02 Series Touring,same,,2
 BMW,1600 & 1602,1600 & 1602,same,,13
@@ -251,7 +252,7 @@ BMW,1600 GT,1600 GT,same,,1
 BMW,1M,1M,same,,2
 BMW,2-Series,2-Series,same,,14
 BMW,2000C & 2000CS,2000C & 2000CS,same,,3
-BMW,2002,2002,same,,86
+BMW,2002,2002,same,,87
 BMW,2002 Turbo,2002 Turbo,same,,4
 BMW,2002ti,2002ti,same,,1
 BMW,2002tii,2002tii,same,,33
@@ -268,7 +269,7 @@ BMW,E24 M6 & M635CSi,E24 M6 & M635CSi,same,,27
 BMW,E28 5-Series,E28 5-Series,same,,35
 BMW,E28 M5,E28 M5,same,,14
 BMW,E3,E3,same,,7
-BMW,E30 3-Series Convertible,E30 3-Series Convertible,same,,80
+BMW,E30 3-Series Convertible,E30 3-Series Convertible,same,,81
 BMW,E30 3-Series Coupe,E30 3-Series Coupe,same,,104
 BMW,E30 3-Series Sedan,E30 3-Series Sedan,same,,19
 BMW,E30 3-Series Touring,E30 3-Series Touring,same,,11
@@ -282,7 +283,7 @@ BMW,E36 M3,E36 M3,same,,128
 BMW,E36/5 3-Series Compact,E36/5 3-Series Compact,same,,1
 BMW,E36/5 ti Compact,E36/5 ti Compact,same,,9
 BMW,E38 7-Series,E38 7-Series,same,,61
-BMW,E39 5-Series,E39 5-Series,same,,107
+BMW,E39 5-Series,E39 5-Series,same,,108
 BMW,E39 M5,E39 M5,same,,90
 BMW,E46 3-Series Convertible,E46 3-Series Convertible,same,,104
 BMW,E46 3-Series Coupe,E46 3-Series Coupe,same,,28
@@ -290,8 +291,8 @@ BMW,E46 3-Series Sedan,E46 3-Series Sedan,same,,30
 BMW,E46 3-Series Touring,E46 3-Series Touring,same,,18
 BMW,E46 330 ZHP,E46 330 ZHP,same,,37
 BMW,E46 M3,E46 M3,same,,205
-BMW,E46 M3 Convertible,E46 M3 Convertible,same,,3
-BMW,E46 M3 Coupe,E46 M3 Coupe,same,,5
+BMW,E46 M3 Convertible,E46 M3 Convertible,same,,4
+BMW,E46 M3 Coupe,E46 M3 Coupe,same,,6
 BMW,E46 M3 Coupe Competition Package,E46 M3 Coupe Competition Package,same,,3
 BMW,E60 5-Series Sedan,E60 5-Series Sedan,same,,26
 BMW,E60 M5,E60 M5,same,,50
@@ -306,7 +307,7 @@ BMW,E9 Coupe,E9 Coupe,same,,29
 BMW,E90 3-Series Sedan,E90 3-Series Sedan,same,,51
 BMW,E90/E92/E93 M3,E90/E92/E93 M3,same,,162
 BMW,E91 3-Series Touring,E91 3-Series Touring,same,,43
-BMW,E92/E93 3-Series Coupe & Convertible,E92/E93 3-Series Coupe & Convertible,same,,110
+BMW,E92/E93 3-Series Coupe & Convertible,E92/E93 3-Series Coupe & Convertible,same,,111
 BMW,F01/F02 7-Series,F01/F02 7-Series,same,,28
 BMW,F06/F12/F13 6-Series,F06/F12/F13 6-Series,same,,56
 BMW,F06/F12/F13 M6,F06/F12/F13 M6,same,,28
@@ -455,12 +456,12 @@ Buick,BUICK RAINIER,BUICK RAINIER,same,,1
 Buick,Buick Reatta,Buick Reatta,same,,7
 Buick,Buick Regal,Buick Regal,same,,4
 Buick,Buick Regal T-Type & Turbo-T,Buick Regal T-Type & Turbo-T,same,,12
-Buick,Buick Riviera,Buick Riviera,same,,54
-Buick,Buick Roadmaster,Buick Roadmaster,same,,27
+Buick,Buick Riviera,Buick Riviera,same,,55
+Buick,Buick Roadmaster,Buick Roadmaster,same,,28
 Buick,BUICK SERIES 24 6 45 TOURING CAR,BUICK SERIES 24 6 45 TOURING CAR,same,,1
 Buick,BUICK SERIES 90 VICTORIA COUPE,BUICK SERIES 90 VICTORIA COUPE,same,,1
 Buick,BUICK SERIES H ROADSTER,BUICK SERIES H ROADSTER,same,,1
-Buick,Buick Skylark,Buick Skylark,same,,16
+Buick,Buick Skylark,Buick Skylark,same,,15
 Buick,Buick Special,Buick Special,same,,25
 Buick,BUICK STANDARD,BUICK STANDARD,same,,1
 Buick,Buick Standard Six & Master Six,Buick Standard Six & Master Six,same,,4
@@ -481,27 +482,28 @@ Cadillac,CADILLAC CIMARRON,CADILLAC CIMARRON,same,,1
 Cadillac,Cadillac CT4 & CT4-V,Cadillac CT4 & CT4-V,same,,1
 Cadillac,Cadillac CT5 & CT5-V,Cadillac CT5 & CT5-V,same,,28
 Cadillac,CADILLAC CT6,CADILLAC CT6,same,,1
-Cadillac,Cadillac CT6 & CT6-V,Cadillac CT6 & CT6-V,same,,2
+Cadillac,Cadillac CT6 & CT6-V,Cadillac CT6 & CT6-V,same,,3
 Cadillac,CADILLAC CT6 V,CADILLAC CT6 V,same,,2
 Cadillac,Cadillac CTS & CTS-V,Cadillac CTS & CTS-V,same,,82
-Cadillac,Cadillac DeVille,Cadillac DeVille,same,,126
-Cadillac,Cadillac DTS,Cadillac DTS,same,,23
+Cadillac,Cadillac DeVille,Cadillac DeVille,same,,127
+Cadillac,Cadillac DTS,Cadillac DTS,same,,24
 Cadillac,Cadillac Eldorado,Cadillac Eldorado,same,,155
 Cadillac,CADILLAC ELR,CADILLAC ELR,same,,1
 Cadillac,Cadillac Escalade & EXT GMT800,Cadillac Escalade & EXT GMT800,same,,30
 Cadillac,Cadillac Escalade & EXT GMT900,Cadillac Escalade & EXT GMT900,same,,62
 Cadillac,Cadillac Escalade GMT400,Cadillac Escalade GMT400,same,,5
-Cadillac,Cadillac Escalade K2XL,Cadillac Escalade K2XL,same,,26
+Cadillac,Cadillac Escalade K2XL,Cadillac Escalade K2XL,same,,27
 Cadillac,Cadillac Escalade T1XL (2021+),Cadillac Escalade T1XL (2021+),same,,6
 Cadillac,Cadillac Escalade T1XL (2021-),Cadillac Escalade T1XL (2021-),same,,9
-Cadillac,Cadillac Fleetwood 1985-1996,Cadillac Fleetwood 1985-1996,same,,19
+Cadillac,Cadillac Fleetwood,Cadillac Fleetwood,same,,1
+Cadillac,Cadillac Fleetwood 1985-1996,Cadillac Fleetwood 1985-1996,same,,18
 Cadillac,Cadillac Series 61,Cadillac Series 61,same,,5
-Cadillac,Cadillac Series 62,Cadillac Series 62,same,,55
+Cadillac,Cadillac Series 62,Cadillac Series 62,same,,54
 Cadillac,Cadillac Series 75/Fleetwood,Cadillac Series 75/Fleetwood,same,,17
 Cadillac,Cadillac Seville,Cadillac Seville,same,,25
-Cadillac,Cadillac Sixty Special,Cadillac Sixty Special,same,,21
-Cadillac,CADILLAC SRX,Cadillac SRX,case or prefix,,4
-Cadillac,Cadillac SRX,Cadillac SRX,same,,1
+Cadillac,Cadillac Sixty Special,Cadillac Sixty Special,same,,22
+Cadillac,CADILLAC SRX,Cadillac SRX,case or prefix,,3
+Cadillac,Cadillac SRX,Cadillac SRX,same,,2
 Cadillac,Cadillac STS & STS-V,Cadillac STS & STS-V,same,,9
 Cadillac,Cadillac V-12,Cadillac V-12,same,,3
 Cadillac,Cadillac V16,Cadillac V16,same,,2
@@ -527,14 +529,14 @@ Chevrolet,Biscayne,Biscayne,same,,6
 Chevrolet,Blazer,Blazer,same,,2
 Chevrolet,Blazer 1995-2004,Blazer 1995-2004,same,,6
 Chevrolet,Blazer GMT415,Blazer GMT415,same,,10
-Chevrolet,C/K,C/K,same,,411
-Chevrolet,C/K GMT400,C/K GMT400,same,,193
+Chevrolet,C/K,C/K,same,,414
+Chevrolet,C/K GMT400,C/K GMT400,same,,194
 Chevrolet,C8 CORVETTE,C8 CORVETTE,same,,1
 Chevrolet,Camaro (1st Generation – 1967-1969),Camaro (1st Generation – 1967-1969),same,,209
 Chevrolet,Camaro (2nd Generation – 1970-1981),Camaro (2nd Generation – 1970-1981),same,,52
-Chevrolet,Camaro (3rd Generation – 1982-1992),Camaro (3rd Generation – 1982-1992),same,,57
+Chevrolet,Camaro (3rd Generation – 1982-1992),Camaro (3rd Generation – 1982-1992),same,,58
 Chevrolet,Camaro (4th Generation – 1993-2002),Camaro (4th Generation – 1993-2002),same,,50
-Chevrolet,Camaro (5th Generation – 2010-2015),Camaro (5th Generation – 2010-2015),same,,54
+Chevrolet,Camaro (5th Generation – 2010-2015),Camaro (5th Generation – 2010-2015),same,,55
 Chevrolet,Camaro (6th Generation – 2016-2024),Camaro (6th Generation – 2016-2024),same,,62
 Chevrolet,Camaro 1st Generation 1967-1969,Camaro 1st Generation 1967-1969,same,,66
 Chevrolet,Camaro 2nd Generation 1970-1981,Camaro 2nd Generation 1970-1981,same,,21
@@ -547,20 +549,22 @@ Chevrolet,Cavalier,Cavalier,same,,10
 Chevrolet,CC303,CC303,same,,1
 Chevrolet,CHEETAH BILL THOMAS CHEETAH EVOLUTION,CHEETAH BILL THOMAS CHEETAH EVOLUTION,same,,1
 Chevrolet,CHEETAH COUPE,CHEETAH COUPE,same,,1
-Chevrolet,Chevelle,Chevelle,same,,206
+Chevrolet,Chevelle,Chevelle,same,,207
 Chevrolet,CHEVETTE,CHEVETTE,same,,3
 Chevrolet,CITATION,CITATION,same,,1
-Chevrolet,COBALT SS,COBALT SS,same,,3
+Chevrolet,Cobalt,Cobalt,same,,1
+Chevrolet,COBALT SS,COBALT SS,same,,2
 Chevrolet,Colorado,Colorado,same,,10
 Chevrolet,Corvair,Corvair,same,,63
 Chevrolet,Corvair Greenbrier and Corvan,Corvair Greenbrier and Corvan,same,,1
 Chevrolet,Corvair Rampside and Loadside Pickup,Corvair Rampside and Loadside Pickup,same,,8
-Chevrolet,CORVETTE,CORVETTE,same,catch-all,259
+Chevrolet,CORVETTE,CORVETTE,same,catch-all,260
 Chevrolet,CORVETTE 115,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 131,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 136,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 154,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 175,CORVETTE,listing counter,catch-all,1
+Chevrolet,CORVETTE 191,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 205,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 263,CORVETTE,listing counter,catch-all,1
 Chevrolet,CORVETTE 264,CORVETTE,listing counter,catch-all,1
@@ -590,7 +594,7 @@ Chevrolet,Corvette C8,Corvette C8,same,,24
 Chevrolet,Corvette Callaway,Corvette Callaway,same,,2
 Chevrolet,CORVETTE CALLAWAY TWIN TURBO,CORVETTE CALLAWAY TWIN TURBO,same,,6
 Chevrolet,CORVETTE COLLECTOR EDITION,CORVETTE COLLECTOR EDITION,same,,1
-Chevrolet,CORVETTE CONVERTIBLE,CORVETTE CONVERTIBLE,same,,348
+Chevrolet,CORVETTE CONVERTIBLE,CORVETTE CONVERTIBLE,same,,349
 Chevrolet,CORVETTE CONVERTIBLE 101,CORVETTE CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE CONVERTIBLE 22,CORVETTE CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE CONVERTIBLE 226,CORVETTE CONVERTIBLE,listing counter,,1
@@ -612,7 +616,7 @@ Chevrolet,CORVETTE CONVERTIBLE 82,CORVETTE CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE CONVERTIBLE 84,CORVETTE CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE CONVERTIBLE COLLECTORS EDITION,CORVETTE CONVERTIBLE COLLECTORS EDITION,same,,1
 Chevrolet,CORVETTE CONVERTIBLE CONVERSION,CORVETTE CONVERTIBLE CONVERSION,same,,1
-Chevrolet,CORVETTE COUPE,CORVETTE COUPE,same,,352
+Chevrolet,CORVETTE COUPE,CORVETTE COUPE,same,,353
 Chevrolet,CORVETTE COUPE 110,CORVETTE COUPE,listing counter,,1
 Chevrolet,CORVETTE COUPE 116,CORVETTE COUPE,listing counter,,2
 Chevrolet,CORVETTE COUPE 124,CORVETTE COUPE,listing counter,,1
@@ -639,7 +643,7 @@ Chevrolet,CORVETTE STINGRAY,CORVETTE STINGRAY,same,,10
 Chevrolet,CORVETTE STINGRAY CONVERTIBLE,CORVETTE STINGRAY CONVERTIBLE,same,,46
 Chevrolet,CORVETTE STINGRAY CONVERTIBLE 62,CORVETTE STINGRAY CONVERTIBLE,listing counter,,1
 Chevrolet,CORVETTE STINGRAY COUPE,CORVETTE STINGRAY COUPE,same,,62
-Chevrolet,CORVETTE Z06,CORVETTE Z06,same,,160
+Chevrolet,CORVETTE Z06,CORVETTE Z06,same,,161
 Chevrolet,CORVETTE Z06 104,CORVETTE Z06,listing counter,,1
 Chevrolet,CORVETTE Z06 188,CORVETTE Z06,listing counter,,1
 Chevrolet,CORVETTE Z06 212,CORVETTE Z06,listing counter,,1
@@ -672,8 +676,8 @@ Chevrolet,Impala (1958),Impala (1958),same,,8
 Chevrolet,Impala Race Car,Impala Race Car,same,,1
 Chevrolet,Impala SS,Impala SS,same,,28
 Chevrolet,Independence & Confederate,Independence & Confederate,same,,8
-Chevrolet,K5 Blazer,K5 Blazer,same,,10
-Chevrolet,K5 Blazer 1969-1972,K5 Blazer 1969-1972,same,,43
+Chevrolet,K5 Blazer,K5 Blazer,same,,11
+Chevrolet,K5 Blazer 1969-1972,K5 Blazer 1969-1972,same,,42
 Chevrolet,K5 Blazer 1973-1991,K5 Blazer 1973-1991,same,,73
 Chevrolet,Kodiak,Kodiak,same,,7
 Chevrolet,LAND SPEED RACECAR CORVETTE STYLE LAND SPEED CAR,LAND SPEED RACECAR CORVETTE STYLE LAND SPEED CAR,same,,1
@@ -692,14 +696,14 @@ Chevrolet,Nova,Nova,same,,83
 Chevrolet,P30 STEP VAN,P30 STEP VAN,same,,1
 Chevrolet,Pickup,Pickup,same,,11
 Chevrolet,PRIZM,PRIZM,same,,1
-Chevrolet,S-10,S-10,same,,38
+Chevrolet,S-10,S-10,same,,39
 Chevrolet,S-10 Blazer,S-10 Blazer,same,,2
 Chevrolet,S-10 Blazer 1982-1994,S-10 Blazer 1982-1994,same,,9
 Chevrolet,Silverado GMT800,Silverado GMT800,same,,83
 Chevrolet,Silverado GMT800 Heavy Duty,Silverado GMT800 Heavy Duty,same,,61
 Chevrolet,Silverado GMT900,Silverado GMT900,same,,12
 Chevrolet,Silverado GMT900 Heavy Duty,Silverado GMT900 Heavy Duty,same,,18
-Chevrolet,Silverado K2XX,Silverado K2XX,same,,11
+Chevrolet,Silverado K2XX,Silverado K2XX,same,,12
 Chevrolet,Silverado T1XX (2019+),Silverado T1XX (2019+),same,,7
 Chevrolet,"Special, Deluxe, & Fleetline","Special, Deluxe, & Fleetline",same,,15
 Chevrolet,SS Sedan,SS Sedan,same,,21
@@ -708,7 +712,7 @@ Chevrolet,"Standard, Master, Master Deluxe, & Special Deluxe","Standard, Master,
 Chevrolet,"Stylemaster, Fleetmaster, & Fleetline","Stylemaster, Fleetmaster, & Fleetline",same,,6
 Chevrolet,Suburban,Suburban,same,,38
 Chevrolet,Suburban (GMT400 1992-1999),Suburban (GMT400 1992-1999),same,,58
-Chevrolet,Suburban (GMT800 2000-2006),Suburban (GMT800 2000-2006),same,,71
+Chevrolet,Suburban (GMT800 2000-2006),Suburban (GMT800 2000-2006),same,,72
 Chevrolet,Suburban (GMT900 2007-2014),Suburban (GMT900 2007-2014),same,,25
 Chevrolet,TAHOE,TAHOE,same,catch-all,2
 Chevrolet,Tahoe GMT400,Tahoe GMT400,same,,53
@@ -718,7 +722,7 @@ Chevrolet,Tahoe K2XX,Tahoe K2XX,same,,4
 Chevrolet,Task Force Pickup,Task Force Pickup,same,,65
 Chevrolet,Townsman,Townsman,same,,1
 Chevrolet,Trailblazer,Trailblazer,same,,9
-Chevrolet,Tri-5,Tri-5,same,,139
+Chevrolet,Tri-5,Tri-5,same,,140
 Chevrolet,Vega,Vega,same,,10
 Chevrolet,YEOMAN,YEOMAN,same,,1
 Chevron,Chevron Open Wheel,Chevron Open Wheel,same,,1
@@ -770,12 +774,13 @@ Chrysler,CHRYSLER WAYFARER COUPE UTILITY,CHRYSLER WAYFARER COUPE UTILITY,same,,1
 Chrysler,Chrysler Windsor,Chrysler Windsor,same,,6
 Cisitalia,CISITALIA,CISITALIA,same,,1
 Cisitalia,CISITALIA 808 XF,CISITALIA 808 XF,same,,1
-Citroën,Citroen 2CV,Citroen 2CV,same,,18
+Citroën,Citroen 2CV,Citroen 2CV,same,,19
 Citroën,CITROEN ACADIANE,CITROEN ACADIANE,same,,1
 Citroën,CITROEN BERLINGO,CITROEN BERLINGO,same,,1
 Citroën,CITROEN BX,CITROEN BX,same,,1
 Citroën,Citroen CX,Citroen CX,same,,3
 Citroën,Citroen DS,Citroen DS,same,,13
+Citroën,Citroen Dyane & Acadiane,Citroen Dyane & Acadiane,same,,1
 Citroën,CITROEN GS,CITROEN GS,same,,1
 Citroën,CITROEN GS BIROTOR,CITROEN GS BIROTOR,same,,1
 Citroën,CITROEN HY,CITROEN HY,same,,1
@@ -811,7 +816,7 @@ Cz,CZ 125 MX,CZ 125 MX,same,,1
 Cz,CZ 250 MOTOCROSS,CZ 250 MOTOCROSS,same,,1
 Cz,CZ 360 SIDEPIPE,CZ 360 SIDEPIPE,same,,1
 Cz,CZ FALTA 400,CZ FALTA 400,same,,1
-Daihatsu,Daihatsu Hijet,Daihatsu Hijet,same,,45
+Daihatsu,Daihatsu Hijet,Daihatsu Hijet,same,,46
 Daihatsu,DAIHATSU MIDGET 2,Daihatsu Midget,listing counter,,1
 Daihatsu,Daihatsu Midget,Daihatsu Midget,same,,5
 Daihatsu,DAIHATSU MIDGET II,DAIHATSU MIDGET II,same,,1
@@ -833,7 +838,7 @@ Desoto,DeSoto Firedome,DeSoto Firedome,same,,2
 Desoto,DeSoto Fireflite,DeSoto Fireflite,same,,4
 Desoto,DESOTO SEDAN,DESOTO SEDAN,same,,1
 Detomaso,DeTomaso Mangusta,DeTomaso Mangusta,same,,2
-Detomaso,DeTomaso Pantera,DeTomaso Pantera,same,,44
+Detomaso,DeTomaso Pantera,DeTomaso Pantera,same,,45
 Detomaso,DeTomaso Vallelunga,DeTomaso Vallelunga,same,,2
 Devin,DEVIN,DEVIN,same,,1
 Devin,DEVIN D,DEVIN D,same,,1
@@ -854,7 +859,7 @@ Dodge,C-Series,C-Series,same,,4
 Dodge,Caravan & Grand Caravan,Caravan & Grand Caravan,same,,4
 Dodge,Challenger,Challenger,same,,25
 Dodge,"Challenger (non-SRT, 2009-2023)","Challenger (non-SRT, 2009-2023)",same,,31
-Dodge,Challenger SRT Demon & Super Stock,Challenger SRT Demon & Super Stock,same,,83
+Dodge,Challenger SRT Demon & Super Stock,Challenger SRT Demon & Super Stock,same,,84
 Dodge,Challenger SRT Hellcat,Challenger SRT Hellcat,same,,82
 Dodge,Challenger SRT8 & 392,Challenger SRT8 & 392,same,,32
 Dodge,Charger,Charger,same,,74
@@ -876,6 +881,7 @@ Dodge,DP SEDAN,DP SEDAN,same,,1
 Dodge,Durango,Durango,same,,13
 Dodge,HC/KC Pickup,HC/KC Pickup,same,,4
 Dodge,INTREPID NASCAR RACE CAR,INTREPID NASCAR RACE CAR,same,,1
+Dodge,L/M/R-Series,L/M/R-Series,same,,1
 Dodge,Lancer,Lancer,same,,2
 Dodge,Magnum,Magnum,same,,16
 Dodge,Military Vehicles,Military Vehicles,same,,10
@@ -886,8 +892,8 @@ Dodge,Polara,Polara,same,,8
 Dodge,Power Wagon,Power Wagon,same,,40
 Dodge,Ram,Ram,same,,83
 Dodge,Ram 1500,Ram 1500,same,,43
-Dodge,Ram 1500 (2019+),Ram 1500 (2019+),same,,3
-Dodge,Ram HD,Ram HD,same,,150
+Dodge,Ram 1500 (2019+),Ram 1500 (2019+),same,,4
+Dodge,Ram HD,Ram HD,same,,152
 Dodge,Ram HD (2019+),Ram HD (2019+),same,,14
 Dodge,Ram SRT-10 Pickup,Ram SRT-10 Pickup,same,,32
 Dodge,Ram TRX,Ram TRX,same,,27
@@ -1000,12 +1006,12 @@ Ferrari,308 GTB/GTS,308 GTB/GTS,same,,45
 Ferrari,328,328,same,,50
 Ferrari,330 GT 2+2,330 GT 2+2,same,,6
 Ferrari,330 GTC,330 GTC,same,,2
-Ferrari,348,348,same,,34
+Ferrari,348,348,same,,35
 Ferrari,360,360,same,,121
 Ferrari,365 GT 2+2,365 GT 2+2,same,,9
 Ferrari,365 GT4 2+2/400/400i/412,365 GT4 2+2/400/400i/412,same,,14
 Ferrari,365 GTC/4,365 GTC/4,same,,3
-Ferrari,456,456,same,,28
+Ferrari,456,456,same,,29
 Ferrari,458,458,same,,65
 Ferrari,488,488,same,,47
 Ferrari,488 GTB,488 GTB,same,,1
@@ -1021,11 +1027,11 @@ Ferrari,Berlinetta Boxer,Berlinetta Boxer,same,,6
 Ferrari,California,California,same,,52
 Ferrari,Daytona,Daytona,same,,6
 Ferrari,Dino,Dino,same,,13
-Ferrari,F12berlinetta,F12berlinetta,same,,17
+Ferrari,F12berlinetta,F12berlinetta,same,,18
 Ferrari,F355,F355,same,,64
 Ferrari,F430,F430,same,,117
 Ferrari,F8,F8,same,,28
-Ferrari,FF,FF,same,,24
+Ferrari,FF,FF,same,,25
 Ferrari,GTC4Lusso,GTC4Lusso,same,,13
 Ferrari,LaFerrari,LaFerrari,same,,1
 Ferrari,Mondial,Mondial,same,,24
@@ -1033,7 +1039,7 @@ Ferrari,Portofino,Portofino,same,,7
 Ferrari,Purosangue,Purosangue,same,,2
 Ferrari,Roma,Roma,same,,12
 Ferrari,SF90,SF90,same,,18
-Ferrari,Testarossa,Testarossa,same,,56
+Ferrari,Testarossa,Testarossa,same,,57
 Fiat,FIAT,FIAT,same,,1
 Fiat,Fiat 1100,Fiat 1100,same,,2
 Fiat,FIAT 1200 SEDAN,FIAT 1200 SEDAN,same,,1
@@ -1056,7 +1062,7 @@ Fiat,FIAT CARROZZERIA COLLI 6C 1500 SUPERLEGGERA BARCHETTA,FIAT CARROZZERIA COLL
 Fiat,Fiat Dino,Fiat Dino,same,,8
 Fiat,Fiat Nuova 500,Fiat Nuova 500,same,,35
 Fiat,Fiat Panda,Fiat Panda,same,,2
-Fiat,Fiat Pininfarina Coupe and Cabriolet,Fiat Pininfarina Coupe and Cabriolet,same,,3
+Fiat,Fiat Pininfarina Coupe and Cabriolet,Fiat Pininfarina Coupe and Cabriolet,same,,4
 Fiat,Fiat Topolino EV,Fiat Topolino EV,same,,1
 Fiat,Fiat X1/9,Fiat X1/9,same,,12
 Fisker,Fisker Karma,Fisker Karma,same,,14
@@ -1070,16 +1076,16 @@ Ford,A Pickup & AA,A Pickup & AA,same,,24
 Ford,AEROSTAR,AEROSTAR,same,,3
 Ford,ANGLIA,Anglia,case or prefix,,1
 Ford,Anglia,Anglia,same,,1
-Ford,B,B,same,,5
-Ford,Bronco 2nd Generation,Bronco 2nd Generation,same,,4
-Ford,Bronco 2nd Generation 1978-1979,Bronco 2nd Generation 1978-1979,same,,58
-Ford,Bronco 3rd Generation,Bronco 3rd Generation,same,,3
-Ford,Bronco 3rd Generation 1980-1986,Bronco 3rd Generation 1980-1986,same,,19
-Ford,Bronco 4th-5th Generations,Bronco 4th-5th Generations,same,,8
-Ford,Bronco 4th-5th Generations 1987-1996,Bronco 4th-5th Generations 1987-1996,same,,106
+Ford,B,B,same,,6
+Ford,Bronco 2nd Generation,Bronco 2nd Generation,same,,5
+Ford,Bronco 2nd Generation 1978-1979,Bronco 2nd Generation 1978-1979,same,,57
+Ford,Bronco 3rd Generation,Bronco 3rd Generation,same,,4
+Ford,Bronco 3rd Generation 1980-1986,Bronco 3rd Generation 1980-1986,same,,18
+Ford,Bronco 4th-5th Generations,Bronco 4th-5th Generations,same,,11
+Ford,Bronco 4th-5th Generations 1987-1996,Bronco 4th-5th Generations 1987-1996,same,,104
 Ford,Bronco II,Bronco II,same,,10
-Ford,Bronco U13/U14/U15,Bronco U13/U14/U15,same,,27
-Ford,Bronco U13/U14/U15 1966-1977,Bronco U13/U14/U15 1966-1977,same,,284
+Ford,Bronco U13/U14/U15,Bronco U13/U14/U15,same,,30
+Ford,Bronco U13/U14/U15 1966-1977,Bronco U13/U14/U15 1966-1977,same,,282
 Ford,Bronco U725,Bronco U725,same,,44
 Ford,C600 GRAIN TRUCK,C600 GRAIN TRUCK,same,,1
 Ford,COBRA JET MUSTANG,COBRA JET MUSTANG,same,,1
@@ -1091,12 +1097,12 @@ Ford,Country Sedan,Country Sedan,same,,5
 Ford,Country Squire,Country Squire,same,,9
 Ford,Courier,Courier,same,,2
 Ford,COURIER SEDAN DELIVERY,COURIER SEDAN DELIVERY,same,,1
-Ford,Crestline,Crestline,same,,5
+Ford,Crestline,Crestline,same,,6
 Ford,Crown Victoria,Crown Victoria,same,,37
 Ford,CUSTOM 300,CUSTOM 300,same,,1
 Ford,Customline,Customline,same,,6
 Ford,Econoline Pickup,Econoline Pickup,same,,5
-Ford,Econoline Van,Econoline Van,same,,100
+Ford,Econoline Van,Econoline Van,same,,101
 Ford,ESCAPE,ESCAPE,same,,2
 Ford,ESCORT,ESCORT,same,catch-all,2
 Ford,"Escort (US, 1981-1990)","Escort (US, 1981-1990)",same,,1
@@ -1106,21 +1112,21 @@ Ford,Escort RS Cosworth,Escort RS Cosworth,same,,3
 Ford,Excursion,Excursion,same,,136
 Ford,Expedition,Expedition,same,,31
 Ford,Explorer,Explorer,same,,24
-Ford,Explorer Sport Trac,Explorer Sport Trac,same,,7
-Ford,F-150,F-150,same,,139
-Ford,F-150 (2021+),F-150 (2021+),same,,21
+Ford,Explorer Sport Trac,Explorer Sport Trac,same,,8
+Ford,F-150,F-150,same,,140
+Ford,F-150 (2021+),F-150 (2021+),same,,22
 Ford,F-150 Raptor,F-150 Raptor,same,,72
 Ford,F-150 SVT Lightning,F-150 SVT Lightning,same,,34
-Ford,F-Series,F-Series,same,,120
-Ford,F-Series 1948-1952,F-Series 1948-1952,same,,39
-Ford,F-Series 1953-1956,F-Series 1953-1956,same,,39
+Ford,F-Series,F-Series,same,,138
+Ford,F-Series 1948-1952,F-Series 1948-1952,same,,38
+Ford,F-Series 1953-1956,F-Series 1953-1956,same,,38
 Ford,F-Series 1957-1960,F-Series 1957-1960,same,,14
 Ford,F-Series 1961-1966,F-Series 1961-1966,same,,52
-Ford,F-Series 1967-1972,F-Series 1967-1972,same,,202
-Ford,F-Series 1973-1979,F-Series 1973-1979,same,,254
-Ford,F-Series 1980-1986,F-Series 1980-1986,same,,44
-Ford,F-Series 1987-1991,F-Series 1987-1991,same,,60
-Ford,F-Series 1992-1997,F-Series 1992-1997,same,,367
+Ford,F-Series 1967-1972,F-Series 1967-1972,same,,199
+Ford,F-Series 1973-1979,F-Series 1973-1979,same,,253
+Ford,F-Series 1980-1986,F-Series 1980-1986,same,,43
+Ford,F-Series 1987-1991,F-Series 1987-1991,same,,59
+Ford,F-Series 1992-1997,F-Series 1992-1997,same,,365
 Ford,Fairlane,Fairlane,same,,46
 Ford,Fairmont,Fairmont,same,,1
 Ford,Falcon,Falcon,same,,32
@@ -1138,8 +1144,8 @@ Ford,FUSION,Fusion,case or prefix,,2
 Ford,Fusion,Fusion,same,,1
 Ford,Galaxie,Galaxie,same,,53
 Ford,GRANADA,GRANADA,same,,1
-Ford,GT 1st Generation,GT 1st Generation,same,,54
-Ford,GT 2nd Generation,GT 2nd Generation,same,,19
+Ford,GT 1st Generation,GT 1st Generation,same,,57
+Ford,GT 2nd Generation,GT 2nd Generation,same,,20
 Ford,GT40 Replica,GT40 Replica,same,replica,5
 Ford,Hot Rod,Hot Rod,same,,46
 Ford,HOWE TA2 TRANS AM MUSTANG,HOWE TA2 TRANS AM MUSTANG,same,,1
@@ -1148,7 +1154,7 @@ Ford,LTD,LTD,same,,19
 Ford,LYNCOACH,LYNCOACH,same,,1
 Ford,Maverick,Maverick,same,,1
 Ford,Military,Military,same,,12
-Ford,MUSTANG,MUSTANG,same,catch-all,363
+Ford,MUSTANG,MUSTANG,same,catch-all,368
 Ford,MUSTANG 1070,MUSTANG,listing counter,catch-all,1
 Ford,MUSTANG 199,MUSTANG,listing counter,catch-all,1
 Ford,MUSTANG 214,MUSTANG,listing counter,catch-all,1
@@ -1168,7 +1174,8 @@ Ford,MUSTANG BOSS 302 LAGUNA SECA,MUSTANG BOSS 302 LAGUNA SECA,same,,11
 Ford,MUSTANG BOSS 351,MUSTANG BOSS 351,same,,3
 Ford,MUSTANG BOSS 429,MUSTANG BOSS 429,same,,2
 Ford,MUSTANG BOSS 429 38,MUSTANG BOSS 429,listing counter,,1
-Ford,MUSTANG BULLITT,MUSTANG BULLITT,same,,30
+Ford,MUSTANG BULLITT,MUSTANG BULLITT,same,,29
+Ford,MUSTANG BULLITT 118,MUSTANG BULLITT,listing counter,,1
 Ford,MUSTANG COBRA R,MUSTANG COBRA R,same,,1
 Ford,MUSTANG CONVERTIBLE,MUSTANG CONVERTIBLE,same,,14
 Ford,MUSTANG CONVERTIBLE 79,MUSTANG CONVERTIBLE,listing counter,,1
@@ -1195,6 +1202,7 @@ Ford,MUSTANG ROUSH STAGE,MUSTANG ROUSH STAGE,same,,2
 Ford,MUSTANG ROUSH STAGE 3,MUSTANG ROUSH STAGE,listing counter,,1
 Ford,MUSTANG ROUSH STAGE 1,MUSTANG ROUSH STAGE 1,same,,1
 Ford,MUSTANG ROUSH STAGE 2,MUSTANG ROUSH STAGE 2,same,,1
+Ford,MUSTANG ROUSH STAGE 3 ROADSTER,MUSTANG ROUSH STAGE 3 ROADSTER,same,,1
 Ford,MUSTANG RTR SPEC,MUSTANG RTR SPEC,same,,1
 Ford,Mustang S197 2005-2014,Mustang S197 2005-2014,same,,28
 Ford,Mustang S550,Mustang S550,same,,19
@@ -1217,10 +1225,10 @@ Ford,MUSTANG SHELBY GT350 78,MUSTANG SHELBY GT350,listing counter,,1
 Ford,SHELBY MUSTANG GT350,MUSTANG SHELBY GT350,word order,,12
 Ford,MUSTANG SHELBY GT350 CONVERTIBLE,MUSTANG SHELBY GT350 CONVERTIBLE,same,,1
 Ford,SHELBY MUSTANG GT350 CONVERTIBLE,MUSTANG SHELBY GT350 CONVERTIBLE,word order,,1
-Ford,MUSTANG SHELBY GT350R,MUSTANG SHELBY GT350R,same,,23
+Ford,MUSTANG SHELBY GT350R,MUSTANG SHELBY GT350R,same,,24
 Ford,MUSTANG SHELBY GT500,MUSTANG SHELBY GT500,same,,38
 Ford,SHELBY MUSTANG GT500,MUSTANG SHELBY GT500,word order,,14
-Ford,MUSTANG SHELBY GT500 CONVERTIBLE,MUSTANG SHELBY GT500 CONVERTIBLE,same,,14
+Ford,MUSTANG SHELBY GT500 CONVERTIBLE,MUSTANG SHELBY GT500 CONVERTIBLE,same,,15
 Ford,MUSTANG SHELBY GT500 CONVERTIBLE 19,MUSTANG SHELBY GT500 CONVERTIBLE,listing counter,,1
 Ford,MUSTANG SHELBY GT500 COUPE,MUSTANG SHELBY GT500 COUPE,same,,29
 Ford,MUSTANG SHELBY GT500 COUPE 31,MUSTANG SHELBY GT500 COUPE,listing counter,,1
@@ -1229,14 +1237,14 @@ Ford,MUSTANG SHELBY GT500 HERITAGE EDITION,MUSTANG SHELBY GT500 HERITAGE EDITION
 Ford,MUSTANG SHELBY GT500 SUPER SNAKE,MUSTANG SHELBY GT500 SUPER SNAKE,same,,1
 Ford,MUSTANG SHELBY GT500KR,MUSTANG SHELBY GT500KR,same,,11
 Ford,MUSTANG SHELBY GT500KR 24,MUSTANG SHELBY GT500KR,listing counter,,1
-Ford,SHELBY MUSTANG GT500KR,MUSTANG SHELBY GT500KR,word order,,5
+Ford,SHELBY MUSTANG GT500KR,MUSTANG SHELBY GT500KR,word order,,6
 Ford,MUSTANG SHELBY SUPER SNAKE,MUSTANG SHELBY SUPER SNAKE,same,,7
 Ford,Mustang SN95 1994-2004,Mustang SN95 1994-2004,same,,25
 Ford,MUSTANG SVT COBRA CONVERTIBLE,MUSTANG SVT COBRA CONVERTIBLE,same,,28
 Ford,MUSTANG SVT COBRA CONVERTIBLE 29,MUSTANG SVT COBRA CONVERTIBLE,listing counter,,1
 Ford,MUSTANG SVT COBRA CONVERTIBLE 31,MUSTANG SVT COBRA CONVERTIBLE,listing counter,,1
 Ford,MUSTANG SVT COBRA CONVERTIBLE 61,MUSTANG SVT COBRA CONVERTIBLE,listing counter,,1
-Ford,MUSTANG SVT COBRA COUPE,MUSTANG SVT COBRA COUPE,same,,39
+Ford,MUSTANG SVT COBRA COUPE,MUSTANG SVT COBRA COUPE,same,,40
 Ford,MUSTANG SVT COBRA COUPE 11,MUSTANG SVT COBRA COUPE,listing counter,,1
 Ford,MUSTANG SVT COBRA COUPE 23,MUSTANG SVT COBRA COUPE,listing counter,,1
 Ford,MUSTANG SVT COBRA COUPE 34 2,MUSTANG SVT COBRA COUPE,listing counter,,1
@@ -1245,6 +1253,7 @@ Ford,OLD SKOOL 1936 SCHOOL BUS,OLD SKOOL 1936 SCHOOL BUS,same,,1
 Ford,P703 Ranger (2024+),P703 Ranger (2024+),same,,2
 Ford,P708 F-Series Super Duty (2023+),P708 F-Series Super Duty (2023+),same,,7
 Ford,P708 F-Series Super Duty (2023-),P708 F-Series Super Duty (2023-),same,,5
+Ford,Pickup,Pickup,same,,1
 Ford,Pickup 1932-1934 & BB,Pickup 1932-1934 & BB,same,,10
 Ford,Pickup 1935-1936,Pickup 1935-1936,same,,5
 Ford,Pickup 1937-1939,Pickup 1937-1939,same,,8
@@ -1255,8 +1264,8 @@ Ford,Probe,Probe,same,,3
 Ford,RANCH WAGON,Ranch Wagon,case or prefix,,1
 Ford,Ranch Wagon,Ranch Wagon,same,,1
 Ford,Ranchero,Ranchero,same,,39
-Ford,Ranger,Ranger,same,,11
-Ford,Ranger 1983-1992,Ranger 1983-1992,same,,13
+Ford,Ranger,Ranger,same,,13
+Ford,Ranger 1983-1992,Ranger 1983-1992,same,,11
 Ford,Ranger 1993-1997,Ranger 1993-1997,same,,11
 Ford,Ranger 1998-2011,Ranger 1998-2011,same,,60
 Ford,Ranger 2019-2023,Ranger 2019-2023,same,,3
@@ -1265,6 +1274,7 @@ Ford,ROUSH FENNWAY NASCAR,ROUSH FENNWAY NASCAR,same,,1
 Ford,S197 Shelby Mustang,S197 Shelby Mustang,same,,62
 Ford,S550 Shelby Mustang,S550 Shelby Mustang,same,,51
 Ford,Saleen,Saleen,same,,37
+Ford,SALEEN MUSTANG PARNELLI JONES,SALEEN MUSTANG PARNELLI JONES,same,,1
 Ford,SALEEN MUSTANG SMS,SALEEN MUSTANG SMS,same,,1
 Ford,SCORPIO,SCORPIO,same,,1
 Ford,SHELBY GT350,SHELBY GT350,same,,1
@@ -1277,16 +1287,16 @@ Ford,SHELBY SUPER SNAKE,SHELBY SUPER SNAKE,same,,1
 Ford,Shoebox,Shoebox,same,,12
 Ford,SIX WHEELED CUSTOM 2019 ECOSPORT TITANIUM,SIX WHEELED CUSTOM 2019 ECOSPORT TITANIUM,same,,1
 Ford,"Standard, Deluxe, & Super Deluxe","Standard, Deluxe, & Super Deluxe",same,,51
-Ford,Super Duty,Super Duty,same,,38
-Ford,Super Duty 1999-2007,Super Duty 1999-2007,same,,183
+Ford,Super Duty,Super Duty,same,,44
+Ford,Super Duty 1999-2007,Super Duty 1999-2007,same,,180
 Ford,Super Duty 2008-2010,Super Duty 2008-2010,same,,37
-Ford,Super Duty 2011-2016,Super Duty 2011-2016,same,,29
-Ford,Super Duty 2017-2022,Super Duty 2017-2022,same,,34
+Ford,Super Duty 2011-2016,Super Duty 2011-2016,same,,28
+Ford,Super Duty 2017-2022,Super Duty 2017-2022,same,,33
 Ford,T,T,same,,46
 Ford,T Pickup & TT,T Pickup & TT,same,,6
 Ford,Taurus Race Car,Taurus Race Car,same,,1
 Ford,Taurus Sedan & Wagon,Taurus Sedan & Wagon,same,,12
-Ford,Taurus SHO,Taurus SHO,same,,22
+Ford,Taurus SHO,Taurus SHO,same,,23
 Ford,TEMPO,TEMPO,same,,1
 Ford,Thunderbird,Thunderbird,same,,338
 Ford,Torino,Torino,same,,29
@@ -1338,10 +1348,10 @@ GMC,GMC Sierra (GMT800 1999-2007),GMC Sierra (GMT800 1999-2007),same,,58
 GMC,GMC Sierra (GMT900 2007-2013),GMC Sierra (GMT900 2007-2013),same,,3
 GMC,GMC Sierra (K2XX 2014-2019),GMC Sierra (K2XX 2014-2019),same,,6
 GMC,GMC Sierra (T1XX 2019+),GMC Sierra (T1XX 2019+),same,,15
-GMC,GMC Sierra HD (GMT800 2000-2007),GMC Sierra HD (GMT800 2000-2007),same,,28
+GMC,GMC Sierra HD (GMT800 2000-2007),GMC Sierra HD (GMT800 2000-2007),same,,29
 GMC,GMC Sierra HD (GMT900 2007-2014),GMC Sierra HD (GMT900 2007-2014),same,,5
-GMC,GMC Sonoma,GMC Sonoma,same,,8
-GMC,GMC Suburban,GMC Suburban,same,,15
+GMC,GMC Sonoma,GMC Sonoma,same,,9
+GMC,GMC Suburban,GMC Suburban,same,,16
 GMC,GMC Suburban (GMT400 1992-1999),GMC Suburban (GMT400 1992-1999),same,,22
 GMC,GMC Syclone,GMC Syclone,same,,18
 GMC,GMC TopKick,GMC TopKick,same,,3
@@ -1349,7 +1359,7 @@ GMC,GMC Typhoon,GMC Typhoon,same,,8
 GMC,GMC Van,GMC Van,same,,20
 GMC,GMC Yukon GMT400,GMC Yukon GMT400,same,,21
 GMC,GMC Yukon GMT800,GMC Yukon GMT800,same,,80
-GMC,GMC Yukon GMT900,GMC Yukon GMT900,same,,13
+GMC,GMC Yukon GMT900,GMC Yukon GMT900,same,,14
 GMC,GMC Yukon K2XX,GMC Yukon K2XX,same,,6
 GMC,GMC Yukon T1XX (2021+),GMC Yukon T1XX (2021+),same,,2
 Goggomobil,GOGGOMOBIL T400,GOGGOMOBIL T400,same,,2
@@ -1382,12 +1392,12 @@ Harley-Davidson,Harley-Davidson Aermacchi,Harley-Davidson Aermacchi,same,,7
 Harley-Davidson,Harley-Davidson Big-Twin Flathead,Harley-Davidson Big-Twin Flathead,same,,3
 Harley-Davidson,Harley-Davidson CVO,Harley-Davidson CVO,same,,19
 Harley-Davidson,Harley-Davidson CVO Road Glide RR,Harley-Davidson CVO Road Glide RR,same,,1
-Harley-Davidson,Harley-Davidson Dyna,Harley-Davidson Dyna,same,,31
+Harley-Davidson,Harley-Davidson Dyna,Harley-Davidson Dyna,same,,32
 Harley-Davidson,Harley-Davidson FXR,Harley-Davidson FXR,same,,3
 Harley-Davidson,Harley-Davidson Knucklehead,Harley-Davidson Knucklehead,same,,3
 Harley-Davidson,Harley-Davidson Panhead,Harley-Davidson Panhead,same,,4
 Harley-Davidson,Harley-Davidson Servi-Car,Harley-Davidson Servi-Car,same,,1
-Harley-Davidson,Harley-Davidson Shovelhead,Harley-Davidson Shovelhead,same,,7
+Harley-Davidson,Harley-Davidson Shovelhead,Harley-Davidson Shovelhead,same,,8
 Harley-Davidson,Harley-Davidson Softail,Harley-Davidson Softail,same,,123
 Harley-Davidson,Harley-Davidson Sportster,Harley-Davidson Sportster,same,,42
 Harley-Davidson,Harley-Davidson Sprint,Harley-Davidson Sprint,same,,6
@@ -1407,7 +1417,7 @@ Hodaka,HODAKA DIRT SQUIRT 100,HODAKA DIRT SQUIRT 100,same,,1
 Hodaka,HODAKA ROAD TOAD,HODAKA ROAD TOAD,same,,1
 Hodaka,HODAKA SUPER RAT,HODAKA SUPER RAT,same,,1
 Honda,Accord,Accord,same,,65
-Honda,Acty,Acty,same,,69
+Honda,Acty,Acty,same,,70
 Honda,Africa Twin,Africa Twin,same,,3
 Honda,AP1 S2000,AP1 S2000,same,,104
 Honda,AP2 S2000,AP2 S2000,same,,124
@@ -1436,13 +1446,13 @@ Honda,CBX,CBX,same,,26
 Honda,Civic,Civic,same,,72
 Honda,Civic (2022+),Civic (2022+),same,,4
 Honda,Civic Del Sol,Civic Del Sol,same,,20
-Honda,Civic Si,Civic Si,same,,19
+Honda,Civic Si,Civic Si,same,,21
 Honda,Civic Type R,Civic Type R,same,,10
 Honda,CL70 & CL90,CL70 & CL90,same,,1
 Honda,"CL72, CB72, CA72, & C72","CL72, CB72, CA72, & C72",same,,2
 Honda,CR & CRF,CR & CRF,same,,29
 Honda,CR-V,CR-V,same,,14
-Honda,CRX,CRX,same,,29
+Honda,CRX,CRX,same,,30
 Honda,CT110,CT110,same,,17
 Honda,CT70,CT70,same,,119
 Honda,CT90,CT90,same,,16
@@ -1498,8 +1508,8 @@ Honda,Valkyrie,Valkyrie,same,,2
 Honda,VAMOS,VAMOS,same,,3
 Honda,VF & VFR,VF & VFR,same,,17
 Honda,"VT, VTR, & VTX","VT, VTR, & VTX",same,,1
-Honda,XL & XR,XL & XR,same,,46
-Honda,Z50,Z50,same,,123
+Honda,XL & XR,XL & XR,same,,47
+Honda,Z50,Z50,same,,124
 Honda,Z600,Z600,same,,10
 Honda,ZB50,ZB50,same,,2
 Hudson,HUDSON COMMODORE,Hudson Commodore,case or prefix,,1
@@ -1508,7 +1518,7 @@ Hudson,HUDSON GREAT EIGHT,HUDSON GREAT EIGHT,same,,1
 Hudson,Hudson Hornet,Hudson Hornet,same,,6
 Hudson,HUDSON ITALIA COUPE,HUDSON ITALIA COUPE,same,,1
 Hudson,HUDSON RUMBLE SEAT COUPE,HUDSON RUMBLE SEAT COUPE,same,,1
-Hudson,Hudson Super Six,Hudson Super Six,same,,2
+Hudson,Hudson Super Six,Hudson Super Six,same,,3
 Hummer,Hummer H1,Hummer H1,same,,40
 Hummer,Hummer H2,Hummer H2,same,,56
 Hummer,Hummer H3,Hummer H3,same,,22
@@ -1538,7 +1548,7 @@ Infiniti,FX,FX,same,,4
 Infiniti,FX37,FX37,same,,1
 Infiniti,G20,G20,same,,2
 Infiniti,G35 & G37,G35 & G37,same,,34
-Infiniti,I30/I35,I30/I35,same,,6
+Infiniti,I30/I35,I30/I35,same,,7
 Infiniti,J30,J30,same,,4
 Infiniti,M,M,same,,7
 Infiniti,Q45,Q45,same,,7
@@ -1587,7 +1597,7 @@ Jaguar,F PACE,F PACE,same,,3
 Jaguar,F PACE R SPORT DIESEL,F PACE R SPORT DIESEL,same,,1
 Jaguar,F PACE SVR,F PACE SVR,same,,2
 Jaguar,F-Pace,F-Pace,same,,2
-Jaguar,F-Type,F-Type,same,,73
+Jaguar,F-Type,F-Type,same,,74
 Jaguar,KIT RACE CAR,KIT RACE CAR,same,,1
 Jaguar,Mark X & 420G,Mark X & 420G,same,,2
 Jaguar,Mk I,Mk I,same,,1
@@ -1612,8 +1622,8 @@ Jaguar,XJ Series 1,XJ Series 1,same,,4
 Jaguar,XJ Series 2,XJ Series 2,same,,5
 Jaguar,XJ Series 3,XJ Series 3,same,,27
 Jaguar,XJ220,XJ220,same,,2
-Jaguar,XJ40 XJ,XJ40 XJ,same,,8
-Jaguar,XJS,XJS,same,,136
+Jaguar,XJ40 XJ,XJ40 XJ,same,,9
+Jaguar,XJS,XJS,same,,137
 Jaguar,XK,XK,same,,56
 Jaguar,XK120,XK120,same,,33
 Jaguar,XK140,XK140,same,,30
@@ -1627,7 +1637,7 @@ Janus,JANUS HALCYON,JANUS HALCYON,same,,1
 Jawa,JAWA,JAWA,same,,1
 Jeep,Jeep CJ-5,Jeep CJ-5,same,,74
 Jeep,Jeep CJ-6,Jeep CJ-6,same,,2
-Jeep,Jeep CJ-7,Jeep CJ-7,same,,108
+Jeep,Jeep CJ-7,Jeep CJ-7,same,,109
 Jeep,Jeep CJ-8,Jeep CJ-8,same,,18
 Jeep,Jeep Comanche,Jeep Comanche,same,,11
 Jeep,JEEP COMMANDER,JEEP COMMANDER,same,,3
@@ -1654,8 +1664,8 @@ Jeep,Jeep WK2 Grand Cherokee,Jeep WK2 Grand Cherokee,same,,43
 Jeep,Jeep WL Grand Cherokee,Jeep WL Grand Cherokee,same,,1
 Jeep,Jeep Wrangler JK,Jeep Wrangler JK,same,,182
 Jeep,Jeep Wrangler JL (2018+),Jeep Wrangler JL (2018+),same,,61
-Jeep,Jeep Wrangler TJ,Jeep Wrangler TJ,same,,278
-Jeep,Jeep Wrangler YJ,Jeep Wrangler YJ,same,,55
+Jeep,Jeep Wrangler TJ,Jeep Wrangler TJ,same,,279
+Jeep,Jeep Wrangler YJ,Jeep Wrangler YJ,same,,56
 Jeep,Jeep WS Grand Wagoneer,Jeep WS Grand Wagoneer,same,,2
 Jeep,Jeep XJ Cherokee,Jeep XJ Cherokee,same,,129
 Jeep,Jeep XJ Wagoneer,Jeep XJ Wagoneer,same,,3
@@ -1732,6 +1742,7 @@ Kawasaki,KAWASAKI100 G3TR BUSHMASTER,KAWASAKI100 G3TR BUSHMASTER,same,,1
 Kellison,KELLISON J5,KELLISON J5,same,,1
 Kia,KIA K900,KIA K900,same,,1
 King Midget,KING MIDGET MODEL,KING MIDGET MODEL,same,,1
+Koenigsegg,Koenigsegg Regera,Koenigsegg Regera,same,,1
 Kougar,KOUGAR SPORTS,KOUGAR SPORTS,same,,1
 Kougar,KOUGAR SPORTS ROADSTER,KOUGAR SPORTS ROADSTER,same,,1
 Ktm,KTM 1190 ADVENTURE,KTM 1190 ADVENTURE,same,,1
@@ -1794,7 +1805,7 @@ Land Rover,Discovery II,Discovery II,same,,84
 Land Rover,Discovery L462,Discovery L462,same,,7
 Land Rover,L461 Range Rover Sport,L461 Range Rover Sport,same,,2
 Land Rover,L538 Range Rover Evoque,L538 Range Rover Evoque,same,,4
-Land Rover,LR2,LR2,same,,10
+Land Rover,LR2,LR2,same,,11
 Land Rover,LR3,LR3,same,,28
 Land Rover,LR4,LR4,same,,119
 Land Rover,Range Rover Autobiography LWB L405,Range Rover Autobiography LWB L405,same,,3
@@ -1807,8 +1818,8 @@ Land Rover,Range Rover HSE P400 SWB L405,Range Rover HSE P400 SWB L405,same,,6
 Land Rover,Range Rover HSE P525 LWB L405,Range Rover HSE P525 LWB L405,same,,4
 Land Rover,Range Rover HSE P525 SWB L405,Range Rover HSE P525 SWB L405,same,,4
 Land Rover,Range Rover HSE SWB (3.0L SC V6) L405,Range Rover HSE SWB (3.0L SC V6) L405,same,,7
-Land Rover,Range Rover HSE SWB (3.0L TD6) L405,Range Rover HSE SWB (3.0L TD6) L405,same,,8
-Land Rover,Range Rover L322,Range Rover L322,same,,190
+Land Rover,Range Rover HSE SWB (3.0L TD6) L405,Range Rover HSE SWB (3.0L TD6) L405,same,,9
+Land Rover,Range Rover L322,Range Rover L322,same,,191
 Land Rover,Range Rover L405,Range Rover L405,same,,191
 Land Rover,Range Rover L460,Range Rover L460,same,,8
 Land Rover,Range Rover P38A,Range Rover P38A,same,,30
@@ -1846,7 +1857,7 @@ Lexus,RX330 2,RX330 2,same,,1
 Lexus,SC,SC,same,,71
 Lexus,XF10 LS400,XF10 LS400,same,,8
 Lexus,XF20 LS400,XF20 LS400,same,,29
-Lexus,XF30 LS430,XF30 LS430,same,,60
+Lexus,XF30 LS430,XF30 LS430,same,,61
 Lexus,XF40 LS,XF40 LS,same,,25
 Lexus,XF50 LS,XF50 LS,same,,2
 Lexus,Z30 SC300,Z30 SC300,same,,2
@@ -1905,7 +1916,7 @@ Lotus,Esprit S3,Esprit S3,same,,4
 Lotus,Esprit S4,Esprit S4,same,,2
 Lotus,Esprit V8,Esprit V8,same,,7
 Lotus,Esprit X180,Esprit X180,same,,2
-Lotus,Europa,Europa,same,,19
+Lotus,Europa,Europa,same,,20
 Lotus,Evora,Evora,same,,24
 Lotus,EXCEL,EXCEL,same,,1
 Lotus,Exige,Exige,same,,9
@@ -1979,7 +1990,7 @@ Mazda,MAZDA MS,MAZDA MS,same,,1
 Mazda,MAZDA MX,MAZDA MX,same,catch-all,1
 Mazda,MAZDA MX6,MAZDA MX6,same,,1
 Mazda,Mazda NA MX-5 Miata,Mazda NA MX-5 Miata,same,,144
-Mazda,Mazda NB MX-5 Miata,Mazda NB MX-5 Miata,same,,98
+Mazda,Mazda NB MX-5 Miata,Mazda NB MX-5 Miata,same,,99
 Mazda,Mazda NC MX-5 Miata,Mazda NC MX-5 Miata,same,,72
 Mazda,Mazda ND MX-5 Miata,Mazda ND MX-5 Miata,same,,34
 Mazda,Mazda Pickup,Mazda Pickup,same,,20
@@ -1993,7 +2004,7 @@ McLaren,570GT,570GT,same,,2
 McLaren,570S,570S,same,,2
 McLaren,650S,650S,same,,2
 McLaren,720S,720S,same,,4
-McLaren,750S,750S,same,,3
+McLaren,750S,750S,same,,4
 McLaren,765LT,765LT,same,,1
 McLaren,Artura,Artura,same,,4
 McLaren,GT,GT,same,,6
@@ -2109,7 +2120,7 @@ Mercedes-Benz,C32 AMG,C32 AMG,same,,5
 Mercedes-Benz,C36 AMG,C36 AMG,same,,3
 Mercedes-Benz,C43 AMG,C43 AMG,same,,6
 Mercedes-Benz,C43 AMG 15,C43 AMG,listing counter,,1
-Mercedes-Benz,C55 AMG,C55 AMG,same,,7
+Mercedes-Benz,C55 AMG,C55 AMG,same,,8
 Mercedes-Benz,C55 AMG 21,C55 AMG,listing counter,,1
 Mercedes-Benz,C63 AMG,C63 AMG,same,,29
 Mercedes-Benz,C63 AMG 23,C63 AMG,listing counter,,1
@@ -2203,13 +2214,13 @@ Mercedes-Benz,R107 350SL,R107 350SL,same,,1
 Mercedes-Benz,R107 380SL,R107 380SL,same,,14
 Mercedes-Benz,R107 450SL,R107 450SL,same,,20
 Mercedes-Benz,R107 500SL,R107 500SL,same,,2
-Mercedes-Benz,R107 560SL,R107 560SL,same,,57
+Mercedes-Benz,R107 560SL,R107 560SL,same,,58
 Mercedes-Benz,R107 SL,R107 SL,same,,388
 Mercedes-Benz,R129 500SL,R129 500SL,same,,1
 Mercedes-Benz,R129 SL,R129 SL,same,,300
-Mercedes-Benz,R129 SL320,R129 SL320,same,,1
+Mercedes-Benz,R129 SL320,R129 SL320,same,,2
 Mercedes-Benz,R129 SL320 40th Anniversary,R129 SL320 40th Anniversary,same,,1
-Mercedes-Benz,R129 SL500,R129 SL500,same,,14
+Mercedes-Benz,R129 SL500,R129 SL500,same,,16
 Mercedes-Benz,R129 SL500 40th Anniversary,R129 SL500 40th Anniversary,same,,2
 Mercedes-Benz,R129 SL500 Silver Arrow Edition,R129 SL500 Silver Arrow Edition,same,,3
 Mercedes-Benz,R129 SL600,R129 SL600,same,,2
@@ -2284,7 +2295,7 @@ Mercedes-Benz,SLS AMG GT FINAL EDITION,SLS AMG GT FINAL EDITION,same,,1
 Mercedes-Benz,SLS AMG GT FINAL EDITION ROADSTER,SLS AMG GT FINAL EDITION ROADSTER,same,,2
 Mercedes-Benz,SLS AMG GT ROADSTER,SLS AMG GT ROADSTER,same,,2
 Mercedes-Benz,SLS AMG ROADSTER,SLS AMG ROADSTER,same,,17
-Mercedes-Benz,Sprinter,Sprinter,same,,197
+Mercedes-Benz,Sprinter,Sprinter,same,,198
 Mercedes-Benz,Unimog,Unimog,same,,29
 Mercedes-Benz,VIANO 3 2 FUN,VIANO 3 2 FUN,same,,1
 Mercedes-Benz,W108 & W109,W108 & W109,same,,47
@@ -2303,8 +2314,8 @@ Mercedes-Benz,W124 300D 2.5 Turbo Sedan,W124 300D 2.5 Turbo Sedan,same,,1
 Mercedes-Benz,W124 300E & E320 Sedan,W124 300E & E320 Sedan,same,,9
 Mercedes-Benz,"W124 400E, E400, & E420 Sedan","W124 400E, E400, & E420 Sedan",same,,2
 Mercedes-Benz,W124 E-Class,W124 E-Class,same,,137
-Mercedes-Benz,W126 S-Class,W126 S-Class,same,,124
-Mercedes-Benz,W140 S-Class,W140 S-Class,same,,55
+Mercedes-Benz,W126 S-Class,W126 S-Class,same,,125
+Mercedes-Benz,W140 S-Class,W140 S-Class,same,,56
 Mercedes-Benz,W186 & W189 Adenauer,"W186, W188, & W189 Adenauer",override,,1
 Mercedes-Benz,"W186, W188, & W189 Adenauer","W186, W188, & W189 Adenauer",same,,3
 Mercedes-Benz,W187 220,W187 220,same,,2
@@ -2387,18 +2398,18 @@ Mini,Mini F60 Countryman,Mini F60 Countryman,same,,4
 Mini,Mini Mk I & Mk II,Mini Mk I & Mk II,same,,18
 Mini,Mini Mk I-III Cooper,Mini Mk I-III Cooper,same,,13
 Mini,Mini Mk III-Mk V,Mini Mk III-Mk V,same,,25
-Mini,Mini Mk VI & Mk VII,Mini Mk VI & Mk VII,same,,15
+Mini,Mini Mk VI & Mk VII,Mini Mk VI & Mk VII,same,,16
 Mini,Mini Moke Classic,Mini Moke Classic,same,,17
 Mini,Mini Moke Electric,Mini Moke Electric,same,,17
 Mini,Mini R50 Cooper,Mini R50 Cooper,same,,4
 Mini,Mini R52 Cooper Convertible,Mini R52 Cooper Convertible,same,,55
 Mini,Mini R53 Cooper S,Mini R53 Cooper S,same,,68
 Mini,Mini R53 JCW GP,Mini R53 JCW GP,same,,7
-Mini,Mini R53 John Cooper Works,Mini R53 John Cooper Works,same,,9
-Mini,Mini R55 Clubman,Mini R55 Clubman,same,,12
+Mini,Mini R53 John Cooper Works,Mini R53 John Cooper Works,same,,10
+Mini,Mini R55 Clubman,Mini R55 Clubman,same,,13
 Mini,"Mini R56 Cooper, Cooper S, and John Cooper Works","Mini R56 Cooper, Cooper S, and John Cooper Works",same,,46
 Mini,Mini R56 JCW GP,Mini R56 JCW GP,same,,10
-Mini,Mini R57 Convertible,Mini R57 Convertible,same,,31
+Mini,Mini R57 Convertible,Mini R57 Convertible,same,,32
 Mini,Mini R58 & R59 Coupe & Roadster,Mini R58 & R59 Coupe & Roadster,same,,31
 Mini,Mini R60 Countryman,Mini R60 Countryman,same,,13
 Mini,Mini R61 Paceman,Mini R61 Paceman,same,,3
@@ -2509,7 +2520,7 @@ Nissan,DATSUN SUNNY,DATSUN SUNNY,same,,1
 Nissan,EL GRAND,EL GRAND,same,,1
 Nissan,Figaro,Figaro,same,,15
 Nissan,GLORIA,GLORIA,same,,3
-Nissan,GT-R R35,GT-R R35,same,,20
+Nissan,GT-R R35,GT-R R35,same,,21
 Nissan,Maxima,Maxima,same,,11
 Nissan,MURANO CROSSCABRIOLET,MURANO CROSSCABRIOLET,same,,5
 Nissan,MURANO CROSSCABRIOLET 8,MURANO CROSSCABRIOLET,listing counter,,1
@@ -2554,7 +2565,7 @@ Nsu,NSU Prinz,NSU Prinz,same,,1
 Oldsmobile,OLDSMOBILE,OLDSMOBILE,same,,1
 Oldsmobile,OLDSMOBILE 37AT,OLDSMOBILE 37AT,same,,1
 Oldsmobile,Oldsmobile 442,Oldsmobile 442,same,,32
-Oldsmobile,Oldsmobile 88,Oldsmobile 88,same,,26
+Oldsmobile,Oldsmobile 88,Oldsmobile 88,same,,27
 Oldsmobile,Oldsmobile 98,Oldsmobile 98,same,,9
 Oldsmobile,OLDSMOBILE ALERO,OLDSMOBILE ALERO,same,,2
 Oldsmobile,OLDSMOBILE AURORA,Oldsmobile Aurora,case or prefix,,5
@@ -2572,10 +2583,10 @@ Oldsmobile,Oldsmobile Hurst/Olds,Oldsmobile Hurst/Olds,same,,5
 Oldsmobile,OLDSMOBILE L37,OLDSMOBILE L37,same,,1
 Oldsmobile,Oldsmobile Series 76,Oldsmobile Series 76,same,,3
 Oldsmobile,Oldsmobile Starfire,Oldsmobile Starfire,same,,2
-Oldsmobile,Oldsmobile Toronado,Oldsmobile Toronado,same,,15
+Oldsmobile,Oldsmobile Toronado,Oldsmobile Toronado,same,,16
 Oldsmobile,Oldsmobile Vista Cruiser,Oldsmobile Vista Cruiser,same,,2
 Oliver,OLIVER 66 STANDARD GOODISON TRACTOR,OLIVER 66 STANDARD GOODISON TRACTOR,same,,1
-Opel,Opel GT,Opel GT,same,,13
+Opel,Opel GT,Opel GT,same,,14
 Opel,OPEL MANTA,OPEL MANTA,same,,1
 Oreion,OREION BEACH BUGGY,OREION BEACH BUGGY,same,,1
 Osca,OSCA MT4,OSCA MT4,same,,1
@@ -2594,12 +2605,12 @@ Packard,PACKARD 300,PACKARD 300,same,,1
 Packard,Packard Caribbean,Packard Caribbean,same,,3
 Packard,Packard Clipper,Packard Clipper,same,,2
 Packard,Packard Eight,Packard Eight,same,,33
-Packard,Packard Eight & One-Twenty,Packard Eight & One-Twenty,same,,4
+Packard,Packard Eight & One-Twenty,Packard Eight & One-Twenty,same,,5
 Packard,PACKARD HERITAGE,PACKARD HERITAGE,same,,1
 Packard,PACKARD PACKARD HENNEY AMBULANCE,PACKARD PACKARD HENNEY AMBULANCE,same,,1
 Packard,PACKARD PATRICIAN,PACKARD PATRICIAN,same,,3
 Packard,"Packard Six, One-Ten, & 115","Packard Six, One-Ten, & 115",same,,12
-Packard,Packard Twelve,Packard Twelve,same,,6
+Packard,Packard Twelve,Packard Twelve,same,,7
 Palatov,PALATOV D2,PALATOV D2,same,,1
 Panhard,PANHARD,PANHARD,same,,1
 Panhard,PANHARD DYNA Z16 GRAND STANDING,PANHARD DYNA Z16 GRAND STANDING,same,,1
@@ -2670,21 +2681,21 @@ Pontiac,Pontiac Chieftain,Pontiac Chieftain,same,,6
 Pontiac,Pontiac Fiero,Pontiac Fiero,same,,33
 Pontiac,Pontiac Firebird,Pontiac Firebird,same,,79
 Pontiac,Pontiac Firebird (1st Generation – 1967-1969),Pontiac Firebird (1st Generation – 1967-1969),same,,44
-Pontiac,Pontiac Firebird (2nd Generation – 1970-1981),Pontiac Firebird (2nd Generation – 1970-1981),same,,102
-Pontiac,Pontiac Firebird (3rd Generation – 1982-1992),Pontiac Firebird (3rd Generation – 1982-1992),same,,36
-Pontiac,Pontiac Firebird (4th Generation – 1993-2002),Pontiac Firebird (4th Generation – 1993-2002),same,,82
+Pontiac,Pontiac Firebird (2nd Generation – 1970-1981),Pontiac Firebird (2nd Generation – 1970-1981),same,,104
+Pontiac,Pontiac Firebird (3rd Generation – 1982-1992),Pontiac Firebird (3rd Generation – 1982-1992),same,,37
+Pontiac,Pontiac Firebird (4th Generation – 1993-2002),Pontiac Firebird (4th Generation – 1993-2002),same,,83
 Pontiac,PONTIAC G6,PONTIAC G6,same,,1
 Pontiac,Pontiac G8,Pontiac G8,same,,15
 Pontiac,PONTIAC GRAND AM,Pontiac Grand Am,case or prefix,,1
 Pontiac,Pontiac Grand Am,Pontiac Grand Am,same,,1
 Pontiac,PONTIAC GRAND AM SE,PONTIAC GRAND AM SE,same,,1
 Pontiac,PONTIAC GRAND PRIX,Pontiac Grand Prix,case or prefix,,1
-Pontiac,Pontiac Grand Prix,Pontiac Grand Prix,same,,27
+Pontiac,Pontiac Grand Prix,Pontiac Grand Prix,same,,28
 Pontiac,Pontiac Grand Ville,Pontiac Grand Ville,same,,2
-Pontiac,Pontiac GTO,Pontiac GTO,same,,151
+Pontiac,Pontiac GTO,Pontiac GTO,same,,152
 Pontiac,Pontiac Parisienne,Pontiac Parisienne,same,,3
 Pontiac,Pontiac Safari,Pontiac Safari,same,,5
-Pontiac,Pontiac Solstice,Pontiac Solstice,same,,45
+Pontiac,Pontiac Solstice,Pontiac Solstice,same,,46
 Pontiac,Pontiac Star Chief,Pontiac Star Chief,same,,5
 Pontiac,PONTIAC STREAMLINER,PONTIAC STREAMLINER,same,,1
 Pontiac,PONTIAC SUNFIRE,PONTIAC SUNFIRE,same,,1
@@ -2700,29 +2711,29 @@ Porsche,356 Replica,356 Replica,same,replica,47
 Porsche,356 Speedster,356 Speedster,same,,9
 Porsche,356A,356A,same,,26
 Porsche,356B,356B,same,,50
-Porsche,356C,356C,same,,53
+Porsche,356C,356C,same,,54
 Porsche,550 Spyder Replica,550 Spyder Replica,same,replica,13
-Porsche,911 1974-1977,911 1974-1977,same,,82
+Porsche,911 1974-1977,911 1974-1977,same,,85
 Porsche,911 Carrera 3.2,911 Carrera 3.2,same,,238
 Porsche,911 Carrera RS (1973),911 Carrera RS (1973),same,,3
 Porsche,911 RS America,911 RS America,same,,4
 Porsche,911 Safari,911 Safari,same,,7
 Porsche,911 Speedster,911 Speedster,same,,12
 Porsche,911 Speedster (1989),911 Speedster (1989),same,,6
-Porsche,911SC,911SC,same,,154
+Porsche,911SC,911SC,same,,155
 Porsche,912,912,same,,77
 Porsche,912E,912E,same,,15
-Porsche,914 1.7/1.8/2.0,914 1.7/1.8/2.0,same,,111
+Porsche,914 1.7/1.8/2.0,914 1.7/1.8/2.0,same,,112
 Porsche,914/6,914/6,same,,17
 Porsche,924,924,same,,20
-Porsche,928,928,same,,130
-Porsche,930 911 Turbo 3.3,930 911 Turbo 3.3,same,,6
+Porsche,928,928,same,,133
+Porsche,930 911 Turbo 3.3,930 911 Turbo 3.3,same,,7
 Porsche,930 Turbo,930 Turbo,same,,102
 Porsche,934 & 935,934 & 935,same,,1
-Porsche,944,944,same,,100
+Porsche,944,944,same,,101
 Porsche,944 Turbo,944 Turbo,same,,70
 Porsche,955/957 Cayenne,955/957 Cayenne,same,,107
-Porsche,958 Cayenne,958 Cayenne,same,,326
+Porsche,958 Cayenne,958 Cayenne,same,,325
 Porsche,964 911 (Non-Turbo),964 911 (Non-Turbo),same,,76
 Porsche,964 911 by Singer,964 911 by Singer,same,,3
 Porsche,964 911 Carrera 2,964 911 Carrera 2,same,,20
@@ -2739,11 +2750,11 @@ Porsche,964 911 Turbo 3.3,964 911 Turbo 3.3,same,,7
 Porsche,964 911 Turbo 3.6,964 911 Turbo 3.6,same,,2
 Porsche,964 911 Turbo S 3.6,964 911 Turbo S 3.6,same,,1
 Porsche,968,968,same,,34
-Porsche,981 Boxster,981 Boxster,same,,73
+Porsche,981 Boxster,981 Boxster,same,,74
 Porsche,981 Cayman,981 Cayman,same,,51
-Porsche,982 718 Boxster,982 718 Boxster,same,,52
+Porsche,982 718 Boxster,982 718 Boxster,same,,53
 Porsche,982 718 Cayman,982 718 Cayman,same,,33
-Porsche,986 Boxster,986 Boxster,same,,244
+Porsche,986 Boxster,986 Boxster,same,,245
 Porsche,987 Boxster,987 Boxster,same,,131
 Porsche,987 Cayman,987 Cayman,same,,144
 Porsche,991 911 (Non-Turbo/GT2/GT3),991 911 (Non-Turbo/GT2/GT3),same,,69
@@ -2755,7 +2766,7 @@ Porsche,991 911 Carrera 4S,991 911 Carrera 4S,same,,32
 Porsche,991 911 Carrera Black Edition,991 911 Carrera Black Edition,same,,1
 Porsche,991 911 Carrera GTS,991 911 Carrera GTS,same,,29
 Porsche,991 911 Carrera GTS Rennsport Reunion,991 911 Carrera GTS Rennsport Reunion,same,,1
-Porsche,991 911 Carrera S,991 911 Carrera S,same,,49
+Porsche,991 911 Carrera S,991 911 Carrera S,same,,50
 Porsche,991 911 Carrera S Endurance Racing Edition,991 911 Carrera S Endurance Racing Edition,same,,1
 Porsche,991 911 Carrera T,991 911 Carrera T,same,,5
 Porsche,991 911 GT2,991 911 GT2,same,,23
@@ -2763,7 +2774,7 @@ Porsche,991 GT2,991 911 GT2,override,,6
 Porsche,991 911 GT3,991 911 GT3,same,,71
 Porsche,991 GT3,991 911 GT3,override,,28
 Porsche,991 911 R,991 911 R,same,,6
-Porsche,991 911 Speedster,991 911 Speedster,same,,6
+Porsche,991 911 Speedster,991 911 Speedster,same,,7
 Porsche,991 911 Targa 4,991 911 Targa 4,same,,5
 Porsche,991 911 Targa 4 GTS,991 911 Targa 4 GTS,same,,9
 Porsche,991 911 Targa 4 GTS Exclusive Manufaktur Edition,991 911 Targa 4 GTS Exclusive Manufaktur Edition,same,,1
@@ -2781,7 +2792,7 @@ Porsche,992 911 Carrera S,992 911 Carrera S,same,,22
 Porsche,992 911 Carrera T,992 911 Carrera T,same,,12
 Porsche,992 911 Carrera T Club Coupe,992 911 Carrera T Club Coupe,same,,1
 Porsche,992 911 Dakar,992 911 Dakar,same,,7
-Porsche,992 911 GT3,992 911 GT3,same,,89
+Porsche,992 911 GT3,992 911 GT3,same,,90
 Porsche,992 GT3,992 911 GT3,override,,31
 Porsche,992 911 S/T,992 911 S/T,same,,6
 Porsche,992 911 Spirit 70,992 911 Spirit 70,same,,2
@@ -2801,32 +2812,32 @@ Porsche,993 911 Carrera S,993 911 Carrera S,same,,22
 Porsche,993 911 Gunther Werks,993 911 Gunther Werks,same,,1
 Porsche,993 911 Kaege Retro,993 911 Kaege Retro,same,,1
 Porsche,993 911 Race Car,993 911 Race Car,same,,2
-Porsche,993 911 Turbo,993 911 Turbo,same,,11
+Porsche,993 911 Turbo,993 911 Turbo,same,,12
 Porsche,993 Turbo,993 911 Turbo,override,,27
 Porsche,993 911 Turbo S,993 911 Turbo S,same,,1
 Porsche,993 GT2,993 GT2,same,,1
 Porsche,996 911 (Non-Turbo/GT2/GT3),996 911 (Non-Turbo/GT2/GT3),same,,122
 Porsche,996 911 40th Anniversary Edition,996 911 40th Anniversary Edition,same,,11
-Porsche,996 911 Carrera,996 911 Carrera,same,,204
-Porsche,996 911 Carrera 4,996 911 Carrera 4,same,,55
+Porsche,996 911 Carrera,996 911 Carrera,same,,206
+Porsche,996 911 Carrera 4,996 911 Carrera 4,same,,56
 Porsche,996 911 Carrera 4 Millennium Edition,996 911 Carrera 4 Millennium Edition,same,,1
-Porsche,996 911 Carrera 4S,996 911 Carrera 4S,same,,42
+Porsche,996 911 Carrera 4S,996 911 Carrera 4S,same,,43
 Porsche,996 911 Carrera Targa,996 911 Carrera Targa,same,,12
 Porsche,996 911 GT2,996 911 GT2,same,,5
 Porsche,996 GT2,996 911 GT2,override,,2
 Porsche,996 911 GT3,996 911 GT3,same,,15
 Porsche,996 GT3,996 911 GT3,override,,2
-Porsche,996 911 Turbo,996 911 Turbo,same,,103
+Porsche,996 911 Turbo,996 911 Turbo,same,,104
 Porsche,996 Turbo,996 911 Turbo,override,,40
 Porsche,996 911 Turbo S,996 911 Turbo S,same,,3
 Porsche,997 911 (Non-Turbo/GT2/GT3),997 911 (Non-Turbo/GT2/GT3),same,,118
 Porsche,997 911 Carrera,997 911 Carrera,same,,57
 Porsche,997 911 Carrera 4,997 911 Carrera 4,same,,6
 Porsche,997 911 Carrera 4 GTS,997 911 Carrera 4 GTS,same,,4
-Porsche,997 911 Carrera 4S,997 911 Carrera 4S,same,,52
+Porsche,997 911 Carrera 4S,997 911 Carrera 4S,same,,53
 Porsche,997 911 Carrera Black Edition,997 911 Carrera Black Edition,same,,4
 Porsche,997 911 Carrera GTS,997 911 Carrera GTS,same,,12
-Porsche,997 911 Carrera S,997 911 Carrera S,same,,97
+Porsche,997 911 Carrera S,997 911 Carrera S,same,,98
 Porsche,997 911 GT2,997 911 GT2,same,,3
 Porsche,997 GT2,997 911 GT2,override,,4
 Porsche,997 911 GT3,997 911 GT3,same,,21
@@ -2836,43 +2847,43 @@ Porsche,997 911 Targa 4,997 911 Targa 4,same,,3
 Porsche,997 911 Targa 4S,997 911 Targa 4S,same,,14
 Porsche,997 911 Turbo,997 911 Turbo,same,,113
 Porsche,997 Turbo,997 911 Turbo,override,,34
-Porsche,997 911 Turbo S,997 911 Turbo S,same,,5
+Porsche,997 911 Turbo S,997 911 Turbo S,same,,6
 Porsche,9Y0/9Y3 Cayenne (2019+),9Y0/9Y3 Cayenne (2019+),same,,17
 Porsche,9Y0/9Y3 Cayenne (2019-),9Y0/9Y3 Cayenne (2019-),same,,25
 Porsche,Carrera GT,Carrera GT,same,,1
-Porsche,Cayenne 3.0 (9Y0),Cayenne 3.0 (9Y0),same,,16
+Porsche,Cayenne 3.0 (9Y0),Cayenne 3.0 (9Y0),same,,17
 Porsche,Cayenne 3.0 Coupe (9Y3),Cayenne 3.0 Coupe (9Y3),same,,1
 Porsche,Cayenne 3.0 Platinum Edition (9Y0),Cayenne 3.0 Platinum Edition (9Y0),same,,1
-Porsche,Cayenne Diesel (958),Cayenne Diesel (958),same,,53
+Porsche,Cayenne Diesel (958),Cayenne Diesel (958),same,,54
 Porsche,Cayenne Diesel Platinum Edition (958),Cayenne Diesel Platinum Edition (958),same,,5
 Porsche,Cayenne GTS (957),Cayenne GTS (957),same,,9
-Porsche,Cayenne GTS (958),Cayenne GTS (958),same,,29
+Porsche,Cayenne GTS (958),Cayenne GTS (958),same,,30
 Porsche,Cayenne GTS Coupe (9Y3),Cayenne GTS Coupe (9Y3),same,,1
 Porsche,Cayenne S (955/957),Cayenne S (955/957),same,,23
-Porsche,Cayenne S (958),Cayenne S (958),same,,18
+Porsche,Cayenne S (958),Cayenne S (958),same,,19
 Porsche,Cayenne S (9Y0),Cayenne S (9Y0),same,,2
 Porsche,Cayenne S Coupe (9Y3),Cayenne S Coupe (9Y3),same,,2
 Porsche,Cayenne S E-Hybrid & S Hybrid (958),Cayenne S E-Hybrid & S Hybrid (958),same,,4
 Porsche,Cayenne S E-Hybrid Platinum Edition (958),Cayenne S E-Hybrid Platinum Edition (958),same,,3
-Porsche,Cayenne S Titanium Edition (955),Cayenne S Titanium Edition (955),same,,4
+Porsche,Cayenne S Titanium Edition (955),Cayenne S Titanium Edition (955),same,,5
 Porsche,Cayenne S Transsyberia (957),Cayenne S Transsyberia (957),same,,1
 Porsche,Cayenne Turbo (955/957),Cayenne Turbo (955/957),same,,22
-Porsche,Cayenne Turbo (958),Cayenne Turbo (958),same,,20
+Porsche,Cayenne Turbo (958),Cayenne Turbo (958),same,,22
 Porsche,Cayenne Turbo (9Y0),Cayenne Turbo (9Y0),same,,5
 Porsche,Cayenne Turbo Coupe (9Y3),Cayenne Turbo Coupe (9Y3),same,,2
 Porsche,Cayenne Turbo GT (9Y3),Cayenne Turbo GT (9Y3),same,,1
 Porsche,Cayenne Turbo S (955/957),Cayenne Turbo S (955/957),same,,7
-Porsche,Cayenne Turbo S (958),Cayenne Turbo S (958),same,,15
+Porsche,Cayenne Turbo S (958),Cayenne Turbo S (958),same,,17
 Porsche,Cayenne Turbo S E-Hybrid (9Y0),Cayenne Turbo S E-Hybrid (9Y0),same,,1
 Porsche,Cayenne Turbo S E-Hybrid Coupe (9Y3),Cayenne Turbo S E-Hybrid Coupe (9Y3),same,,1
 Porsche,Cayenne V6 (955/957),Cayenne V6 (955/957),same,,7
 Porsche,Cayenne V6 (958),Cayenne V6 (958),same,,8
-Porsche,Cayenne V6 Platinum Edition (958),Cayenne V6 Platinum Edition (958),same,,7
+Porsche,Cayenne V6 Platinum Edition (958),Cayenne V6 Platinum Edition (958),same,,9
 Porsche,Cayman GT4,Cayman GT4,same,,97
 Porsche,Emory Outlaw,Emory Outlaw,same,,1
 Porsche,LWB 911E,LWB 911E,same,,17
 Porsche,LWB 911S,LWB 911S,same,,11
-Porsche,LWB 911T,LWB 911T,same,,90
+Porsche,LWB 911T,LWB 911T,same,,92
 Porsche,Macan,Macan,same,,98
 Porsche,Panamera,Panamera,same,,167
 Porsche,POWERED APAL GT,POWERED APAL GT,same,,1
@@ -2928,7 +2939,7 @@ Rolls-Royce,40/50 Silver Ghost,40/50 Silver Ghost,same,,1
 Rolls-Royce,Corniche,Corniche,same,,17
 Rolls-Royce,Cullinan,Cullinan,same,,8
 Rolls-Royce,Dawn,Dawn,same,,9
-Rolls-Royce,Ghost,Ghost,same,,8
+Rolls-Royce,Ghost,Ghost,same,,9
 Rolls-Royce,Phantom Coupe & Drophead Coupe,Phantom Coupe & Drophead Coupe,same,,17
 Rolls-Royce,"Phantom I, II, & III","Phantom I, II, & III",same,,4
 Rolls-Royce,Phantom VII & VIII,Phantom VII & VIII,same,,17
@@ -2986,14 +2997,14 @@ Scion,Scion xB,Scion xB,same,,1
 Sea-Doo,SEA DOO FISHPRO TROPHY,SEA DOO FISHPRO TROPHY,same,,1
 Sea-Doo,SEA DOO SPI,SEA DOO SPI,same,,1
 Shelby,"Shelby Cobra Mk I, II, & III","Shelby Cobra Mk I, II, & III",same,,2
-Shelby,Shelby Cobra Replica,Shelby Cobra Replica,same,replica,60
-Shelby,Shelby CSX Cobra Continuation,Shelby CSX Cobra Continuation,same,,5
+Shelby,Shelby Cobra Replica,Shelby Cobra Replica,same,replica,61
+Shelby,Shelby CSX Cobra Continuation,Shelby CSX Cobra Continuation,same,,6
 Shelby,Shelby Daytona Coupe Replica,Shelby Daytona Coupe Replica,same,replica,7
 Shelby,Shelby Mustang GT350 & GT500,Shelby Mustang GT350 & GT500,same,,11
 Shelby,Shelby Series 1,Shelby Series 1,same,,5
 Simca,SIMCA,SIMCA,same,,2
 Singer,SINGER NINE SPORTS,SINGER NINE SPORTS,same,,1
-Singer,SINGER SM ROADSTER,SINGER SM ROADSTER,same,,1
+Singer,SINGER SM ROADSTER,SINGER SM ROADSTER,same,,2
 Ski-Doo,SKI DOO GRAND TOURING,SKI DOO GRAND TOURING,same,,1
 Skoda,SKODA FELICIA FUN,SKODA FELICIA FUN,same,,1
 Smart,SMART FORTWO,Smart Fortwo,case or prefix,,1
@@ -3012,7 +3023,7 @@ Steyr-Puch,Steyr-Puch Pinzgauer,Steyr-Puch Pinzgauer,same,,9
 Stohr,STOHR 01D,STOHR 01D,same,,1
 Studebaker,Studebaker Avanti,Studebaker Avanti,same,,21
 Studebaker,Studebaker Champion,Studebaker Champion,same,,11
-Studebaker,Studebaker Commander,Studebaker Commander,same,,7
+Studebaker,Studebaker Commander,Studebaker Commander,same,,8
 Studebaker,STUDEBAKER DICTATOR,STUDEBAKER DICTATOR,same,,1
 Studebaker,STUDEBAKER DUKW,STUDEBAKER DUKW,same,,1
 Studebaker,Studebaker Hawk,Studebaker Hawk,same,,16
@@ -3052,7 +3063,7 @@ Suzuki,SUZUKI CAPPUCCINO,Suzuki Cappuccino,case or prefix,,1
 Suzuki,Suzuki Cappuccino,Suzuki Cappuccino,same,,1
 Suzuki,Suzuki Carry,Suzuki Carry,same,,65
 Suzuki,Suzuki Every,Suzuki Every,same,,11
-Suzuki,Suzuki GS,Suzuki GS,same,,12
+Suzuki,Suzuki GS,Suzuki GS,same,,13
 Suzuki,"Suzuki GSX-R 600, 750, 1000, & 1100","Suzuki GSX-R 600, 750, 1000, & 1100",same,,13
 Suzuki,Suzuki GSX-R50,Suzuki GSX-R50,same,,2
 Suzuki,Suzuki GT,Suzuki GT,same,,4
@@ -3080,7 +3091,7 @@ Tatra,TATRA OT 810,TATRA OT 810,same,,1
 Tatra,TATRA T75 CONVERTIBLE,TATRA T75 CONVERTIBLE,same,,1
 Tesla,Cybertruck,Cybertruck,same,,3
 Tesla,MODEL Y,MODEL Y,same,,1
-Tesla,Roadster,Roadster,same,,13
+Tesla,Roadster,Roadster,same,,14
 Tesla,S,S,same,,19
 Tesla,X,X,same,,5
 Thor,R V AXIS THOR RV,R V AXIS THOR RV,same,,1
@@ -3088,8 +3099,8 @@ Toyota,2000GT,2000GT,same,,1
 Toyota,4RUNNER,4RUNNER,same,catch-all,1
 Toyota,4Runner (N120),4Runner (N120),same,,39
 Toyota,4Runner (N180),4Runner (N180),same,,172
-Toyota,4Runner (N210),4Runner (N210),same,,43
-Toyota,4Runner (N280),4Runner (N280),same,,29
+Toyota,4Runner (N210),4Runner (N210),same,,44
+Toyota,4Runner (N280),4Runner (N280),same,,28
 Toyota,4Runner (N60),4Runner (N60),same,,35
 Toyota,AE86,AE86,same,,11
 Toyota,ARISTO,ARISTO,same,,1
@@ -3124,7 +3135,7 @@ Toyota,Hilux/Pickup (N20 1972-1978),Hilux/Pickup (N20 1972-1978),same,,2
 Toyota,Land Cruiser 100-Series,Land Cruiser 100-Series,same,,134
 Toyota,Land Cruiser 200-Series,Land Cruiser 200-Series,same,,93
 Toyota,Land Cruiser 60-Series,Land Cruiser 60-Series,same,,131
-Toyota,Land Cruiser 70-Series,Land Cruiser 70-Series,same,,39
+Toyota,Land Cruiser 70-Series,Land Cruiser 70-Series,same,,40
 Toyota,Land Cruiser 80-Series,Land Cruiser 80-Series,same,,183
 Toyota,Land Cruiser FJ25,Land Cruiser FJ25,same,,1
 Toyota,Land Cruiser FJ40,Land Cruiser FJ40,same,,169
@@ -3145,9 +3156,9 @@ Toyota,RAV4,RAV4,same,,35
 Toyota,RV,RV,same,,5
 Toyota,Sequoia,Sequoia,same,,69
 Toyota,Sera,Sera,same,,1
-Toyota,SIENNA,Sienna,case or prefix,,5
+Toyota,SIENNA,Sienna,case or prefix,,4
 Toyota,SIENNA 4,Sienna,listing counter,,1
-Toyota,Sienna,Sienna,same,,3
+Toyota,Sienna,Sienna,same,,4
 Toyota,SIENNA BRAUN ABILITY WHEEL CHAIR,SIENNA BRAUN ABILITY WHEEL CHAIR,same,,1
 Toyota,SIENNA XLE,SIENNA XLE,same,,1
 Toyota,SIENNA XLE HYBRID ROLLX WHEELCHAIR VAN,SIENNA XLE HYBRID ROLLX WHEELCHAIR VAN,same,,1
@@ -3167,9 +3178,9 @@ Toyota,Tacoma (N400 2024+),Tacoma (N400 2024+),same,,3
 Toyota,Tercel,Tercel,same,,3
 Toyota,ToyoAce,ToyoAce,same,,5
 Toyota,TRD Off-Road,TRD Off-Road,same,,7
-Toyota,TRD Pro,TRD Pro,same,,5
+Toyota,TRD Pro,TRD Pro,same,,7
 Toyota,Tundra (XK30/XK40 2000-2006),Tundra (XK30/XK40 2000-2006),same,,80
-Toyota,Tundra (XK50 2007-2021),Tundra (XK50 2007-2021),same,,34
+Toyota,Tundra (XK50 2007-2021),Tundra (XK50 2007-2021),same,,33
 Toyota,Tundra (XK70 2022+),Tundra (XK70 2022+),same,,4
 Toyota,UTAH SNOWBIRD SKI RESORT SUMMIT OFF ROAD ADVENTURE WITH LAND CRUISER ENTHUSIAST SHAUN WHALE,UTAH SNOWBIRD SKI RESORT SUMMIT OFF ROAD ADVENTURE WITH LAND CRUISER ENTHUSIAST SHAUN WHALE,same,,1
 Toyota,VAN,VAN,same,,1
@@ -3286,7 +3297,7 @@ Volkswagen,Volkswagen GTI Mk8,Volkswagen GTI Mk8,same,,2
 Volkswagen,Volkswagen ID.Buzz,Volkswagen ID.Buzz,same,,2
 Volkswagen,Volkswagen Jetta,Volkswagen Jetta,same,,39
 Volkswagen,Volkswagen Karmann Ghia,Volkswagen Karmann Ghia,same,,75
-Volkswagen,Volkswagen New Beetle,Volkswagen New Beetle,same,,22
+Volkswagen,Volkswagen New Beetle,Volkswagen New Beetle,same,,23
 Volkswagen,Volkswagen Passat,Volkswagen Passat,same,,19
 Volkswagen,Volkswagen Phaeton,Volkswagen Phaeton,same,,3
 Volkswagen,Volkswagen Polo,Volkswagen Polo,same,,2
@@ -3296,7 +3307,7 @@ Volkswagen,Volkswagen Scirocco,Volkswagen Scirocco,same,,17
 Volkswagen,Volkswagen Split-Window Bus,Volkswagen Split-Window Bus,same,,49
 Volkswagen,Volkswagen Split-Window Camper,Volkswagen Split-Window Camper,same,,4
 Volkswagen,Volkswagen Split-Window Pickup,Volkswagen Split-Window Pickup,same,,7
-Volkswagen,Volkswagen Super Beetle,Volkswagen Super Beetle,same,,55
+Volkswagen,Volkswagen Super Beetle,Volkswagen Super Beetle,same,,56
 Volkswagen,Volkswagen Thing,Volkswagen Thing,same,,36
 Volkswagen,TIGUAN,Volkswagen Tiguan,case or prefix,,2
 Volkswagen,VOLKSWAGEN TIGUAN,Volkswagen Tiguan,case or prefix,,6
@@ -3337,7 +3348,7 @@ Volvo,VOLVO V90 CROSS COUNTRY,VOLVO V90 CROSS COUNTRY,same,,1
 Volvo,VOLVO XC60,Volvo XC60,case or prefix,,1
 Volvo,Volvo XC60,Volvo XC60,same,,18
 Volvo,Volvo XC70,Volvo XC70,same,,65
-Volvo,Volvo XC90,Volvo XC90,same,,27
+Volvo,Volvo XC90,Volvo XC90,same,,28
 West,KLEENSPEED EVX11 SPORTS RACING PROTOTYPE,KLEENSPEED EVX11 SPORTS RACING PROTOTYPE,same,,1
 Westfield,WESTFIELD LOTUS ELEVEN,WESTFIELD LOTUS ELEVEN,same,,1
 White,WHITE MODEL FORTY,WHITE MODEL FORTY,same,,1
