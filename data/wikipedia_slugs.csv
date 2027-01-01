@@ -36,6 +36,7 @@ Alfa Romeo,75/Milano,Alfa_Romeo_75,resolved
 Alfa Romeo,750/101 Series Giulietta & Giulia,Alfa_Romeo_Giulietta_(2010),resolved
 Alfa Romeo,8C,Alfa_Romeo_8C,resolved
 Alfa Romeo,952 Series Giulia,Alfa_Romeo_Giulia_(2015),resolved
+Alfa Romeo,952 Series Giulia (2017+),Alfa_Romeo_Giulia_(2015),resolved
 Alfa Romeo,ALFA ROMEO,Museo_Alfa_Romeo,resolved
 Alfa Romeo,AR 51,Alfa_Romeo_Matta,resolved
 Alfa Romeo,Alfetta,Alfa_Romeo_Alfetta,resolved
@@ -54,6 +55,7 @@ Allard,ALLARD P1,Allard_Motor_Company,resolved
 Allard,Allard J2 & J2X,Allard_J2,resolved
 Allard,"Allard K1, K2, & K3",Allard_Motor_Company,resolved
 Allis-Chalmers,ALLIS CHALMERS WD45,Allis-Chalmers,resolved
+Alpine,Alpine A110,Alpine_A110,resolved
 Alpine,RENAULT ALPINE V6 TURBO,Renault_Alpine_A442,resolved
 Alvis,ALVIS TE,Alvis_Car_and_Engineering_Company,resolved
 Am General,AM General Jeep,AM_General,resolved
@@ -93,6 +95,7 @@ Aprilia,APRILIA TUONO 1000R,Aprilia_Tuono,resolved
 Aprilia,APRILIA TUONO RSV R LIMITED,Aprilia_RSV_Mille,resolved
 Aprilia,APRILIA TUONO V4 1100 FACTORY,Aprilia_Tuono,resolved
 Aprilia,Aprilia RS & RSV,Aprilia_RSV_Mille,resolved
+Arctic Cat,ARCTIC CAT KITTY CAT,,unresolved
 Ariel,Ariel Atom,Ariel_Atom,resolved
 Ariel,Ariel Motorcycles,Ariel_Atom,resolved
 Ariel,Ariel Nomad,Ariel_Atom,resolved
@@ -225,6 +228,7 @@ BMW,327,BMW_327,resolved
 BMW,503,BMW_503,resolved
 BMW,700,BMW_700,resolved
 BMW,Alpina,Alpina,resolved
+BMW,DIXIE PROJECT,,unresolved
 BMW,E12 5-Series,BMW_5_Series_(E12),resolved
 BMW,E21 3-Series,BMW_3_Series_(E21),resolved
 BMW,E23 7-Series,BMW_7_Series_(E23),resolved
@@ -244,6 +248,7 @@ BMW,E34 5-Series,BMW_5_Series_(E34),resolved
 BMW,E34 M5,BMW_M5,resolved
 BMW,E36 3-Series,BMW_3_Series_(E36),resolved
 BMW,E36 M3,BMW_M3,resolved
+BMW,E36/5 3-Series Compact,BMW_3_Series_(E36),resolved
 BMW,E36/5 ti Compact,BMW_M3,resolved
 BMW,E38 7-Series,BMW_7_Series_(E38),resolved
 BMW,E39 5-Series,BMW_5_Series_(E39),resolved
@@ -254,6 +259,9 @@ BMW,E46 3-Series Sedan,BMW_3_Series_(E46),resolved
 BMW,E46 3-Series Touring,BMW_3_Series_(E46),resolved
 BMW,E46 330 ZHP,BMW_3_Series_(E46),resolved
 BMW,E46 M3,BMW_3_Series_(E46),resolved
+BMW,E46 M3 Convertible,BMW_M3,resolved
+BMW,E46 M3 Coupe,BMW_3_Series_(E46),resolved
+BMW,E46 M3 Coupe Competition Package,BMW_3_Series_(E46),resolved
 BMW,E60 5-Series Sedan,BMW_5_Series_(E60),resolved
 BMW,E60 M5,BMW_5_Series_(E60),resolved
 BMW,E61 5-Series Touring,BMW_5_Series_(E60),resolved
@@ -362,6 +370,7 @@ Bentley,3.5 Litre & 4 1/4 Litre,Bentley_4½_Litre,resolved
 Bentley,Arnage,Bentley_Arnage,resolved
 Bentley,Azure,Bentley_Azure,resolved
 Bentley,Bentayga,Bentley_Bentayga,resolved
+Bentley,Brooklands,Bentley_Brooklands,resolved
 Bentley,Continental,Bentley_Continental_GT,resolved
 Bentley,Continental Flying Spur,Bentley_Flying_Spur_(2005),resolved
 Bentley,Continental GT,Bentley_Continental_GT,resolved
@@ -403,6 +412,7 @@ Bsa,BSA A65 THUNDERBOLT,BSA_motorcycles,resolved
 Bsa,BSA B40 STAR,BSA_motorcycles,resolved
 Bsa,BSA B50MX,BSA_motorcycles,resolved
 Bsa,BSA BANTAM D1,BSA_Bantam,resolved
+Bsa,BSA C15T STAR TRIALS,BSA_motorcycles,resolved
 Bsa,BSA FIREBIRD SCRAMBLER,BSA_motorcycles,resolved
 Bsa,BSA Gold Star,BSA_motorcycles,resolved
 Bsa,BSA HORNET 650,BSA_motorcycles,resolved
@@ -431,6 +441,8 @@ Buick,BUICK ESTATE WAGON,Buick_Estate,resolved
 Buick,BUICK INVICTA CUSTOM ESTATE WAGON,Buick_Invicta,resolved
 Buick,BUICK LACROSSE,Buick,resolved
 Buick,BUICK LUCERNE,Buick_Regal,resolved
+Buick,BUICK OL YALLER MARK IX MAX BALCHOWSKY,Max_Balchowsky,resolved
+Buick,BUICK RAINIER,Buick_Regal,resolved
 Buick,BUICK SERIES 24 6 45 TOURING CAR,Buick_Riviera,resolved
 Buick,BUICK SERIES 90 VICTORIA COUPE,Buick_Roadmaster,resolved
 Buick,BUICK SERIES H ROADSTER,Buick_Century,resolved
@@ -487,6 +499,7 @@ Cadillac,Cadillac Escalade GMT400,Cadillac_Escalade,resolved
 Cadillac,Cadillac Escalade K2XL,Cadillac_Escalade,resolved
 Cadillac,Cadillac Escalade T1XL (2021+),,unresolved
 Cadillac,Cadillac Escalade T1XL (2021-),,unresolved
+Cadillac,Cadillac Fleetwood,Cadillac_Eldorado,resolved
 Cadillac,Cadillac Fleetwood 1985-1996,Cadillac_Fleetwood_Brougham,resolved
 Cadillac,Cadillac SRX,Cadillac_SRX,resolved
 Cadillac,Cadillac STS & STS-V,Cadillac_STS,resolved
@@ -625,6 +638,7 @@ Chevrolet,Camaro 6th Generation 2016-2024,Chevrolet_Camaro_(fifth_generation),re
 Chevrolet,Caprice,Chevrolet_Caprice,resolved
 Chevrolet,Cavalier,Chevrolet_Cavalier,resolved
 Chevrolet,Chevelle,Chevrolet_Chevelle,resolved
+Chevrolet,Cobalt,Chevrolet_Cobalt,resolved
 Chevrolet,Colorado,Chevrolet_Colorado,resolved
 Chevrolet,Corvair,Chevrolet_Corvair,resolved
 Chevrolet,Corvair Greenbrier and Corvan,Chevrolet_Corvair,resolved
@@ -681,6 +695,7 @@ Chevrolet,Pickup,List_of_Chevrolet_pickup_trucks,resolved
 Chevrolet,S-10,Chevrolet_S-10,resolved
 Chevrolet,S-10 Blazer,Chevrolet_S-10_Blazer,resolved
 Chevrolet,S-10 Blazer 1982-1994,Chevrolet_S-10_Blazer,resolved
+Chevrolet,SPRINT TURBO,,unresolved
 Chevrolet,SS Sedan,Chevrolet_SS,resolved
 Chevrolet,SSR,Chevrolet_SSR,resolved
 Chevrolet,Silverado GMT800,Chevrolet_Silverado,resolved
@@ -757,6 +772,7 @@ Chrysler,Chrysler Windsor,Chrysler_Sebring,resolved
 Cisitalia,CISITALIA,Cisitalia,resolved
 Cisitalia,CISITALIA 808 XF,Cisitalia,resolved
 Citroën,CITROEN ACADIANE,Citroën_C4,resolved
+Citroën,CITROEN BERLINGO,Citroën_Berlingo,resolved
 Citroën,CITROEN BX,Citroën_C1,resolved
 Citroën,CITROEN GS,Citroën_Visa,resolved
 Citroën,CITROEN GS BIROTOR,Citroën_GS,resolved
@@ -764,6 +780,7 @@ Citroën,CITROEN HY,Citroën_H_Van,resolved
 Citroën,Citroen 2CV,Citroën_2CV,resolved
 Citroën,Citroen CX,Citroën_C5,resolved
 Citroën,Citroen DS,Citroën_DS,resolved
+Citroën,Citroen Dyane & Acadiane,Citroën_AX,resolved
 Citroën,Citroen Mehari,Citroën_E-Méhari,resolved
 Citroën,Citroen SM,Citroën_Saxo,resolved
 Citroën,Citroen Traction Avant,Citroën_Traction_Avant,resolved
@@ -774,6 +791,7 @@ Clenet,CLENET SERIES II CABRIOLET,,unresolved
 Coachmen,COACHMEN MOTORHOME,,unresolved
 Confederate,CONFEDERATE HELLCAT G2 F131,,unresolved
 Confederate,CONFEDERATE MOTORCYCLE HELLCAT,,unresolved
+Corbin,Corbin Sparrow,Doc_Corbin_Dart,resolved
 Cord,Cord 810/812,Cord_810/812,resolved
 Cord,Cord L-29,Umbilical_cord,resolved
 Cord,Cord Replica,Cord_(automobile),resolved
@@ -860,6 +878,7 @@ Dodge,Demon,Dodge_Demon,resolved
 Dodge,Durango,Dodge_Durango,resolved
 Dodge,HC/KC Pickup,,unresolved
 Dodge,INTREPID NASCAR RACE CAR,NASCAR_O'Reilly_Auto_Parts_Series,resolved
+Dodge,L/M/R-Series,,unresolved
 Dodge,Lancer,Dodge_Lancer,resolved
 Dodge,MODEL 30,Dodge_30-35,resolved
 Dodge,Magnum,Dodge_Magnum,resolved
@@ -1036,6 +1055,7 @@ Fiat,Fiat 600 Jolly,Fiat_600,resolved
 Fiat,Fiat 600 Multipla,Fiat_Multipla,resolved
 Fiat,Fiat 600 Sedan,Fiat_600,resolved
 Fiat,Fiat 850,Fiat_Punto,resolved
+Fiat,Fiat Campagnola,Fiat,resolved
 Fiat,Fiat Dino,Fiat_Panda,resolved
 Fiat,Fiat Nuova 500,Fiat_500,resolved
 Fiat,Fiat Panda,Fiat_Punto,resolved
@@ -1083,6 +1103,8 @@ Ford,ESCORT,Ford_Escort_(Europe),resolved
 Ford,Econoline Pickup,Ford_E-Series,resolved
 Ford,Econoline Van,Ford_E-Series,resolved
 Ford,"Escort (US, 1981-1990)",Ford_Escort_(North_America),resolved
+Ford,"Escort (US, 1991-1996)",Ford_Escort_(North_America),resolved
+Ford,"Escort (US, 1997-2002)",Ford_Escort_(North_America),resolved
 Ford,Escort RS Cosworth,Ford_Escort_RS_Cosworth,resolved
 Ford,Excursion,Ford_Excursion,resolved
 Ford,Expedition,Ford_Expedition,resolved
@@ -1147,6 +1169,7 @@ Ford,MUSTANG COBRA JET,Ford_Mustang_(fifth_generation),resolved
 Ford,MUSTANG COBRA R,Ford_Mustang_SVT_Cobra,resolved
 Ford,MUSTANG CONVERTIBLE,Ford_Mustang_(sixth_generation),resolved
 Ford,MUSTANG CONVERTIBLE 79,Ford_Mustang_SVT_Cobra,resolved
+Ford,MUSTANG CONVERTIBLE GT500KR TRIBUTE,Ford_Mustang,resolved
 Ford,MUSTANG COUPE,Ford_Mustang_(seventh_generation),resolved
 Ford,MUSTANG FASTBACK,Ford_Mustang_(first_generation),resolved
 Ford,MUSTANG FR500S,,unresolved
@@ -1167,9 +1190,11 @@ Ford,MUSTANG ROUSH 427R,Ford_Mustang_variants,resolved
 Ford,MUSTANG ROUSH STAGE,Ford_Mustang_variants,resolved
 Ford,MUSTANG ROUSH STAGE 1,Ford_Mustang_variants,resolved
 Ford,MUSTANG ROUSH STAGE 2,Ford_Mustang_variants,resolved
+Ford,MUSTANG ROUSH STAGE 3 ROADSTER,Ford_Mustang_(sixth_generation),resolved
 Ford,MUSTANG RTR SPEC,RTR_Vehicles,resolved
 Ford,MUSTANG SALEEN PARNELLI JONES EDITION,Ford_Mustang_variants,resolved
 Ford,MUSTANG SALEEN S281,Saleen_S281,resolved
+Ford,MUSTANG SALEEN S281 E,Saleen,resolved
 Ford,MUSTANG SALEEN S302 WHITE LABEL,Ford_Mustang_variants,resolved
 Ford,MUSTANG SALEEN S302 YELLOW LABEL,Ford_Mustang_variants,resolved
 Ford,MUSTANG SHELBY,Shelby_Mustang,resolved
@@ -1178,6 +1203,7 @@ Ford,MUSTANG SHELBY GT CONVERTIBLE,Ford_Mustang,resolved
 Ford,MUSTANG SHELBY GT COUPE,Shelby_Mustang,resolved
 Ford,MUSTANG SHELBY GT H,Shelby_Mustang,resolved
 Ford,MUSTANG SHELBY GT H CONVERTIBLE,Shelby_Mustang,resolved
+Ford,MUSTANG SHELBY GT H CONVERTIBLE 5 SPEED,Ford_Mustang,resolved
 Ford,MUSTANG SHELBY GT350,Shelby_Mustang,resolved
 Ford,MUSTANG SHELBY GT350 75,Shelby_Mustang,resolved
 Ford,MUSTANG SHELBY GT350 78,Ford_Mustang_(sixth_generation),resolved
@@ -1215,6 +1241,7 @@ Ford,P708 F-Series Super Duty (2023+),Ford_Super_Duty,resolved
 Ford,P708 F-Series Super Duty (2023-),Ford_Super_Duty,resolved
 Ford,PREFECT,Ford_Prefect,resolved
 Ford,Parts and Automobilia – Engines,,unresolved
+Ford,Pickup,Ford_F-Series,resolved
 Ford,Pickup 1932-1934 & BB,1932_Ford,resolved
 Ford,Pickup 1935-1936,Ford_Model_48,resolved
 Ford,Pickup 1937-1939,1937_Ford,resolved
@@ -1233,7 +1260,9 @@ Ford,Ranger 2019-2023,Ford_Ranger_(T6),resolved
 Ford,Roush,,unresolved
 Ford,S197 Shelby Mustang,Shelby_Mustang,resolved
 Ford,S550 Shelby Mustang,Ford_Mustang_(sixth_generation),resolved
+Ford,SALEEN MUSTANG PARNELLI JONES,Ford_Mustang,resolved
 Ford,SALEEN MUSTANG S281,Saleen_S281,resolved
+Ford,SALEEN MUSTANG SMS,Saleen_S281,resolved
 Ford,SCORPIO,Ford_Scorpio,resolved
 Ford,SHELBY GT350,Shelby_Mustang,resolved
 Ford,SHELBY MUSTANG GT350,Shelby_Mustang,resolved
@@ -1366,6 +1395,7 @@ Harley-Davidson,Harley-Davidson Sportster,Harley-Davidson_Sportster,resolved
 Harley-Davidson,Harley-Davidson Sprint,Harley-Davidson_Street,resolved
 Harley-Davidson,Harley-Davidson Touring,Harley-Davidson_Sportster,resolved
 Harley-Davidson,Harley-Davidson V-Rod,Harley-Davidson_Sportster,resolved
+Harley-Davidson,Harley-Davidson X-90,Harley-Davidson_Sportster,resolved
 Heinkel,HEINKEL KABINE,Heinkel,resolved
 Heinkel,Heinkel Tourist,Ernst_Heinkel,resolved
 Hillman,HILLMAN HUSKY,Hillman_Imp,resolved
@@ -1478,6 +1508,7 @@ Hudson,HUDSON COMMODORE,Hudson_Hornet,resolved
 Hudson,HUDSON GREAT EIGHT,Hudson_Greater_Eight,resolved
 Hudson,HUDSON ITALIA COUPE,Hudson_Italia,resolved
 Hudson,HUDSON RUMBLE SEAT COUPE,Hudson_Greater_Eight,resolved
+Hudson,Hudson Commodore,Hudson_Hornet,resolved
 Hudson,Hudson Hornet,Hudson_Hornet,resolved
 Hudson,Hudson Super Six,Hudson_Hornet,resolved
 Hummer,Hummer H1,Hummer,resolved
@@ -1594,6 +1625,7 @@ Jaguar,XKE Series I,Jaguar_E-Type,resolved
 Jaguar,XKE Series II,Jaguar_Mark_2,resolved
 Jaguar,XKE Series III,,unresolved
 Jaguar,XKR,Jaguar_XK,resolved
+Janus,JANUS HALCYON,Janus_Motorcycles,resolved
 Jawa,JAWA,,unresolved
 Jeep,JEEP COMMANDER,Jeep_CJ,resolved
 Jeep,JEEP COMMANDER 7,Jeep_CJ,resolved
@@ -1640,12 +1672,14 @@ John Deere,JOHN DEERE A,John_Deere,resolved
 John Deere,JOHN DEERE B,John_Deere,resolved
 John Deere,JOHN DEERE H,John_Deere,resolved
 John Deere,JOHN DEERE LA,John_Deere,resolved
+John Deere,JOHN DEERE LIQUIFIRE,John_Deere_snowmobiles,resolved
 John Deere,JOHN DEERE M,John_Deere,resolved
 John Deere,JOHN DEERE MODEL A,John_Deere,resolved
 John Deere,JOHN DEERE MODEL B,John_Deere,resolved
 John Deere,JOHN DEERE MODEL B LONG FRAME UNSTYLED,John_Deere_Model_B,resolved
 John Deere,JOHN DEERE MODEL H,John_Deere,resolved
 John Deere,JOHN DEERE MT,John_Deere_Model_M,resolved
+John Deere,JOHN DEERE SPORTFIRE,John_Deere_snowmobiles,resolved
 John Deere,JOHN DEERE TRACTOR B,List_of_John_Deere_tractors,resolved
 John Deere,John Deere B,John_Deere,resolved
 Kaiser,KAISER DELUXE,Kaiser-Frazer,resolved
@@ -1700,6 +1734,7 @@ Kawasaki,Kawasaki Z900,Kawasaki_Z900,resolved
 Kellison,KELLISON J5,,unresolved
 Kia,KIA K900,Kia_K9,resolved
 King Midget,KING MIDGET MODEL,Midget,resolved
+Koenigsegg,Koenigsegg Regera,Koenigsegg_Regera,resolved
 Kougar,KOUGAR SPORTS,,unresolved
 Kougar,KOUGAR SPORTS ROADSTER,,unresolved
 Ktm,KTM 1190 ADVENTURE,KTM_990_Adventure,resolved
@@ -1709,6 +1744,7 @@ Ktm,KTM 200 JACKPINER 30TH ANNIVERSARY,KTM_200,resolved
 Ktm,KTM 200 JACKPINER 30TH ANNIVERSARY ADDITION,,unresolved
 Ktm,KTM 390 ADVENTURE,KTM_390_series,resolved
 Ktm,KTM 420 MC80,,unresolved
+Ktm,KTM 500 EXC F,KTM_500_series,resolved
 Ktm,KTM 620 CAFE RACER,,unresolved
 Ktm,KTM 950 ADVENTURE,KTM_990_Adventure,resolved
 Ktm,KTM 950 SUPERMOTO,,unresolved
@@ -1768,6 +1804,7 @@ Land Rover,Range Rover Autobiography LWB L405,Range_Rover,resolved
 Land Rover,Range Rover Autobiography SWB L405,Range_Rover,resolved
 Land Rover,Range Rover Base P360 SWB L405,Range_Rover_(L460),resolved
 Land Rover,Range Rover Base SWB (3.0L SC V6) L405,,unresolved
+Land Rover,Range Rover Base SWB (3.0L TD6) L405,,unresolved
 Land Rover,Range Rover Classic,Range_Rover_Classic,resolved
 Land Rover,Range Rover HSE D260 SWB L405,,unresolved
 Land Rover,Range Rover HSE P400 SWB L405,Range_Rover_(L460),resolved
@@ -1911,6 +1948,7 @@ Maserati,3500 GT,Maserati_3500_GT,resolved
 Maserati,Biturbo,Maserati_Biturbo,resolved
 Maserati,Bora,Maserati_Bora,resolved
 Maserati,Coupe & Spyder,Maserati_Coupé,resolved
+Maserati,GRECALE,Maserati_Grecale,resolved
 Maserati,Ghibli,Maserati_Ghibli,resolved
 Maserati,Ghibli AM115,Maserati_Ghibli,resolved
 Maserati,Ghibli M157,Maserati_Ghibli,resolved
@@ -1932,9 +1970,11 @@ Maserati,Quattroporte M139,Maserati_Quattroporte,resolved
 Maserati,Quattroporte M156,Maserati_Quattroporte,resolved
 Maserati,Race Car,Maserati_MC20,resolved
 Maserati,Sebring,Maserati_Sebring,resolved
+Maserati,Shamal,Maserati_Shamal,resolved
 Matchless,MATCHLESS G12,Matchless,resolved
 Matchless,MATCHLESS G3C,,unresolved
 Matchless,MATCHLESS G80,Matchless,resolved
+Matchless,MATCHLESS MODEL 39 X SPORTS TWIN,,unresolved
 Matra,MATRA SPORTS DJET V,Matra,resolved
 Maxton,MAXTON ROLLERSKATE,Maxton_Rollerskate,resolved
 Maxwell,MAXWELL 1905 MODEL L,Maxwell's_equations,resolved
@@ -2005,6 +2045,7 @@ Mercedes-Benz,AMG C63 S,Mercedes-Benz_SLS_AMG,resolved
 Mercedes-Benz,AMG C63 S CABRIOLET,Mercedes-Benz_C-Class,resolved
 Mercedes-Benz,AMG C63 S COUPE,Mercedes-Benz_SLS_AMG,resolved
 Mercedes-Benz,AMG E 53 HYBRID WAGON,Mercedes-Benz_E-Class_(W214),resolved
+Mercedes-Benz,AMG E43 SEDAN,Mercedes-AMG,resolved
 Mercedes-Benz,AMG E53 SEDAN,Mercedes-AMG,resolved
 Mercedes-Benz,AMG E63 S 4MATIC WAGON,Mercedes-Benz_E-Class,resolved
 Mercedes-Benz,AMG E63 S 4MATIC WAGON 9,Mercedes-AMG,resolved
@@ -2019,6 +2060,7 @@ Mercedes-Benz,AMG G65,Mercedes-AMG_G_65,resolved
 Mercedes-Benz,AMG GL 63 AMG,Mercedes-AMG_G_63_6x6,resolved
 Mercedes-Benz,AMG GLC43,Mercedes-AMG,resolved
 Mercedes-Benz,AMG GLC63,Mercedes-AMG,resolved
+Mercedes-Benz,AMG GLE 53,Mercedes-Benz_GLE,resolved
 Mercedes-Benz,AMG GLE43,Mercedes-AMG,resolved
 Mercedes-Benz,AMG GLE63 S,Mercedes-Benz_GLE,resolved
 Mercedes-Benz,AMG GLE63 S 7,Mercedes-Benz_GLE,resolved
@@ -2060,6 +2102,7 @@ Mercedes-Benz,AMG SL55,Mercedes-AMG,resolved
 Mercedes-Benz,AMG SL55 12,Mercedes-AMG,resolved
 Mercedes-Benz,AMG SL55 AMG,Mercedes-Benz_SL-Class_(R230),resolved
 Mercedes-Benz,AMG SL63,Mercedes-Benz_SLS_AMG,resolved
+Mercedes-Benz,AMG SL63 AMG,Mercedes-Benz_SLS_AMG,resolved
 Mercedes-Benz,AMG SL65,Mercedes-Benz_SLS_AMG,resolved
 Mercedes-Benz,AMG SL72,Mercedes-AMG,resolved
 Mercedes-Benz,AMG SLS AMG FINAL EDITION,Mercedes-Benz_SLS_AMG,resolved
@@ -2148,6 +2191,7 @@ Mercedes-Benz,G63 4X4%C2%B2 AMG,,unresolved
 Mercedes-Benz,G63 AMG,Mercedes-AMG_G_63_6x6,resolved
 Mercedes-Benz,G63 AMG 9,Mercedes-AMG,resolved
 Mercedes-Benz,G65,Mercedes-AMG_G_65,resolved
+Mercedes-Benz,G800 BRABUS,,unresolved
 Mercedes-Benz,GL & GLS-Class,Mercedes-Benz_GLS,resolved
 Mercedes-Benz,GL63 AMG,Mercedes-AMG,resolved
 Mercedes-Benz,GLA-Class,Mercedes-Benz_GLA,resolved
@@ -2169,13 +2213,27 @@ Mercedes-Benz,Metris,Mercedes-Benz_Vito,resolved
 Mercedes-Benz,O 309D,,unresolved
 Mercedes-Benz,Ponton,Mercedes-Benz_Ponton,resolved
 Mercedes-Benz,R107 280SL,Mercedes-Benz_R107_and_C107,resolved
+Mercedes-Benz,R107 350SL,Mercedes-Benz_R107_and_C107,resolved
 Mercedes-Benz,R107 380SL,Mercedes-Benz_R107_and_C107,resolved
 Mercedes-Benz,R107 450SL,Mercedes-Benz_R107_and_C107,resolved
 Mercedes-Benz,R107 500SL,Mercedes-Benz_R107_and_C107,resolved
 Mercedes-Benz,R107 560SL,Mercedes-Benz_R107_and_C107,resolved
 Mercedes-Benz,R107 SL,Mercedes-Benz_R107_and_C107,resolved
+Mercedes-Benz,R129 500SL,Mercedes-Benz_SL-Class_(R129),resolved
 Mercedes-Benz,R129 SL,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL320,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL320 40th Anniversary,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL500,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL500 40th Anniversary,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL500 Silver Arrow Edition,Mercedes-Benz_SL-Class_(R129),resolved
+Mercedes-Benz,R129 SL600,Mercedes-Benz_SL-Class_(R129),resolved
 Mercedes-Benz,R230 SL,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL500,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL550,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL550 50th Anniversary,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL550 Silver Arrow Edition,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL600,Mercedes-Benz_SL-Class_(R230),resolved
+Mercedes-Benz,R230 SL65 AMG,Mercedes-Benz_SL-Class_(R230),resolved
 Mercedes-Benz,R231 SL,Mercedes-Benz_SL_(R232),resolved
 Mercedes-Benz,R232 SL,Mercedes-Benz_SL_(R232),resolved
 Mercedes-Benz,R63 AMG,Mercedes-Benz_R-Class,resolved
@@ -2264,6 +2322,7 @@ Mercedes-Benz,W212 E-Class,Mercedes-Benz_E-Class_(W212),resolved
 Mercedes-Benz,W212 E-Class AMG,Mercedes-Benz_E-Class_(W212),resolved
 Mercedes-Benz,W213 E-Class,Mercedes-Benz_E-Class,resolved
 Mercedes-Benz,W213 E-Class AMG,Mercedes-Benz_E-Class,resolved
+Mercedes-Benz,W214 E-Class,Mercedes-Benz_E-Class_(W214),resolved
 Mercedes-Benz,W220 S-Class,Mercedes-Benz_S-Class_(W220),resolved
 Mercedes-Benz,W221 S-Class,Mercedes-Benz_S-Class_(W221),resolved
 Mercedes-Benz,W222 S-Class,Mercedes-Benz_S-Class,resolved
@@ -2397,8 +2456,10 @@ Mv Agusta,MV AGUSTA SUPERVELOCE,MV_Agusta_Superveloce,resolved
 Mv Agusta,MV AGUSTA SUPERVELOCE 75TH ANNIVERSARY,,unresolved
 Mv Agusta,MV AGUSTA SUPERVELOCE AGO,MV_Agusta_Superveloce,resolved
 Mv Agusta,MV AGUSTA SUPERVELOCE S,MV_Agusta_Superveloce,resolved
+Mv Agusta,MV AGUSTA TURISMO VELOCE RC SCS,MV_Agusta,resolved
 Mv Agusta,MV Agusta Brutale,MV_Agusta_Superveloce,resolved
 Mv Agusta,MV Agusta Dragster,MV_Agusta,resolved
+Mv Agusta,MV Agusta F3,MV_Agusta,resolved
 Mv Agusta,MV Agusta F4,MV_Agusta_F4_series,resolved
 Nash,NASH LAFAYETTE,Nash_Ambassador,resolved
 Nash,NASH RAMBLER CUSTOM CONVERTIBLE,Nash_Rambler,resolved
@@ -2425,6 +2486,7 @@ Nissan,DATSUN 200SX SL,Nissan_Silvia,resolved
 Nissan,DATSUN 210,Datsun_210,resolved
 Nissan,DATSUN 411 SSS WAGON,Nissan_Bluebird,resolved
 Nissan,DATSUN F 10 SPORTWAGON,Nissan_Pulsar,resolved
+Nissan,DATSUN SUNNY,Nissan_Sunny,resolved
 Nissan,Datsun 240Z,Nissan_Fairlady_Z_(S30),resolved
 Nissan,Datsun 260Z,Nissan_Fairlady_Z_(S30),resolved
 Nissan,Datsun 280Z,Nissan_Fairlady_Z_(S30),resolved
@@ -2477,6 +2539,7 @@ Norton,Norton Dominator,Norton_Motorcycle_Company,resolved
 Nsu,NSU PRINZ,NSU_Motorenwerke,resolved
 Nsu,NSU Prinz,NSU_Motorenwerke,resolved
 Oldsmobile,OLDSMOBILE,Oldsmobile,resolved
+Oldsmobile,OLDSMOBILE 37AT,,unresolved
 Oldsmobile,OLDSMOBILE ALERO,Oldsmobile_Alero,resolved
 Oldsmobile,OLDSMOBILE AURORA,Oldsmobile,resolved
 Oldsmobile,OLDSMOBILE BRAVADA,Oldsmobile_Bravada,resolved
@@ -2551,6 +2614,7 @@ Peterbilt,PETERBILT 335 CAR HAULER RV,,unresolved
 Peterbilt,PETERBILT CAR HAULER,Peterbilt,resolved
 Peugeot,PEUGEOT,Peugeot_5008,resolved
 Peugeot,PEUGEOT 103,Peugeot_208,resolved
+Peugeot,PEUGEOT 103SP,,unresolved
 Peugeot,PEUGEOT 306,Peugeot_206,resolved
 Peugeot,PEUGEOT 404,Peugeot_206,resolved
 Peugeot,PEUGEOT 405 MI 16,Peugeot_405,resolved
@@ -2572,6 +2636,7 @@ Plymouth,PLYMOUTH P3 BUSINESS COUPE,,unresolved
 Plymouth,PLYMOUTH PLAZA,Plymouth_(automobile),resolved
 Plymouth,PLYMOUTH SAPPORO,Plymouth_(automobile),resolved
 Plymouth,PLYMOUTH SAVOY,Plymouth_(automobile),resolved
+Plymouth,PLYMOUTH SEDAN,Plymouth_(automobile),resolved
 Plymouth,PLYMOUTH VOYAGER,Plymouth_Voyager,resolved
 Plymouth,Plymouth Barracuda,Plymouth_Barracuda,resolved
 Plymouth,Plymouth Belvedere,Plymouth_(automobile),resolved
@@ -2597,6 +2662,7 @@ Polaris,POLARIS SPORTSMAN XP,Polaris_Inc.,resolved
 Polaris,POLARIS TRAIL BLAZER,,unresolved
 Polaris,POLARIS TX,Polaris_Inc.,resolved
 Polaris,Polaris RZR,Polaris_Inc.,resolved
+Polestar,POLESTAR,Polestar,resolved
 Polestar,POLESTAR 1 POLESTAR,,unresolved
 Pontiac,PONTIAC 2000 SUNBIRD,Pontiac_Sunbird,resolved
 Pontiac,PONTIAC ASTRE,Pontiac_Sunbird,resolved
@@ -2653,6 +2719,7 @@ Porsche,914 1.7/1.8/2.0,Porsche_914,resolved
 Porsche,914/6,Porsche_914,resolved
 Porsche,924,Porsche_924,resolved
 Porsche,928,Porsche_928,resolved
+Porsche,930 911 Turbo 3.3,Porsche_911_(930),resolved
 Porsche,930 Turbo,Porsche_911_(930),resolved
 Porsche,934 & 935,Porsche_934,resolved
 Porsche,944,Porsche_944,resolved
@@ -2670,6 +2737,7 @@ Porsche,964 911 Speedster,Porsche_911_(964),resolved
 Porsche,964 911 Turbo,Porsche_911_(964),resolved
 Porsche,964 911 Turbo 3.3,Porsche_911_(964),resolved
 Porsche,964 911 Turbo 3.6,Porsche_911_(964),resolved
+Porsche,964 911 Turbo S 3.6,Porsche_911_(964),resolved
 Porsche,964 911 by Singer,Singer_Vehicle_Design,resolved
 Porsche,964 Carrera RS,Porsche_911,resolved
 Porsche,964 Turbo,Porsche_911_(964),resolved
@@ -2847,6 +2915,7 @@ Reo,REO SPEEDWAGON,REO_Speedwagon,resolved
 Reo,REO T6 E ROADSTER,,unresolved
 Reo,REO TK SPEED WAGON,,unresolved
 Revolution,REVOLUTION A1 500SC,,unresolved
+Reynard,REYNARD 87 88 F2000,,unresolved
 Riley,RILEY 1 1 2 LITRE,Riley_RM,resolved
 Riley,RILEY RMB,Riley_Motor,resolved
 Riley,RILEY RMD,Riley_RM,resolved
@@ -2891,6 +2960,7 @@ Rover,Rover Cooper,Land_Rover_series,resolved
 Royal Enfield,ROYAL ENFIELD CLASSIC 350,Royal_Enfield_Bullet,resolved
 Royal Enfield,ROYAL ENFIELD INT 650 120TH ANNIVERSARY EDITION 17,,unresolved
 Royal Enfield,ROYAL ENFIELD INT650,Royal_Enfield,resolved
+Royal Enfield,ROYAL ENFIELD INTERCEPTOR,Royal_Enfield_(England),resolved
 Rudge,RUDGE SPECIAL,Rudge-Whitworth,resolved
 Ruf,RUF RGT,Ruf_Automobile,resolved
 Ruf,RUF RGT 3,Ruf_RGT,resolved
@@ -2927,6 +2997,7 @@ Shelby,Shelby Series 1,Shelby_Blackstock,resolved
 Simca,SIMCA,Simca,resolved
 Singer,SINGER NINE SPORTS,Singer_Nine,resolved
 Singer,SINGER SM ROADSTER,Singer_Roadster,resolved
+Ski-Doo,SKI DOO GRAND TOURING,"Be_Cool,_Scooby-Doo!",resolved
 Skoda,SKODA FELICIA FUN,,unresolved
 Smart,SMART FORTWO,Smart_Fortwo,resolved
 Smart,Smart Fortwo,Smart_Fortwo,resolved
@@ -2937,6 +3008,7 @@ Speed Utv,SPEED UTV EL DIABLO,,unresolved
 Spyker,Spyker C8,Spyker_Cars,resolved
 Stewart & Stevenson,STEWART AND STEVENSON M 1078 A1,,unresolved
 Stewart & Stevenson,STEWART STEVENSON LMTV M,,unresolved
+Stewart & Stevenson,STEWART STEVENSON M1078,,unresolved
 Stewart & Stevenson,STEWART STEVENSON M1085,,unresolved
 Stewart & Stevenson,STEWART STEVENSON M1087 FMTV 6X6 WITH EXPANDABLE VAN,,unresolved
 Steyr-Puch,Steyr-Puch Pinzgauer,Steyr-Puch_Pinzgauer,resolved
@@ -3117,8 +3189,10 @@ Toyota,Tundra (XK70 2022+),Toyota_Tundra,resolved
 Toyota,UTAH SNOWBIRD SKI RESORT SUMMIT OFF ROAD ADVENTURE WITH LAND CRUISER ENTHUSIAST SHAUN WHALE,,unresolved
 Toyota,VAN,Toyota_LiteAce,resolved
 Toyota,VELLFIRE,Toyota_Alphard,resolved
+Toyota,VENZA,Toyota_Venza,resolved
 Toyota,W30 MR2,Toyota_MR2,resolved
 Toyota,WILL VI,WiLL,resolved
+Toyota,WINDOM,,unresolved
 Toyota,YARIS,Toyota_Yaris,resolved
 Triumph,TRIUMPH,Triumph_(Triumph_album),resolved
 Triumph,TRIUMPH 2000 MK1,Triumph_2000,resolved
@@ -3160,6 +3234,7 @@ Triumph,Triumph Wedge,Triumph_TR7,resolved
 Triumph,Triumph X-75 Hurricane,Triumph_X-75_Hurricane,resolved
 Ultima,ULTIMA MK3,Ultima_Mk1,resolved
 Ultima,ULTIMA RS,Ultima_RS,resolved
+Ural,URAL PATROL 2WD,,unresolved
 Ural,URAL T,Ural_Mountains,resolved
 Ural,URAL TOURIST,Ural-batyr,resolved
 Ural,Ural Gear Up,IMZ-Ural,resolved
@@ -3273,6 +3348,7 @@ White,WHITE MODEL FORTY,Tesla_Model_S,resolved
 White,WHITE ROADSTER,Tesla_Roadster_(first_generation),resolved
 White,WHITE STANHOPE STEAMER MODEL B,,unresolved
 Willys,WILLYS 77 COUPE,Willys,resolved
+Willys,WILLYS DJ 3A,,unresolved
 Willys,Willys CJ-2A,Jeep_CJ,resolved
 Willys,Willys CJ-3A,Willys_M38,resolved
 Willys,Willys CJ-3B,Jeep_CJ,resolved
@@ -3295,6 +3371,7 @@ Yamaha,MZ SKORPION,MZ_Skorpion,resolved
 Yamaha,WATERSPORTS CAR SERIES L,,unresolved
 Yamaha,YAMAHA 305 BIG BEAR SCRAMBLER YM2C,,unresolved
 Yamaha,YAMAHA BIG BEAR SCRAMBLER,List_of_Yamaha_motorcycles,resolved
+Yamaha,YAMAHA BIG WHEEL,Yamaha_TMAX,resolved
 Yamaha,YAMAHA BIG WHEEL 200,Yamaha_YZF-R6,resolved
 Yamaha,YAMAHA BW200,Yamaha_BW200,resolved
 Yamaha,YAMAHA BW200 BIG WHEEL,List_of_Yamaha_motorcycles,resolved
@@ -3332,17 +3409,20 @@ Yamaha,YAMAHA WR450F,Yamaha_WR450F,resolved
 Yamaha,YAMAHA XJ550 SECA,List_of_Yamaha_motorcycles,resolved
 Yamaha,YAMAHA XJ650RJ SECA,List_of_Yamaha_motorcycles,resolved
 Yamaha,YAMAHA XJ650RJ SECA 650,List_of_Yamaha_motorcycles,resolved
+Yamaha,YAMAHA XSR900,Yamaha_XSR900,resolved
 Yamaha,YAMAHA XT350,Yamaha_XT250,resolved
 Yamaha,YAMAHA XV920,Yamaha_XV920,resolved
 Yamaha,YAMAHA XV920 VIRAGO,Yamaha_XV920,resolved
 Yamaha,YAMAHA YAMAHA BIG WHEEL,Yamaha_Motor_Company,resolved
 Yamaha,YAMAHA YAMAHA WR450 2TRAC,,unresolved
+Yamaha,YAMAHA YDS3 CATALINA,,unresolved
 Yamaha,YAMAHA YL100 TWIN,,unresolved
 Yamaha,Yamaha ATV,Yamaha_Motor_Company,resolved
 Yamaha,Yamaha Enduro,Yamaha_Motor_Company,resolved
 Yamaha,Yamaha RD,List_of_Yamaha_motorcycles,resolved
 Yamaha,Yamaha RZ,Yamaha_Motor_Company,resolved
 Yamaha,Yamaha SR,Yamaha_Motor_Company,resolved
+Yamaha,Yamaha TT500,Yamaha_XT_500,resolved
 Yamaha,Yamaha V-Max,Yamaha_VMAX,resolved
 Yamaha,Yamaha Virago,Yamaha_FJR1300,resolved
 Yamaha,Yamaha XS,Yamaha_Motor_Company,resolved
@@ -3356,4 +3436,5 @@ Yugo,Yugo GV,Yugo,resolved
 Zeal Motor,FAT TRUCK FAT TRUCK,,unresolved
 Zenos,ZENOS E10S,Zenos_E10,resolved
 Zimmer,ZIMMER GOLDEN SPIRIT,Hans_Zimmer_discography,resolved
+Zundapp,ZUNDAPP BELLA R150,Zündapp_Bella,resolved
 Zundapp,ZUNDAPP BELLA R204,,unresolved
